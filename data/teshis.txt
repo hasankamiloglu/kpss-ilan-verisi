@@ -1,0 +1,51 @@
+[1] 503 https://www.kamuilantakvimi.com/robots.txt
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[2] 503 https://www.kamuilantakvimi.com/robots.txt
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[1] 503 https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[2] 503 https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[1] 503 https://www.kamuilantakvimi.com/sitemap.xml
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[2] 503 https://www.kamuilantakvimi.com/sitemap.xml
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[1] 503 https://www.kamuilantakvimi.com/rss
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[2] 503 https://www.kamuilantakvimi.com/rss
+    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
+[1] 200 https://kpssvakti.com/robots.txt
+    {'server': 'cloudflare', 'content-type': 'text/plain; charset=utf-8', 'cf-ray': 'a65b61bafeda812b-MSP', 'cf-mitigated': '', 'retry-after': ''}
+    # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content fo
+[1] 403 https://kpssvakti.com/ilanlar?education=ortaogretim
+    {'server': 'cloudflare', 'content-type': 'text/html; charset=UTF-8', 'cf-ray': 'a65b61cc8cb2812b-MSP', 'cf-mitigated': 'challenge', 'retry-after': ''}
+    <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
+[1] 200 https://kpssvakti.com/sitemap.xml
+    {'server': 'cloudflare', 'content-type': 'application/xml; charset=utf-8', 'cf-ray': 'a65b61d939095756-MSP', 'cf-mitigated': '', 'retry-after': ''}
+    <?xml version="1.0" encoding="UTF-8"?> <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> <sitemap><loc>https://kpssvakti.com/sitemap-sayfalar.x
+[1] 403 https://kamuilan.sbb.gov.tr/robots.txt
+    {'server': '', 'content-type': 'text/html', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style
+[1] 403 https://kamuilan.sbb.gov.tr/
+    {'server': '', 'content-type': 'text/html', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style
+[1] 200 https://www.ilan.gov.tr/robots.txt
+    {'server': 'Microsoft-IIS/10.0', 'content-type': 'text/plain; charset=UTF-8', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    # Crawlers User-agent: * Disallow: Disallow: /*tebligat # Sitemap Files Sitemap: https://www.ilan.gov.tr/sitemap/ads.xml Sitemap: https://www.ilan.gov.
+[1] 200 https://www.ilan.gov.tr/
+    {'server': 'Microsoft-IIS/10.0', 'content-type': 'text/html; charset=UTF-8', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    <!DOCTYPE html><html lang="tr"><head> <base href="/"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, use
+[1] 404 https://www.ilan.gov.tr/sitemap.xml
+    {'server': 'Microsoft-IIS/10.0', 'content-type': '', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    
+[1] 404 https://kariyerkapisi.gov.tr/robots.txt
+    {'server': '', 'content-type': '', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
+    
