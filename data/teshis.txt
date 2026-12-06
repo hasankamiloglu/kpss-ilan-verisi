@@ -1,6 +1,24 @@
-GET /services/app/AdHomePage/GetAdsByPublishTime -> 406 
-   
-GET /services/app/AdHomePage/GetCategoryByStats -> 406 
-   
-GET /swagger/v1/swagger.json -> 404 
-   
+200 https://kariyerkapisi.gov.tr/isealim
+   tür=text/html; charset=utf-8 boyut=18791 başlık=Kariyer Kapısı - Anasayfa
+   <!DOCTYPE html> <html xmlns="https://www.w3.org/1999/xhtml"> <head runat="server"> <meta name="robots" content="isealim, follow"> <meta name="googlebot" content="isealim" /> <meta charset="utf-8" /> <meta http-equiv="X-UA-Compatible" content
+   ilgili bağlantılar: ['/isealim']
+HATA https://isealimkariyerkapisi.cbiko.gov.tr/: ConnectError: [Errno -2] Name or service not known
+HATA https://isealimkariyerkapisi.cbiko.gov.tr/robots.txt: ConnectError: [Errno -2] Name or service not known
+200 https://www.ilan.gov.tr/ilan/kategori/
+   tür=text/html; charset=UTF-8 boyut=7966 başlık=ilan.gov.tr - Türkiye'nin İlan Portalı
+   <!DOCTYPE html><html lang="tr"><head> <base href="/"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, shrink-to-fit=no"> <meta name="description" content="Basın İlan Kurumu bünyesinde
+   ilgili bağlantılar: []
+403 https://kamuilan.sbb.gov.tr/
+   tür=text/html boyut=1881 başlık=Access Restricted
+   <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style> *{margin:0;padding:0;box-sizing:border-box} html,body{height:100} body{background:#f1f5f9;font-fam
+   ilgili bağlantılar: []
+200 https://www.iskur.gov.tr/robots.txt
+   tür=text/plain boyut=2083 başlık=
+   User-agent: * Disallow: /umbraco/ Disallow: /App_Plugins/ Disallow: /App_Data/ Disallow: /App_Code/ Disallow: /App_Start/ Disallow: /bin/ Disallow: /obj/ Disallow: /Properties/ Disallow: /config/ Disallow: /Views/ Disallow: /packages/ Disallow: /Lo
+   ilgili bağlantılar: []
+HATA https://www.resmigazete.gov.tr/robots.txt: ReadTimeout: The read operation timed out
+HATA https://www.resmigazete.gov.tr/: ReadTimeout: The read operation timed out
+HATA https://www.resmigazete.gov.tr/ilanlar: ReadTimeout: The read operation timed out
+HATA https://yerelyonetimler.csb.gov.tr/robots.txt: ConnectTimeout: timed out
+HATA https://yerelyonetimler.csb.gov.tr/: ConnectTimeout: timed out
+HATA https://yerelyonetimler.csb.gov.tr/personel-alim-ilanlari: ConnectTimeout: timed out
