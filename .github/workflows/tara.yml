@@ -1,0 +1,34 @@
+name: Ilanlari tara
+on:
+  schedule:
+    - cron: "0 3 * * *"    # her gün 06:00 (Türkiye)
+    - cron: "0 15 * * *"   # her gün 18:00 (Türkiye)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tara
+  cancel-in-progress: false
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tara
+        run: |
+          mkdir -p data
+          python tara_toplu.py 2>&1 | tee data/son_tarama.txt
+          exit ${PIPESTATUS[0]}
+      - name: Sonucu depoya yaz
+        if: always()
+        run: |
+          git config user.name "ilan-tarayici"
+          git config user.email "ilan-tarayici@users.noreply.github.com"
+          git add data/ilanlar_mobil.json data/son_tarama.txt
+          if git diff --cached --quiet; then echo "değişiklik yok"; else git commit -m "Ilan verisi güncellendi" && git push; fi

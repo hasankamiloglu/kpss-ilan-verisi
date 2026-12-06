@@ -1,0 +1,6 @@
+__pycache__/
+data/metin/
+data/iskur_onbellek.json
+data/durum.json
+data/ayarlar.json
+data/ilanlar.json
