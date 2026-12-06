@@ -1,51 +1,48 @@
-[1] 503 https://www.kamuilantakvimi.com/robots.txt
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[2] 503 https://www.kamuilantakvimi.com/robots.txt
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[1] 503 https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[2] 503 https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[1] 503 https://www.kamuilantakvimi.com/sitemap.xml
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[2] 503 https://www.kamuilantakvimi.com/sitemap.xml
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[1] 503 https://www.kamuilantakvimi.com/rss
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[2] 503 https://www.kamuilantakvimi.com/rss
-    {'server': 'Microsoft-HTTPAPI/2.0', 'content-type': 'text/html; charset=us-ascii', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV="Con
-[1] 200 https://kpssvakti.com/robots.txt
-    {'server': 'cloudflare', 'content-type': 'text/plain; charset=utf-8', 'cf-ray': 'a65b61bafeda812b-MSP', 'cf-mitigated': '', 'retry-after': ''}
-    # As a condition of accessing this website, you agree to abide by the following # content signals: # (a) If a Content-Signal = yes, you may collect content fo
-[1] 403 https://kpssvakti.com/ilanlar?education=ortaogretim
-    {'server': 'cloudflare', 'content-type': 'text/html; charset=UTF-8', 'cf-ray': 'a65b61cc8cb2812b-MSP', 'cf-mitigated': 'challenge', 'retry-after': ''}
-    <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
-[1] 200 https://kpssvakti.com/sitemap.xml
-    {'server': 'cloudflare', 'content-type': 'application/xml; charset=utf-8', 'cf-ray': 'a65b61d939095756-MSP', 'cf-mitigated': '', 'retry-after': ''}
-    <?xml version="1.0" encoding="UTF-8"?> <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> <sitemap><loc>https://kpssvakti.com/sitemap-sayfalar.x
-[1] 403 https://kamuilan.sbb.gov.tr/robots.txt
-    {'server': '', 'content-type': 'text/html', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style
-[1] 403 https://kamuilan.sbb.gov.tr/
-    {'server': '', 'content-type': 'text/html', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style
-[1] 200 https://www.ilan.gov.tr/robots.txt
-    {'server': 'Microsoft-IIS/10.0', 'content-type': 'text/plain; charset=UTF-8', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    # Crawlers User-agent: * Disallow: Disallow: /*tebligat # Sitemap Files Sitemap: https://www.ilan.gov.tr/sitemap/ads.xml Sitemap: https://www.ilan.gov.
-[1] 200 https://www.ilan.gov.tr/
-    {'server': 'Microsoft-IIS/10.0', 'content-type': 'text/html; charset=UTF-8', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    <!DOCTYPE html><html lang="tr"><head> <base href="/"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, use
-[1] 404 https://www.ilan.gov.tr/sitemap.xml
-    {'server': 'Microsoft-IIS/10.0', 'content-type': '', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    
-[1] 404 https://kariyerkapisi.gov.tr/robots.txt
-    {'server': '', 'content-type': '', 'cf-ray': '', 'cf-mitigated': '', 'retry-after': ''}
-    
+200 https://www.ilan.gov.tr/robots.txt (306 bayt, text/plain; charset=UTF-8)
+# Crawlers
+
+User-agent: *
+Disallow: Disallow: /*tebligat
+
+# Sitemap Files
+Sitemap: https://www.ilan.gov.tr/sitemap/ads.xml
+Sitemap: https://www.ilan.gov.tr/sitemap/daily-ads.xml
+Sitemap: https://www.ilan.gov.tr/sitemap/categories.xml
+Sitemap: https://www.ilan.gov.tr/sitemap/daily-categories.xml
+
+404 https://www.ilan.gov.tr/sitemap/ads.xml (0 bayt, )
+
+loc sayısı: 0 []
+200 https://www.ilan.gov.tr/ (7966 bayt, text/html; charset=UTF-8)
+js dosyaları: ['runtime-es2015.a6d87a3245bb19ce107f.js', 'runtime-es5.a6d87a3245bb19ce107f.js', 'polyfills-es5.693d7451e65444c1062b.js', 'polyfills-es2015.5850e4e2f75b14205372.js', 'scripts.6bde195f33d2ed5181d9.js', 'main-es2015.cbf38031e623f595be7a.js', 'main-es5.cbf38031e623f595be7a.js']
+200 https://www.ilan.gov.tr/runtime-es2015.a6d87a3245bb19ce107f.js (51554 bayt, application/javascript; charset=UTF-8)
+200 https://www.ilan.gov.tr/runtime-es5.a6d87a3245bb19ce107f.js (51551 bayt, application/javascript; charset=UTF-8)
+200 https://www.ilan.gov.tr/polyfills-es5.693d7451e65444c1062b.js (137542 bayt, application/javascript; charset=UTF-8)
+200 https://www.ilan.gov.tr/polyfills-es2015.5850e4e2f75b14205372.js (36765 bayt, application/javascript; charset=UTF-8)
+200 https://www.ilan.gov.tr/scripts.6bde195f33d2ed5181d9.js (36921 bayt, application/javascript; charset=UTF-8)
+200 https://www.ilan.gov.tr/main-es2015.cbf38031e623f595be7a.js (1607117 bayt, application/javascript; charset=UTF-8)
+   uç: /api/TokenAuth/Authenticate
+   uç: /api/services/app/Account/AccountDeleted
+   uç: /api/services/app/Account/AccountEmailConfirmed
+   uç: /api/services/app/Account/AccountInfo
+   uç: /api/services/app/Account/AccountLockedOrUnlocked
+   uç: /api/services/app/Account/AccountSelfDeletedOrUndeleted
+   uç: /api/services/app/Account/ActivateEmail
+   uç: /api/services/app/Account/ChangeAccountInfo
+   uç: /api/services/app/Account/ChangePassword
+   uç: /api/services/app/Account/Register
+   uç: /api/services/app/Account/ResetPassword
+   uç: /api/services/app/Account/SendPasswordResetCode
+   uç: /api/services/app/Ad/AdsByFilter
+   uç: /api/services/app/Ad/GetAdSourceAds
+   uç: /api/services/app/Ad/GetAdsFeatured
+   uç: /api/services/app/AdAnalytics/AdHit
+   uç: /api/services/app/AdDetail/GetAdDetail
+   uç: /api/services/app/AdDetail/GetAdUrl
+   uç: /api/services/app/AdHomePage/GetAdStatsByAdType
+   uç: /api/services/app/AdHomePage/GetAdStatsByCity
+   uç: /api/services/app/AdHomePage/GetAdStatsByExternalInstitutions
+   uç: /api/services/app/AdHomePage/GetAdsByPublishTime
+   uç: /api/services/app/AdHomePage/GetAdsFeatured
+   uç: /api/services/app/AdHomePage/GetCategoryByStats
+   uç: /api/services/app/AdHomePage/GetLeastPopularAds
