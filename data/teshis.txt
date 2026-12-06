@@ -1,48 +1,21 @@
-200 https://www.ilan.gov.tr/robots.txt (306 bayt, text/plain; charset=UTF-8)
-# Crawlers
-
-User-agent: *
-Disallow: Disallow: /*tebligat
-
-# Sitemap Files
-Sitemap: https://www.ilan.gov.tr/sitemap/ads.xml
-Sitemap: https://www.ilan.gov.tr/sitemap/daily-ads.xml
-Sitemap: https://www.ilan.gov.tr/sitemap/categories.xml
-Sitemap: https://www.ilan.gov.tr/sitemap/daily-categories.xml
-
-404 https://www.ilan.gov.tr/sitemap/ads.xml (0 bayt, )
-
-loc sayısı: 0 []
-200 https://www.ilan.gov.tr/ (7966 bayt, text/html; charset=UTF-8)
-js dosyaları: ['runtime-es2015.a6d87a3245bb19ce107f.js', 'runtime-es5.a6d87a3245bb19ce107f.js', 'polyfills-es5.693d7451e65444c1062b.js', 'polyfills-es2015.5850e4e2f75b14205372.js', 'scripts.6bde195f33d2ed5181d9.js', 'main-es2015.cbf38031e623f595be7a.js', 'main-es5.cbf38031e623f595be7a.js']
-200 https://www.ilan.gov.tr/runtime-es2015.a6d87a3245bb19ce107f.js (51554 bayt, application/javascript; charset=UTF-8)
-200 https://www.ilan.gov.tr/runtime-es5.a6d87a3245bb19ce107f.js (51551 bayt, application/javascript; charset=UTF-8)
-200 https://www.ilan.gov.tr/polyfills-es5.693d7451e65444c1062b.js (137542 bayt, application/javascript; charset=UTF-8)
-200 https://www.ilan.gov.tr/polyfills-es2015.5850e4e2f75b14205372.js (36765 bayt, application/javascript; charset=UTF-8)
-200 https://www.ilan.gov.tr/scripts.6bde195f33d2ed5181d9.js (36921 bayt, application/javascript; charset=UTF-8)
-200 https://www.ilan.gov.tr/main-es2015.cbf38031e623f595be7a.js (1607117 bayt, application/javascript; charset=UTF-8)
-   uç: /api/TokenAuth/Authenticate
-   uç: /api/services/app/Account/AccountDeleted
-   uç: /api/services/app/Account/AccountEmailConfirmed
-   uç: /api/services/app/Account/AccountInfo
-   uç: /api/services/app/Account/AccountLockedOrUnlocked
-   uç: /api/services/app/Account/AccountSelfDeletedOrUndeleted
-   uç: /api/services/app/Account/ActivateEmail
-   uç: /api/services/app/Account/ChangeAccountInfo
-   uç: /api/services/app/Account/ChangePassword
-   uç: /api/services/app/Account/Register
-   uç: /api/services/app/Account/ResetPassword
-   uç: /api/services/app/Account/SendPasswordResetCode
-   uç: /api/services/app/Ad/AdsByFilter
-   uç: /api/services/app/Ad/GetAdSourceAds
-   uç: /api/services/app/Ad/GetAdsFeatured
-   uç: /api/services/app/AdAnalytics/AdHit
-   uç: /api/services/app/AdDetail/GetAdDetail
-   uç: /api/services/app/AdDetail/GetAdUrl
-   uç: /api/services/app/AdHomePage/GetAdStatsByAdType
-   uç: /api/services/app/AdHomePage/GetAdStatsByCity
-   uç: /api/services/app/AdHomePage/GetAdStatsByExternalInstitutions
-   uç: /api/services/app/AdHomePage/GetAdsByPublishTime
-   uç: /api/services/app/AdHomePage/GetAdsFeatured
-   uç: /api/services/app/AdHomePage/GetCategoryByStats
-   uç: /api/services/app/AdHomePage/GetLeastPopularAds
+js boyutu 1607117
+===  Ad/AdsByFilter 
+ An unexpected server error occurred.",t,e,i))):(0,o.of)(null)}}return e.\u0275fac=function(t){return new(t||e)(l.\u0275\u0275inject(c.eN),l.\u0275\u0275inject(p,8))},e.\u0275prov=l.\u0275\u0275defineInjectable({token:e,factory:e.\u0275fac}),e})(),f=(()=>{class e{constructor(e,t){this.jsonParseReviver=void 0,this.http=e,this.baseUrl=null!=t?t:""}adsByFilter(e){let t=this.baseUrl+"/api/services/app/Ad/AdsByFilter";t=t.replace(/[?&]$/,"");let n={body:JSON.stringify(e),observe:"response",responseType:"blob",headers:new c.WM({"Content-Type":"application/json-patch+json",Accept:"text/plain"})};return this.http.request("post",t,n).pipe((0,r.zg)(e=>this.processAdsByFilter(e))).pipe((0,i.K)(e=>{if(!(e instanceof c.QO))return(0,s._)(e);try{return this.processAdsByFilter(e)}catch(t){return(0,s._)(t)}}))}processAdsByFilter(e){const t=e.status,n=e instanceof c.Zn?e.body:e.error instanceof Blob?e.error:void 0;let i
+===  AdDetail/GetAdDetail 
+  unexpected server error occurred.",t,e,i))):(0,o.of)(null)}}return e.\u0275fac=function(t){return new(t||e)(l.\u0275\u0275inject(c.eN),l.\u0275\u0275inject(p,8))},e.\u0275prov=l.\u0275\u0275defineInjectable({token:e,factory:e.\u0275fac}),e})(),g=(()=>{class e{constructor(e,t){this.jsonParseReviver=void 0,this.http=e,this.baseUrl=null!=t?t:""}getAdDetail(e,t){let n=this.baseUrl+"/api/services/app/AdDetail/GetAdDetail?";if(null===e)throw new Error("The parameter 'id' cannot be null.");if(void 0!==e&&(n+="id="+encodeURIComponent(""+e)+"&"),null===t)throw new Error("The parameter 'isKiwiAd' cannot be null.");void 0!==t&&(n+="isKiwiAd="+encodeURIComponent(""+t)+"&"),n=n.replace(/[?&]$/,"");let o={observe:"response",responseType:"blob",headers:new c.WM({Accept:"text/plain"})};return this.http.request("get",n,o).pipe((0,r.zg)(e=>this.processGetAdDetail(e))).pipe((0,i.K)(e=>{if(!(e instanceof c.QO))return(0,s._)(e
+===  AdHomePage/GetAdsByPublishTime 
+  of e.headers.keys())i[r]=e.headers.get(r);return 200===t?L(n).pipe((0,r.zg)(e=>{let t=null,n=""===e?null:JSON.parse(e,this.jsonParseReviver);if(Array.isArray(n)){t=[];for(let e of n)t.push(M.fromJS(e))}else t=null;return(0,o.of)(t)})):200!==t&&204!==t?L(n).pipe((0,r.zg)(e=>I("An unexpected server error occurred.",t,e,i))):(0,o.of)(null)}getAdsByPublishTime(){let e=this.baseUrl+"/api/services/app/AdHomePage/GetAdsByPublishTime";e=e.replace(/[?&]$/,"");let t={observe:"response",responseType:"blob",headers:new c.WM({Accept:"text/plain"})};return this.http.request("get",e,t).pipe((0,r.zg)(e=>this.processGetAdsByPublishTime(e))).pipe((0,i.K)(e=>{if(!(e instanceof c.QO))return(0,s._)(e);try{return this.processGetAdsByPublishTime(e)}catch(t){return(0,s._)(t)}}))}processGetAdsByPublishTime(e){const t=e.status,n=e instanceof c.Zn?e.body:e.error instanceof Blob?e.error:void 0;let i={};if(e.headers)for(let r of e.headers.keys(
+--- alan: Error("The parameter 'sorting' cannot be null.");if(void 0!==n&&(l+="Sorting="+encodeURIComponent(""+n)+"&"),null===o)throw new Error("The parameter 'skipCount' cannot be null.");if(void 0!==o&&(l+="SkipCount="+encodeURIComponent(""+o)+"&"),null===a)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==a&&(l+="MaxResultCount="+encodeURI
+--- alan: r("The parameter 'skipCount' cannot be null.");if(void 0!==o&&(l+="SkipCount="+encodeURIComponent(""+o)+"&"),null===a)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==a&&(l+="MaxResultCount="+encodeURIComponent(""+a)+"&"),l=l.replace(/[?&]$/,"");let u={observe:"response",responseType:"blob",headers:new c.WM({Accept:"text/plain"})};retur
+--- alan: Error("The parameter 'sorting' cannot be null.");if(void 0!==n&&(l+="Sorting="+encodeURIComponent(""+n)+"&"),null===o)throw new Error("The parameter 'skipCount' cannot be null.");if(void 0!==o&&(l+="SkipCount="+encodeURIComponent(""+o)+"&"),null===a)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==a&&(l+="MaxResultCount="+encodeURI
+--- alan: r("The parameter 'skipCount' cannot be null.");if(void 0!==o&&(l+="SkipCount="+encodeURIComponent(""+o)+"&"),null===a)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==a&&(l+="MaxResultCount="+encodeURIComponent(""+a)+"&"),l=l.replace(/[?&]$/,"");let u={observe:"response",responseType:"blob",headers:new c.WM({Accept:"text/plain"})};retur
+--- alan: Error("The parameter 'sorting' cannot be null.");if(void 0!==l&&(p+="Sorting="+encodeURIComponent(""+l)+"&"),null===u)throw new Error("The parameter 'skipCount' cannot be null.");if(void 0!==u&&(p+="SkipCount="+encodeURIComponent(""+u)+"&"),null===d)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==d&&(p+="MaxResultCount="+encodeURI
+--- alan: r("The parameter 'skipCount' cannot be null.");if(void 0!==u&&(p+="SkipCount="+encodeURIComponent(""+u)+"&"),null===d)throw new Error("The parameter 'maxResultCount' cannot be null.");void 0!==d&&(p+="MaxResultCount="+encodeURIComponent(""+d)+"&"),p=p.replace(/[?&]$/,"");let h={observe:"response",responseType:"blob",headers:new c.WM({Accept:"text/plain"})};retur
+POST /api/services/app/Ad/AdsByFilter -> 404 
+   
+GET /api/services/app/Ad/AdsByFilter -> 404 
+   
+POST /api/services/app/AdHomePage/GetAdsByPublishTime -> 404 
+   
+GET /api/services/app/AdHomePage/GetAdsByPublishTime -> 404 
+   
