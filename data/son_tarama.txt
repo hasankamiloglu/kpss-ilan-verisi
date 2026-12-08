@@ -3,8 +3,8 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 [tara] kamuilantakvimi.com: HATA HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
 [tara] kamuilan.sbb.gov.tr: robots.txt izin vermiyor: robots.txt izin vermiyor: https://kamuilan.sbb.gov.tr/
-[tara] Kariyer Kapısı: 25 kayıt (26 sn)
-[tara] İŞKUR: 108 kayıt (188 sn)
+[tara] Kariyer Kapısı: 23 kayıt (2 sn)
+[tara] İŞKUR: 93 kayıt (143 sn)
 [tara] Kurum sayfaları: 26 kayıt (120 sn)
-[tara] Haber (isinolsa.com): 10 kayıt (3 sn)
-[bitti] 109 ilan yazıldı (17 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kamuilantakvimi.com', 'kpssvakti.com']
+[tara] Haber (isinolsa.com): 10 kayıt (5 sn)
+[bitti] 98 ilan yazıldı (17 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kamuilantakvimi.com', 'kpssvakti.com']
