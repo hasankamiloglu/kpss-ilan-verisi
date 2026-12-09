@@ -1,12 +1,6 @@
-https://www.ilan.gov.tr/robots.txt 200 text/plain; charset=UTF-8 306
-# Crawlers  User-agent: * Disallow: Disallow: /*tebligat  # Sitemap Files Sitemap: https://www.ilan.gov.tr/sitemap/ads.xml Sitemap: https://www.ilan.gov.tr/sitemap/daily-ads.xml Sitemap: https://www.ilan.gov.tr/sitemap/categories.xml Sitemap: https://www.ilan.gov.tr/sitemap/daily-categories
-https://www.ilan.gov.tr/ilan/kategori/9/personel-alimi 200 text/html; charset=UTF-8 7926
-<!DOCTYPE html><html lang="tr"><head>     <base href="/">     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, shrink-to-fit=no">     <meta name="description" content="Basın İlan Kurumu bünyesinde faaliyete geçirilen ilan.gov.tr interne
-https://www.ilan.gov.tr/api/api/services/app/Ad/AdsByFilter?skipCount=0&maxResultCount=5 405 None 0
+https://www.ilan.gov.tr/sitemap/daily-ads.xml 404 0
 
-https://kariyerkapisi.gov.tr/ 200 text/html; charset=utf-8 12566
-  <!DOCTYPE html> <html xmlns="https://www.w3.org/1999/xhtml"> <head runat="server">     <meta name="robots" content="index, follow">     <meta name="googlebot" content="index" />     <meta charset="utf-8" />     <meta http-equiv="X-UA-Compatible" content="IE=edge" />     <meta name="viewpo
-https://kariyerkapisi.gov.tr/robots.txt 404 None 0
+0 []
+https://www.ilan.gov.tr/sitemap/categories.xml 404 0
 
-https://kamuilan.sbb.gov.tr/robots.txt HATA Yasak robots.txt izin vermiyor: https://kamuilan.sbb.gov.tr/robots.txt
-https://www.resmigazete.gov.tr/robots.txt HATA ReadTimeout The read operation timed out
+0 []
