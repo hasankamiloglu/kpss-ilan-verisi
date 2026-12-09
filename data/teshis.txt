@@ -1,40 +1,110 @@
-OK https://www.cnnturk.com/feed/rss/egitim/news toplam=35 geçen=3
-     2026-12-09 MEB AKADEMİ BAŞVURU EKRANI 2026| 15 bin öğretmen alımı başvuruları başladı mı, nereden ve nasıl yapı
-     2026-12-05 HAFTA SONU SINAV VAR MI, NE SINAVI VAR? 5-6 Aralık 2026 ÖSYM-MEB Sınav Takvimi
-     2026-12-02 MEB ORTAK SINAV TARİHLERİ: 2027 1. Dönem 2. Ortak Yazılı Sınav Takvimi Belli Oldu! 7 ve 9. Sınıflar 
-OK https://www.sabah.com.tr/rss/egitim.xml toplam=10 geçen=0
-OK https://www.hurriyet.com.tr/rss/egitim toplam=100 geçen=4
-     2026-12-08 MEB’in görevde yükseltme sözlü sınavı 22 Aralık'ta başlıyor
-     2026-12-07 KVKK’dan üniversitelere uyarı... Yoklamalarda yüz tanıma yerine, imza alınacak
-     2026-12-03 MEB 1416 burslarına başvurular başladı... 509 öğrenci yurt dışına gönderilecek
-     2026-12-08 MEB’in görevde yükseltme sözlü sınavı 22 Aralık'ta başlıyor
-OK https://www.trthaber.com/sondakika.rss toplam=50 geçen=0
-OK https://www.aa.com.tr/tr/rss/default?cat=guncel toplam=30 geçen=0
-OK https://www.aa.com.tr/tr/rss/default?cat=ekonomi toplam=30 geçen=0
-OK https://www.cnnturk.com/feed/rss/turkiye/news toplam=35 geçen=0
-OK https://www.cnnturk.com/feed/rss/ekonomi/news toplam=35 geçen=0
-OK https://www.sabah.com.tr/rss/ekonomi.xml toplam=10 geçen=0
-OK https://www.sabah.com.tr/rss/gundem.xml toplam=10 geçen=0
-OK https://www.hurriyet.com.tr/rss/ekonomi toplam=100 geçen=0
-OK https://www.hurriyet.com.tr/rss/gundem toplam=100 geçen=0
-OK https://www.ntv.com.tr/egitim.rss toplam=0 geçen=0
-OK https://www.ntv.com.tr/ekonomi.rss toplam=0 geçen=0
-OK https://www.ntv.com.tr/turkiye.rss toplam=0 geçen=0
-OK https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml toplam=20 geçen=0
-OK https://www.star.com.tr/rss/rss.asp?cid=18 toplam=10 geçen=0
-OK https://www.yenisafak.com/rss?xml=egitim toplam=0 geçen=0
-HATA https://www.haber7.com/rss/egitim: HTTPStatusError: Client error '404 Not Found' for url 'https://www.haber7.com/rss/egitim'
-For more information check:
-HATA https://www.memurlar.net/rss/haberler/: HTTPStatusError: Client error '404 Not Found' for url 'https://www.memurlar.net/rss/haberler/'
-For more information c
-kamuilantakvimi haberler: 200 31621
-    /haber/kirsehir-mucur-belediyesi-memur-alimi-2027 | Belediye Alımları · 09 Aralık 2026 · 15 Mucur Belediyesi 1 Memur Alımı Yapacak! KPSS 55 Pu
-    /haber/kuzka-4-uzman-personel-alimi-2027 | Kamu Alımları · 09 Aralık 2026 · 28 KUZKA’dan 4 Uzman Personel Alımı! Başvuru Tarihleri ve
-    /haber/kemer-belediyesi-personel-alimi-son-gun-2026 | Belediye Alımları · 07 Aralık 2026 · 200 Kemer Belediyesi Personel Alımında Son Gün! KPSS 
-    /haber/isper-51-personel-alimi-2026 | Belediye Alımları · 07 Aralık 2026 · 1354 İSPER 51 Personel Alımı Yapıyor! Başvurular 8 Ar
-    /haber/zeytinburnu-belediyesi-30-zabita-memuru-alimi-2027 | Belediye Alımları · 07 Aralık 2026 · 162 Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı 202
-    /haber/manisa-polisevi-14-personel-alimi-2026 | Kamu Alımları · 07 Aralık 2026 · 401 Manisa Polisevi 14 Personel Alımı : KPSS Şartsız 7 Ka
-    /haber/izelman-okul-oncesi-ogretmeni-alimi-2026 | Belediye Alımları · 07 Aralık 2026 · 715 İZELMAN Okul Öncesi Öğretmeni Alımı 2026: Başvuru
-    /haber/istanbul-universitesi-cerrahpasa-59-personel-alimi-2026 | Kamu Alımları · 05 Aralık 2026 · 291 İstanbul Üniversitesi-Cerrahpaşa 59 Personel Alımı Ya
-    /haber/konbeltas-103-personel-alimi-2026 | Belediye Alımları · 04 Aralık 2026 · 261 KONBELTAŞ 103 Personel Alımı 2026: 100 Komi ve 3 
-['newsletter-text', 'newsletter-desc', 'newsletter-icon-wrap', 'news-card-body', 'newsletter-info', 'newsletter-title', 'footer-newsletter-card', 'news-card-grid', 'news-index-hero']
+toplam İŞKUR pdf: 85
+================================================================================
+Bilecik Bozüyük Metristepe İmar İnşaat Eğitim Gıda Turizm Organizasyon Ticaret Limited Şirketi Pide  | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+Kartursaş Ulaşım Turz. Sağlık ve Eğitim Hiz.San.ve Tic. A.Ş. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+Mersin Seltaş İnşaat San. Tic. Ltd. Şti. 09.12.2026 | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+İsper İstanbul Personel Yönetim A.Ş. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+ATA ADANA TARIM AKADEMİ ANONİM ŞİRKETİ | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+Afyonkarahisar İsjet Jeotermal Sanayi Ticaret A.Ş. 09.12.2026 | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+BELPA A.Ş. 10.12.2026 | uzunluk 7634 
+KURUM BiLGiLERi
+EK_1
+KuRuM DışI KAMU işçi erıuı iıerı poRı,ıu
+Kurum Adı/Unvanı: BEL-PA ANKARA E r. SAĞ. Hiz. İNŞ. sNEn]i GIDA TEM. iTH. iHR
+TIC. A.s.
+Adresi:YUNUS EMRE MAH. AYAŞ ANKARA YoLU cD. HARiKALAR PARK KÜME EVLER
+SiNCAN/ ANKARA
+Telefonu: Faks no:
+Dene im Süresi: 3 Y[L
+Ba uru Tarihleri: 09.|2.2026,1,0.I2.2026
+Ba uru Adresi : isbasvuru@bel-pa.co m.tr
+ırtibat ki isi: INSAN KAYNAKLARI Unvanı:
+Telefonu: E- o sta:
+Tarafımıza isbasvuru@bel_pa.com.tr e-posta adresi üzerinden iletilen iş başvurularına uygun
+bulunan adaylar ile iletişime eçilerek bilgi verilecektir.
+MüRACAAT sADEcE MAiL YotUYLA YAPlLMAKTADlR. MAiL Dlş|NDA YAP|tAN BAşvuRULAR
+DEĞERtENDiRMEYE ALlNMAYACAKT|R.
+MÜRACAAT KoşuttARı:
+. T.C. Vatandaşı Olmak
+o Emekliliğe Hak Kazanmamış O[ııak
+ı Adli ve Arşiv Sicil Kaydı Bulunmaması
+ı En Az Lise Mezunu Olmak
+. Yetellilik Belgelerinin o|ması
+. Ankala'da İkamet Ediyor Olmak
+. MüRACAAT ııair epntsi,
+DETAYLI CV
+isbasvuru@bel-pa.com.tr
+TALEP/BAşVURU BiLGiLERi
+Açık İş Sayısı: 2Meslek Adı: TEKNİK PERsoNEL fElektrik- ElektronikJ
+Daimi): DAIMINiteliği IGeçici/
+GöRüşME/MüLIKAT BitGİLERİ
+çAtlşMA şARTLARI
+çalışma koşulları hakkında detaylı bilgi, uygun bulunan adaylarla paylaşılacaktır.
+MÜRACAAT K ULLARI
+BAşVURU içiıı crnıxıi BELGELER
+FORM oNAY BİLGitERi
+GlOA TEMizLiK JTH.l
+RA
+dı:
+a e Po BEL.PA ANKTarih:
+Adı So
+Unvanı:
+Kaşef İmza:
+.r*(xüm. €vl.r) No: 3oo st
+162 ooa 391d 
+'
+No 73525ww 6.1.e. 9.in t
+Not: Bu form işçi alımı yaplacak her lek için ayrı ayrı düzenlenerek iş arayanlara duyuru
+================================================================================
+BUCA İMAR VE İNŞAAT SANAYİ TEKNİK HİZMETLER A.Ş. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+Darıca Kent İnşaat A.Ş. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+Dikili Jeotermal Gıda Turz. Teks. Tic. ve San. A.Ş. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+KARDELEN İŞ GÜCÜ TEMİNİ İNŞ.MİM.MÜH.TUR.SAN.ve TIC. LTD. ŞTİ. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+KIRKAĞAÇ İNŞAAT VE TEMİZLİK HİZMETLERİ ANONİM ŞİRKETİ - 10/12/2026 | uzunluk 3238 
+KIRKAĞAÇ BELEDİYE BAŞKANLIĞI
+(KiTAş) KIRKAĞAç iııışaar vn rnnıizıix Hizıı,ıErınni a.ş.
+EK-l KURUM DIşI KAMU işçi mıı,ıı iı,aııı ponı,ıu
+l- 28.04.2078 gnn ve 30405 sayılı Resmi Gazete yayımlanan "İl Özel İdareleri, Belediyeler ve Bağlı Kuruluşları ile Bunlann
+Üyesi Olduğu Mahalli idare Birliklerinin Personel Çahştlrılmasına Dayalı Hizmetlerinin Gördürülmesine ilişkin Usul Ve
+Esasların 4. maddesindeki şartlarü taşımak ve herhangi bir sosyal güvenlik kurumundan emekliliğe hak kazanmamış
+olmak veya emekli olmamak ve bu durumlann tamamını taşıdığını belgelemek.
+2- Bakanlar Kuru|ıınca o9 /04 /2oI8 tarihinde kararlaşnnlan il Özel idareleri, Belediyeler ve Bağlı Kuruluşları ile Bunlann
+Üyesi olduğu Mahalli idare Birliklerinin Personel Çalışhnlmaslna Dayalı Hizmetlerinin Gördürülmesine ilişkin Usul ve
+Esaslar'ın 4. Maddesinde Belirtilen genel Şartlarü ve yukarıda belirtilen özel şartlan taşümak.
+3- Türkiye Cumhuriyeti vatandaşı olmak.
+4- 20 ile 55 yaş aralığında olmak
+5- kamu haklarından mahrum olmamak
+6- Vardiya usulü çalışabilir olmak
+z- Askerlikle ilgisi olmamak veya askerliğini erteletmiş olmak
+8- İşi yapmasına engel bir sağlık problemi bulunmamak
+9_ Müracaat tarihi itibariyle en az 6 aydır Krrkağaç İlçesinde ikamet ediyor olmak
+10- Başvuru yapan kişilerin en az İlkokul mezunu olması
+11- Müracaatlar şahsen yapılacaktır.
+l2- Çalışacak personelin listesi mülakattan sonra 6 asil 6 yedek olarak belirlenecektir.
+ı3- Bu iian tebliğ mahiyetinde olacağından, ilgililere ayrıca tebligat yap
+================================================================================
+Kemer Belediyesi Personel Ltd. Şti. | uzunluk 0 PDF taranmış görüntü
+
+================================================================================
+MERKEZEFENDİ TEM.ULAŞ.TİC.A.Ş. 10.12.2026 | uzunluk 0 dosya 6 MB'dan büyük
+
