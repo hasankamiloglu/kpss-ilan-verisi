@@ -1,12 +1,14 @@
-"""Teşhis 11: resmî kaynak uç noktaları."""
+"""Teşhis 12: ilan.gov.tr site haritası."""
+import re
 from analiz import Nazik
 nz = Nazik()
-for u in ["https://www.ilan.gov.tr/robots.txt", "https://www.ilan.gov.tr/ilan/kategori/9/personel-alimi",
-          "https://www.ilan.gov.tr/api/api/services/app/Ad/AdsByFilter?skipCount=0&maxResultCount=5",
-          "https://kariyerkapisi.gov.tr/", "https://kariyerkapisi.gov.tr/robots.txt",
-          "https://kamuilan.sbb.gov.tr/robots.txt", "https://www.resmigazete.gov.tr/robots.txt"]:
+for u in ["https://www.ilan.gov.tr/sitemap/daily-ads.xml", "https://www.ilan.gov.tr/sitemap/categories.xml"]:
     try:
-        r = nz.get(u)
-        print(u, r.status_code, r.headers.get("content-type"), len(r.text)); print(r.text[:300].replace("\n", " "))
+        r = nz.get(u); t = r.text
+        print(u, r.status_code, len(t)); print(t[:900])
+        ls = re.findall(r"<loc>([^<]+)</loc>", t); print(len(ls), ls[:8])
+        for l in ls[:2]:
+            if "/ilan/" in l:
+                d = nz.get(l); x = re.sub(r"<script[\s\S]*?</script>|<[^>]+>", " ", d.text); print(l, d.status_code, re.sub(r"\s+", " ", x)[:500])
     except Exception as e:
         print(u, "HATA", type(e).__name__, str(e)[:120])
