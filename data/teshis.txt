@@ -1,24 +1,63 @@
-200 https://kariyerkapisi.gov.tr/isealim
-   tür=text/html; charset=utf-8 boyut=18791 başlık=Kariyer Kapısı - Anasayfa
-   <!DOCTYPE html> <html xmlns="https://www.w3.org/1999/xhtml"> <head runat="server"> <meta name="robots" content="isealim, follow"> <meta name="googlebot" content="isealim" /> <meta charset="utf-8" /> <meta http-equiv="X-UA-Compatible" content
-   ilgili bağlantılar: ['/isealim']
-HATA https://isealimkariyerkapisi.cbiko.gov.tr/: ConnectError: [Errno -2] Name or service not known
-HATA https://isealimkariyerkapisi.cbiko.gov.tr/robots.txt: ConnectError: [Errno -2] Name or service not known
-200 https://www.ilan.gov.tr/ilan/kategori/
-   tür=text/html; charset=UTF-8 boyut=7966 başlık=ilan.gov.tr - Türkiye'nin İlan Portalı
-   <!DOCTYPE html><html lang="tr"><head> <base href="/"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, shrink-to-fit=no"> <meta name="description" content="Basın İlan Kurumu bünyesinde
-   ilgili bağlantılar: []
-403 https://kamuilan.sbb.gov.tr/
-   tür=text/html boyut=1881 başlık=Access Restricted
-   <!DOCTYPE html> <html> <head> <title>Access Restricted</title> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style> *{margin:0;padding:0;box-sizing:border-box} html,body{height:100} body{background:#f1f5f9;font-fam
-   ilgili bağlantılar: []
-200 https://www.iskur.gov.tr/robots.txt
-   tür=text/plain boyut=2083 başlık=
-   User-agent: * Disallow: /umbraco/ Disallow: /App_Plugins/ Disallow: /App_Data/ Disallow: /App_Code/ Disallow: /App_Start/ Disallow: /bin/ Disallow: /obj/ Disallow: /Properties/ Disallow: /config/ Disallow: /Views/ Disallow: /packages/ Disallow: /Lo
-   ilgili bağlantılar: []
-HATA https://www.resmigazete.gov.tr/robots.txt: ReadTimeout: The read operation timed out
-HATA https://www.resmigazete.gov.tr/: ReadTimeout: The read operation timed out
-HATA https://www.resmigazete.gov.tr/ilanlar: ReadTimeout: The read operation timed out
-HATA https://yerelyonetimler.csb.gov.tr/robots.txt: ConnectTimeout: timed out
-HATA https://yerelyonetimler.csb.gov.tr/: ConnectTimeout: timed out
-HATA https://yerelyonetimler.csb.gov.tr/personel-alim-ilanlari: ConnectTimeout: timed out
+200 https://www.isinolsa.com/feed
+   tür=application/rss+xml; charset=U boyut=110154 item=10
+   ['İşin Olsa | Kamu Memur Personel Alımı İlanları', 'İşin Olsa | Kamu Memur Personel Alımı İlanları', 'TÜİK Açıkladı: 81 İlden Sadece 11&#8217;i Türkiye Ortalamasını Geçebildi']
+200 https://news.google.com/rss/search?q=personel+al%C4%B1m%C4%B1+kamu&hl=tr&gl=TR&ceid=TR:tr
+   tür=application/xml; charset=utf-8 boyut=161447 item=100
+   ['"personel alımı kamu" - Google Haberler', 'Google Haberler', 'İçişleri Bakanlığı 1170 personel alımı başvuruları başladı. Başvuru nasıl yapılır, şartlar neler? - NTV Haber']
+200 https://news.google.com/rss/search?q=KPSS+memur+al%C4%B1m%C4%B1&hl=tr&gl=TR&ceid=TR:tr
+   tür=application/xml; charset=utf-8 boyut=164532 item=100
+   ['"KPSS memur alımı" - Google Haberler', 'Google Haberler', 'Aralık ayında hangi kamu kurumları personel alıyor? KPSS 70 puanla memur ve sözleşmeli personel alımı - Haberton']
+404 https://www.memurlar.net/rss/
+   tür=text/html; charset=iso-8859-9 boyut=7905 item=0
+   <!DOCTYPE html> <html> <head> <title></title> <meta http-equiv="content-language" content="tr-tr" /> <meta http-equiv="content-type" content="text/html; charset=iso-8859-9" /> <meta n
+404 https://www.memurlar.net/haber/rss/
+   tür=text/html; charset=iso-8859-9 boyut=7905 item=0
+   <!DOCTYPE html> <html> <head> <title></title> <meta http-equiv="content-language" content="tr-tr" /> <meta http-equiv="content-type" content="text/html; charset=iso-8859-9" /> <meta n
+200 https://www.kamuilantakvimi.com/robots.txt
+   tür=text/plain; charset=utf-8 boyut=324 item=0
+   User-agent: * Disallow: /admin Disallow: /admin/ Disallow: /admin/giris Disallow: /hesap/ Disallow: /hesap/giris Disallow: /hesap/kayit Disallow: /hesap/profil Disallow: /api/collector/ Disallow: /*.m
+200 https://www.kamuilantakvimi.com/haberler
+   tür=text/html; charset=utf-8 boyut=31830 item=0
+   ['Haberler - Kamu &#x130;lan Takvimi']
+404 https://www.kamuilantakvimi.com/rss
+   tür=text/html; charset=utf-8 boyut=16886 item=0
+   ['Sayfa Bulunamad&#x131; (404) - Kamu &#x130;lan Takvimi']
+200 https://www.aa.com.tr/tr/rss/default?cat=ekonomi
+   tür=application/xml boyut=21399 item=30
+   ['Anadolu Ajansı Güncel Haberler', 'Anadolu Ajansı Güncel Haberler', 'Dijital avro hesaplarında kişi başı 3 bin avro bakiye sınırı uygulanacak']
+200 https://www.trthaber.com/sondakika.rss
+   tür=text/xml; charset:utf-8;;chars boyut=54116 item=50
+   ['TRT Haber', 'TRT Haber', "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu"]
+200 https://www.hurriyet.com.tr/rss/egitim
+   tür=application/rss+xml; charset=u boyut=602245 item=100
+   ['Hürriyet', 'Hürriyet', 'Okullara ‘Akran Nezaketi Kiti’']
+200 https://www.sabah.com.tr/rss/egitim.xml
+   tür=text/xml; charset=utf-8 boyut=16074 item=10
+   ['15 bin öğretmen adayı için başvurular başladı: Milli Eğitim Akademisine alınacak', 'Matematiğe origami, Türkçe’ye istatistik girdi', 'Okullarda mutfak atölyeleri kuruluyor']
+200 https://www.haberturk.com/rss/kategori/egitim.xml
+   tür=application/xml boyut=0 item=0
+   
+404 https://www.milliyet.com.tr/rss/rssnew/egitimrss.xml
+   tür=application/xml boyut=229 item=0
+   <?xml version="1.0" encoding="UTF-8"?><Error><Code>NoSuchKey</Code><BucketName>milliyet-jobs-prod</BucketName><RequestId>tx00000a4ff630ae183b6f7-006b198a92-321c90e3-eu-tr</RequestId><HostId>321c90e3-e
+200 https://www.cnnturk.com/feed/rss/egitim/news
+   tür=text/xml boyut=46464 item=35
+   ['CNN TÜRK', 'CNN TÜRK', 'MEB AKADEMİ BAŞVURU EKRANI 2026| 15 bin öğretmen alımı başvuruları başladı mı, nereden ve nasıl yapılır?']
+HATA https://www.kariyerkapisi.gov.tr/: ConnectError: [Errno -2] Name or service not known
+HATA https://www.gsb.gov.tr/duyurular: ReadTimeout: The read operation timed out
+200 https://www.adalet.gov.tr/duyurular
+   tür=text/html; charset=utf-8 boyut=70312 item=0
+   ['T&#xDC;RK&#x130;YE CUMHUR&#x130;YET&#x130; ADALET BAKANLI&#x11E;I']
+200 https://www.jandarma.gov.tr/duyurular
+   tür=text/html; charset=utf-8 boyut=196371 item=0
+   ['T.C. İçişleri Bakanlığı Jandarma Genel Komutanlığı - Duyurular', 'Erişilebilirlik Menüsü İkonu']
+200 https://www.egm.gov.tr/duyurular
+   tür=text/html; charset=utf-8 boyut=177784 item=0
+   ['T.C. İçişleri Bakanlığı Emniyet Genel Müdürlüğü - Duyurular', 'Erişilebilirlik Menüsü İkonu']
+200 https://www.sgk.gov.tr/Duyuru/Index
+   tür=text/html; charset=utf-8 boyut=86330 item=0
+   ['Duyurular - Sosyal Güvenlik Kurumu', 'Erişilebilirlik Menüsü İkonu', 'Bağlantı Vurgula İkonu']
+HATA https://csb.gov.tr/duyurular: ConnectTimeout: timed out
+200 https://www.ogm.gov.tr/tr/duyurular
+   tür=text/html; charset=utf-8 boyut=75972 item=0
+   ['\r\n\t\r\n            Duyurular\r\n            \r\n            \r\n            Duyurular\r\n            \r\n        \r\n']
