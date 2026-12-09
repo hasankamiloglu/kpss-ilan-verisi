@@ -1,12 +1,18 @@
-"""Teşhis 9: İŞKUR PDF formları, metin örnekleri."""
+"""Teşhis 10: kamuilantakvimi haber detay sayfası yapısı."""
 import json, re
-from analiz import Nazik, metin_indir
-d = json.load(open("data/ilanlar_mobil.json", encoding="utf-8"))
-iskur = [i for i in d["ilanlar"] if i["kaynak"] == "İŞKUR" and i["link"].lower().endswith(".pdf")]
-print("toplam İŞKUR pdf:", len(iskur))
+from analiz import Nazik
 nz = Nazik()
-for i in iskur[:14]:
-    m, neden = metin_indir(nz, i["link"])
-    print("=" * 80)
-    print(i["baslik"][:100], "| uzunluk", len(m), neden)
-    print(re.sub(r"[ \t]+", " ", m)[:1500])
+h = json.load(open("data/haberler.json", encoding="utf-8"))
+ls = [x["link"] for x in h["haberler"] if "kamuilantakvimi" in x["link"]][:3]
+for l in ls:
+    print("=" * 70, l)
+    try:
+        r = nz.get(l)
+        t = r.text if hasattr(r, "text") else str(r)
+        t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", t)
+        t = re.sub(r"<[^>]+>", " ", t)
+        t = re.sub(r"\s+", " ", t)
+        i = t.find("başvuru")
+        print(len(t)); print(t[max(0, i - 600):i + 1400])
+    except Exception as e:
+        print("HATA", type(e).__name__, e)
