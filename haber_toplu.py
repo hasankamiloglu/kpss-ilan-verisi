@@ -8,7 +8,6 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import quote
 
 import app
 from analiz import Nazik, Yasak
@@ -22,7 +21,7 @@ EN_FAZLA = 150
 KAMU = ("kamu", "bakanlık", "belediye", "genel müdürlü", "başkanlığı", "üniversite", "kpss", "memur", "işkur", "iskur",
         "hastane", "jandarma", "emniyet", "polis", "müdürlüğü", "komutanlığı", "valilik", "sgk", "mahkeme", "adliye",
         "devlet", "meb", "diyanet", "tbmm", "kaymakamlık", "tcdd", "ptt", "büyükşehir", "özel idare")
-ALIM = ("alım", "alacak", "alınacak", "personel", "kadro", "ilan", "işçi", "sözleşmeli", "başvuru", "kontenjan", "sınav")
+ALIM = ("alım", "alacak", "alınacak", "personel", "kadro", "işçi", "sözleşmeli", "atama", "istihdam", "alıyor", "sınav ilanı", "giriş sınavı")
 ELE_HABER = ("ihale", "satış", "tören", "cenaze", "anma", "kutlama", "ziyaret", "tebrik", "kaza", "dolandır",
              "maaş zammı", "zam", "emekli", "ikramiye", "akademik", "öğretim üyesi", "doçent", "profesör", "borsa", "dolar")
 
@@ -60,29 +59,52 @@ def rss(nz, url, kaynak_adi, google=False):
     return out
 
 
-def google_haber(sorgu):
-    def f(nz):
-        return rss(nz, "https://news.google.com/rss/search?q=" + quote(sorgu) + "&hl=tr&gl=TR&ceid=TR:tr", "Google Haberler", True)
-    return f
-
-
 def isinolsa(nz):
     return rss(nz, "https://www.isinolsa.com/feed", "isinolsa.com")
+
+
+def kamuilantakvimi_haber(nz):
+    from selectolax.lexbor import LexborHTMLParser as HTMLParser
+    out, goruldu = [], set()
+    for sayfa in range(1, 5):
+        url = "https://www.kamuilantakvimi.com/haberler" + ("" if sayfa == 1 else f"?Page={sayfa}")
+        r = nz.get(url)
+        r.raise_for_status()
+        yeni = 0
+        for a in HTMLParser(r.text).css("a"):
+            href = a.attributes.get("href") or ""
+            if not href.startswith("/haber/") or href in goruldu:
+                continue
+            m = re.match(r"^(.*?)\s*·\s*(\d{1,2} \S+ \d{4})\s*·\s*\d+\s+(.+)$", app.temiz(a.text()))
+            if not m:
+                continue
+            goruldu.add(href)
+            yeni += 1
+            out.append({"baslik": m.group(3), "kaynak": "kamuilantakvimi.com", "tur": "haber", "ozel": True,
+                        "link": "https://www.kamuilantakvimi.com" + href, "tarih": app.tarih_coz(m.group(2)) or ""})
+        if not yeni:
+            break
+    return out
+
+
+def basliktaki_tarih(b):
+    m = re.search(r"(\d{2})[./](\d{2})[./](20\d{2})", b)
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
 
 
 def duyurular(nz):
     out = []
     for i in app.sayfalar_tara(nz):
-        out.append({"baslik": i["baslik"], "kaynak": i["kaynak"], "tur": "duyuru", "link": i["link"], "tarih": ""})
+        out.append({"baslik": i["baslik"], "kaynak": i["kaynak"], "tur": "duyuru", "link": i["link"], "tarih": basliktaki_tarih(i["baslik"])})
     return out
 
 
 KAYNAKLAR = (
     ("Kurum duyuruları", duyurular),
+    ("kamuilantakvimi.com haberleri", kamuilantakvimi_haber),
     ("isinolsa.com", isinolsa),
-    ("Google Haberler: personel alımı", google_haber("personel alımı kamu")),
-    ("Google Haberler: KPSS", google_haber("KPSS memur alımı")),
-    ("Google Haberler: işçi alımı", google_haber("kamu işçi alımı")),
+    ("CNN Türk eğitim", lambda nz: rss(nz, "https://www.cnnturk.com/feed/rss/egitim/news", "CNN Türk")),
+    ("Hürriyet eğitim", lambda nz: rss(nz, "https://www.hurriyet.com.tr/rss/egitim", "Hürriyet")),
 )
 
 
@@ -118,10 +140,16 @@ def main():
     sinir = (bugun - timedelta(days=OMUR_GUN)).isoformat()
     yeni = []
     for h in ham:
-        if not h["baslik"] or not h["link"] or not ilgili(h["baslik"]):
+        if not h["baslik"] or not h["link"]:
+            continue
+        if h.get("ozel"):   # kamuilantakvimi haberleri zaten alım haberi; yalnız akademik kadroları ele
+            if "akademik" in tr_kucuk(h["baslik"]) or "öğretim üyesi" in tr_kucuk(h["baslik"]):
+                continue
+        elif not ilgili(h["baslik"]):
             continue
         hid = hashlib.sha1((h["link"] or h["baslik"]).encode()).hexdigest()[:16]
         onceki = eski.get(hid)
+        h.pop("ozel", None)
         h["id"] = hid
         h["gorulme"] = onceki["gorulme"] if onceki else bugun.isoformat()
         tarih = h["tarih"] or h["gorulme"]
