@@ -1,6 +1,6 @@
 [haber] Kurum duyuruları: 26
+[haber] kamuilantakvimi.com haberleri: 36
 [haber] isinolsa.com: 10
-[haber] Google Haberler: personel alımı: robots.txt izin vermiyor
-[haber] Google Haberler: KPSS: robots.txt izin vermiyor
-[haber] Google Haberler: işçi alımı: robots.txt izin vermiyor
-[bitti] 8 haber yazıldı.
+[haber] CNN Türk eğitim: 35
+[haber] Hürriyet eğitim: 100
+[bitti] 40 haber yazıldı.

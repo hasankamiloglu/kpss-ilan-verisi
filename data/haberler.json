@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T20:10+03:00",
+ "guncelleme": "2026-12-09T20:16+03:00",
  "bugun": "2026-12-09",
  "kaynaklar": [
   {
@@ -8,72 +8,27 @@
    "hata": ""
   },
   {
+   "kaynak": "kamuilantakvimi.com haberleri",
+   "sayi": 36,
+   "hata": ""
+  },
+  {
    "kaynak": "isinolsa.com",
    "sayi": 10,
    "hata": ""
   },
   {
-   "kaynak": "Google Haberler: personel alımı",
-   "sayi": 0,
-   "hata": "robots.txt izin vermiyor"
+   "kaynak": "CNN Türk eğitim",
+   "sayi": 35,
+   "hata": ""
   },
   {
-   "kaynak": "Google Haberler: KPSS",
-   "sayi": 0,
-   "hata": "robots.txt izin vermiyor"
-  },
-  {
-   "kaynak": "Google Haberler: işçi alımı",
-   "sayi": 0,
-   "hata": "robots.txt izin vermiyor"
+   "kaynak": "Hürriyet eğitim",
+   "sayi": 100,
+   "hata": ""
   }
  ],
  "haberler": [
-  {
-   "baslik": "2026 Yılı Açıktan İcra Müdür ve İcra Müdür Yardımcılığı Sınav İlanı -03/10/2026 İcra İşleri Dairesi Başkanlığı",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://iidb.adalet.gov.tr/Home/SayfaDetay/2026-yili-aciktan-icra-mudur-ve-icra-mudur-yardimciligi-sinav-ilani02102026113030",
-   "tarih": "",
-   "id": "f9617ab1d542d9c9",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Bakanlık Merkez Teşkilatı ve Ankara Bekir Bozdağ Personel Eğitim Merkezi Müdürlüğü Destek Personeli (Şoför) Uygulamalı Sınav Yeri ve Tarihlerine İlişkin Duyuru -28/07/2026 Personel Genel Müdürlüğü",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanlik-merkez-teskilati-ve-ankara-personel-egitim-merkezi-mudurlugu-destek-personeli-so27072026053425",
-   "tarih": "",
-   "id": "96af95ef4f6324af",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Bakanlığımız Merkez Teşkilatı ve Personel Eğitim Merkezi Müdürlükleri ile Adli Destek ve Mağdur Hizmetleri Müdürlüklerinde Çalıştırılmak Üzere Sözleşmeli Personel Alımı -17/07/2026 Personel Genel Müdürlüğü",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
-   "tarih": "",
-   "id": "1381b35186adb86c",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Sözleşmeli İcra Kâtipliği Uygulamalı Sınav Metinleri ve Değerlendirme Kriterleri -14/07/2026 İcra İşleri Dairesi Başkanlığı",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://iidb.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-icra-k-tipligi-uygulamali-sinav-metinleri-ve-degerlendirme-kriterleri14072026104802",
-   "tarih": "",
-   "id": "dceb0c748922c22b",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Sözleşmeli Zabıt Katibi Uygulamalı Sınav Metinleri ve Değerlendirme Kriterleri -13/07/2026 Personel Genel Müdürlüğü",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-zabit-katibi-uygulamali-sinav-metinleri-ve-degerlendirme-kriterleri13072026120135",
-   "tarih": "",
-   "id": "1dce61a8b5b0b844",
-   "gorulme": "2026-12-09"
-  },
   {
    "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
    "kaynak": "Emniyet Genel Müdürlüğü",
@@ -93,12 +48,345 @@
    "gorulme": "2026-12-09"
   },
   {
-   "baslik": "MEB Akademisinde 15 Bin Öğretmen Adayı İçin Başvurular Başladı",
-   "kaynak": "isinolsa.com",
+   "baslik": "Mucur Belediyesi 1 Memur Alımı Yapacak! KPSS 55 Puan Yeterli Kırşehir Mucur Belediyesi, lisans mezunları arasından 1 memur alımı yapacak. Başvurularda 2026 KPSS P3 puan türünden en az 55 puan ve B sınıfı sürücü belgesi şartı aranıyor. Başvurular 18-20 Ocak 2027 tarihleri arasında alınacak. Yazılı sınav ise 18 Şubat 2027 tarihinde.",
+   "kaynak": "kamuilantakvimi.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/meb-akademisinde-15-bin-ogretmen-adayi-icin-basvurular-basladi/",
+   "link": "https://www.kamuilantakvimi.com/haber/kirsehir-mucur-belediyesi-memur-alimi-2027",
    "tarih": "2026-12-09",
-   "id": "d42dc461b4b8c03f",
+   "id": "fbeab0ac157f3926",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "KUZKA’dan 4 Uzman Personel Alımı! Başvuru Tarihleri ve Şartlar Açıklandı Kuzey Anadolu Kalkınma Ajansı (KUZKA), 4 uzman personel alımı yapacak. KPSS'den en az 80, İngilizce YDS veya e-YDS'den en az 70 puan şartı aranıyor. Başvurular 24 Aralık 2026 ile 14 Ocak 2027 tarihleri arasında Kariyer Kapısı üzerinden yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/kuzka-4-uzman-personel-alimi-2027",
+   "tarih": "2026-12-09",
+   "id": "1929a75034835792",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "MEB AKADEMİ BAŞVURU EKRANI 2026| 15 bin öğretmen alımı başvuruları başladı mı, nereden ve nasıl yapılır?",
+   "kaynak": "CNN Türk",
+   "tur": "haber",
+   "link": "https://www.cnnturk.com/egitim/meb-akademi-basvuru-ekrani-2026-15-bin-ogretmen-alimi-basvurulari-basladi-mi-nereden-ve-nasil-yapilir-3504337",
+   "tarih": "2026-12-09",
+   "id": "c785f576ba047b0f",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Kemer Belediyesi Personel Alımında Son Gün! KPSS Şartı Olmadan 5 Personel Alınacak Kemer Belediyesi Personel Ltd. Şti. bünyesinde 4 çocuk gelişimcisi ve 1 okul öncesi öğretmeni olmak üzere toplam 5 personel alınacak. Başvurular 7 Aralık 2026 saat 17.30'da sona eriyor. Adayların Kemer'de ikamet etmesi ve ilgili bölümlerden mezun olması gerekiyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/kemer-belediyesi-personel-alimi-son-gun-2026",
+   "tarih": "2026-12-07",
+   "id": "469dced938c09ef4",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İSPER 51 Personel Alımı Yapıyor! Başvurular 8 Aralık'ta Bitiyor İSPER A.Ş., İstanbul genelinde 51 daimi personel alımı yapacak. Genel başvuru, engelli personel ve İnsan Kaynakları Uzmanı kadroları için başvurular 4-8 Aralık 2026 tarihleri arasında Kariyer İBB üzerinden alınacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/isper-51-personel-alimi-2026",
+   "tarih": "2026-12-07",
+   "id": "88b7e1bcc0a852cd",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı 2027: KPSS 70 Puan Şartı! Zeytinburnu Belediyesi, 2027 yılında 27 erkek ve 3 kadın olmak üzere toplam 30 zabıta memuru alacak. Ön lisans mezunlarının başvurabileceği alımda 2026 KPSS P93 puan türünden en az 70 puan şartı aranıyor. Başvurular 11-13 Ocak 2027 tarihleri arasında şahsen yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/zeytinburnu-belediyesi-30-zabita-memuru-alimi-2027",
+   "tarih": "2026-12-07",
+   "id": "28bd66e231730265",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Manisa Polisevi 14 Personel Alımı : KPSS Şartsız 7 Kadro! Manisa Polisevi Şube Müdürlüğü, 2026 yılında 7 farklı meslek grubunda toplam 14 daimi işçi alacak. KPSS şartı aranmayan alımlarda aşçı, garson, bulaşıkçı, aşçı yardımcısı, erkek berberi, yemekhane servis işçisi ve bahçe bakım elemanı kadroları bulunuyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/manisa-polisevi-14-personel-alimi-2026",
+   "tarih": "2026-12-07",
+   "id": "4430d6cd78b70dc9",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İZELMAN Okul Öncesi Öğretmeni Alımı 2026: Başvurular Başladı! İzmir Büyükşehir Belediyesi iştiraki İZELMAN A.Ş., okul öncesi öğretmeni alımı yapıyor. Başvurular 7-9 Aralık 2026 tarihleri arasında alınacak. Adayların ilgili lisans bölümlerinden mezun olması, en az 1 yıl deneyim sahibi olması ve İzmir'de ikamet etmesi gerekiyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/izelman-okul-oncesi-ogretmeni-alimi-2026",
+   "tarih": "2026-12-07",
+   "id": "6a218d6ea9c20b5d",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "KVKK’dan üniversitelere uyarı... Yoklamalarda yüz tanıma yerine, imza alınacak",
+   "kaynak": "Hürriyet",
+   "tur": "haber",
+   "link": "https://www.hurriyet.com.tr/egitim/kvkkdan-universitelere-uyari-yoklamalarda-yuz-tanima-yerine-imza-alinacak-43405082",
+   "tarih": "2026-12-07",
+   "id": "93e8a74fc276f24e",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İstanbul Üniversitesi-Cerrahpaşa 59 Personel Alımı Yapacak: Son Başvuru 22 Aralık İstanbul Üniversitesi-Cerrahpaşa, 2026 yılı kapsamında 56 hemşire, 2 makine bakım onarım teknisyeni ve 1 destek personeli olmak üzere toplam 59 sözleşmeli personel alacak. Başvurular 5-22 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/istanbul-universitesi-cerrahpasa-59-personel-alimi-2026",
+   "tarih": "2026-12-05",
+   "id": "7ba202dca93553c3",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "KONBELTAŞ 103 Personel Alımı 2026: 100 Komi ve 3 Pasta Ustası Alınacak Konya Büyükşehir Belediyesi iştiraki KONBELTAŞ, 100 servis personeli (komi) ve 3 pasta ustası olmak üzere toplam 103 personel alımı yapıyor. Başvurular 3-11 Aralık 2026 tarihleri arasında çevrim içi veya şahsen yapılabilecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/konbeltas-103-personel-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "518c83f110e910c4",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 10 Avukat Alıyor! KPSS 70 Puanla Başvuru Fırsatı! Doğa Koruma ve Millî Parklar Genel Müdürlüğü, 2026 yılında 10 avukat alımı yapacak. Başvurular 4 Aralık'ta başlayıp 13 Aralık 2026 saat 23.59'da sona erecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/dkmp-10-avukat-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "d99eae6e1c70f463",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 12 Biyolog Alımı 2026: KPSS 70 Puan Şartı! Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, 2026 yılında 12 biyolog alımı yapacak. KPSSP3 puan türünden en az 70 puan şartı aranan alımda başvurular 4-13 Aralık 2026 tarihleri arasında gerçekleştirilecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-12-biyolog-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "763f246e26b41cb1",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 25 Veteriner Hekim Alımı Yapıyor! KPSS 70 Puan Şartı ve Başvuru Tarihleri Tarım ve Orman Bakanlığına bağlı DKMP, 2026 yılında 25 sözleşmeli veteriner hekim alacak. Başvurular 4-13 Aralık tarihleri arasında Kariyer Kapısı üzerinden yapılacak. Adaylardan KPSS P3 puan türünde en az 70 puan şartı aranıyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/dkmp-25-veteriner-hekim-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "3f3a78f70a83fb24",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 2026 Teknisyen ve Tekniker Alımı: KPSS 50 ve 70 Puan Şartı! Tarım ve Orman Bakanlığına bağlı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, 2026 yılında teknisyen ve tekniker kadrolarında personel alımı yapıyor. KPSS P94 puan türünden en az 50, KPSS P93 puan türünden en az 70 puan şartı aranan alımda başvurular 4-13 Aralık'ta yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-teknisyen-tekniker-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "128c4f6462857aa1",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 63 Mühendis Alımı 2026: KPSS 70 Puan Şartı! Tarım ve Orman Bakanlığına bağlı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, 2026 yılı personel alımı kapsamında 63 mühendis istihdam edecek. Orman, harita, inşaat ve farklı mühendislik bölümlerinden mezun adaylar için KPSSP3 en az 70 puan şartı aranıyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-63-muhendis-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "8cf46d495bad2eb1",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 36 Güvenlik Görevlisi Alıyor! KPSS 50 Puanla Başvuru Fırsatı Doğa Koruma ve Millî Parklar Genel Müdürlüğü bünyesinde 36 koruma ve güvenlik görevlisi alınacak. KPSS P94'ten en az 50 puan şartı aranan alımda başvurular 4-13 Aralık 2026 tarihleri arasında yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/dkmp-36-guvenlik-gorevlisi-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "22e3a0f1814d53ee",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 86 Orman Muhafaza Memuru Alımı 2026! KPSS 70 Puan Şartı Doğa Koruma ve Millî Parklar Genel Müdürlüğü (DKMP), 2026 yılı sözleşmeli personel alımı kapsamında 86 orman muhafaza memuru istihdam edecek. KPSS P93 puan türünden en az 70 puan şartının arandığı alımda başvuruların 4-13 Aralık 2026 tarihleri arasında alınması planlanıyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-86-orman-muhafaza-memuru-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "bc17dccec1370537",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 150 Destek Personeli Alımı 2026: KPSS 50 Puan Şartı! Doğa Koruma ve Millî Parklar Genel Müdürlüğü, 2026 yılında taşra teşkilatında 150 destek personeli alacak. Ankara merkez teşkilatındaki 16 destek personeli kontenjanıyla birlikte toplam sayı 166'ya ulaşıyor. Başvurular, 4-13 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-150-destek-personeli-alimi-2026",
+   "tarih": "2026-12-04",
+   "id": "8ee604faf6368a21",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Eyyübiye Belediyesi 9 Zabıta Memuru Alımı Yapacak! KPSS 60 Puan Şartı Şanlıurfa Eyyübiye Belediyesi, 3 kadın ve 6 erkek olmak üzere 9 zabıta memuru alacak. Başvurular 7-10 Aralık 2026 tarihlerinde şahsen yapılacak. Adaylarda lisans mezuniyeti, KPSS P3'ten en az 60 puan ve B sınıfı ehliyet şartı aranıyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/eyyubiye-belediyesi-memur-alimi-2026-9-zabita",
+   "tarih": "2026-12-03",
+   "id": "94c283933aa97b0c",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İzmir Konak Belediyesi 50 İşçi Alımı Yapıyor! 40 Beden İşçisi, 10 Şoför Alınacak İzmir Konak Belediyesi, İŞKUR üzerinden 40 beden işçisi ve 10 şoför-yük taşıma personeli olmak üzere toplam 50 geçici işçi alacak. Başvurular 2-7 Aralık 2026 tarihlerinde yapılacak. KPSS şartı bulunmayan alımlarda kadroya göre eğitim, ikamet, ehliyet ve deneyim koşulları aranıyor",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/izmir-konak-belediyesi-50-isci-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "681467f77bb7d204",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Gerede Belediyesi Lise Mezunu Zabıta Memuru Alıyor! KPSS 70 Puan Şartı Bolu Gerede Belediyesi, 1 zabıta memuru alımı gerçekleştirecek. Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri veya Kimya Teknolojisi mezunlarından KPSS P94 en az 70 puan ve B sınıfı ehliyet şartıyla başvuru alınacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/gerede-belediyesi-lise-mezunu-zabita-memuru-alimi",
+   "tarih": "2026-12-03",
+   "id": "d1c7374fc77d8b2d",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "ETİMKENT 10 İşçi Alımı Yapacak! KPSS Şartı Yok ETİMKENT Yapı Maden San. ve Tic. A.Ş., Ankara'da 4 farklı meslek grubunda toplam 10 daimi işçi alacak. Başvurular 4-5 Aralık 2026 tarihlerinde e-posta üzerinden yapılacak. Başvuru şartları, kadro dağılımı ve başvuru adresi haberimizde.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/etimkent-10-daimi-isci-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "721c3bd37d9dcfb4",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "KGM(Karayolları Genel Müdürlüğü) 14 Personel Alımı Başladı! KPSS 70 Puanla Mühendis ve Büro Personeli Alınacak Karayolları Genel Müdürlüğü, 2026 yılında 14 sözleşmeli personel alacak. Mühendis, tekniker ve büro personeli kadroları için KPSS'den en az 70 puan şartı aranıyor. Başvurular 17 Aralık 2026'ya kadar Kariyer Kapısı üzerinden yapılabilecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/karayollari-genel-mudurlugu-14-personel-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "4d9208fdbb1f7998",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İzmir Büyükşehir Belediyesi İZELMAN 21 Engelli Otopark Görevlisi Alıyor! Başvurular Başladı İzmir Büyükşehir Belediyesi iştiraki İZELMAN, bünyesinde görevlendirilmek üzere 21 engelli otopark görevlisi alımı yapacak. En az lise mezuniyeti ve 2 yıl deneyim şartının arandığı ilanda başvurular 3-5 Aralık 2026 tarihleri arasında online olarak alınacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/izelman-21-engelli-otopark-gorevlisi-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "03cd6b1a43416d78",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "MEB 450 Sözleşmeli Eğitim Personeli Alımı Yapacak! Kimler Başvurabilir, Şartlar Neler? Millî Eğitim Bakanlığı, Millî Eğitim Akademisi bünyesinde 450 sözleşmeli eğitim personeli alımı yapacak. Kontenjanların 355'i Bakanlık kadrolarına, 95'i öğretim üyelerine ayrıldı. Başvurular 1-4 Aralık 2026 tarihlerinde alınacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/meb-450-sozlesmeli-egitim-personeli-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "4df6f8904d13f305",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alıyor! Başvurular 21 Aralık’ta Başlıyor Sağlık Bakanlığı Teftiş Kurulu Başkanlığı bünyesinde 35 müfettiş yardımcısı alımı yapılacak. İİBF ve ilgili fakülte mezunları için 20, Hukuk Fakültesi mezunları için 15 kontenjan ayrıldı. Adaylardan ilgili KPSS puan türünden en az 80 puan almaları isteniyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/saglik-bakanligi-35-mufettis-yardimcisi-alimi-2026",
+   "tarih": "2026-12-03",
+   "id": "b9366826724e35e5",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "SGK 50 Müfettiş Yardımcısı Alımı Yapacak! Başvurular 7 Aralık’ta Başlıyor Sosyal Güvenlik Kurumu (SGK), 50 müfettiş yardımcısı alımı gerçekleştirecek. Başvurular 7-18 Aralık 2026 tarihleri arasında alınacak. Adaylardan KPSS P43 veya P48 puan türünden en az 80 puan şartı aranırken yazılı sınav 16-17 Ocak 2027 tarihlerinde yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/sgk-50-mufettis-yardimcisi-alimi-2026",
+   "tarih": "2026-12-02",
+   "id": "4772b2570f56ea03",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İSKİ 5 Müfettiş Yardımcısı Alımı Yapacak! KPSS 70 Puan Şartı İstanbul Su ve Kanalizasyon İdaresi (İSKİ), 5 müfettiş yardımcısı alımı gerçekleştirecek. Adaylarda KPSS P48 puan türünden en az 70 puan şartı aranıyor. Başvurular 21-28 Aralık 2026 tarihleri arasında yapılacak. Yazılı sınavın 11 Ocak 2027 tarihinde gerçekleştirilmesi planlanıyor",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/iski-5-mufettis-yardimcisi-alimi-2026-basvuru-sartlari",
+   "tarih": "2026-12-02",
+   "id": "0f7d8b5e1b47d065",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Türkiye Bilimler Akademisi 5 TÜBA Uzmanı Alımı Yapacak! Başvurular 4 Aralık'ta Başlıyor Türkiye Bilimler Akademisi, Ankara ve İstanbul'da görevlendirilmek üzere 5 TÜBA Uzmanı alacak. Doktora veya tezli yüksek lisans ve mesleki deneyim şartlarının arandığı ilanda, İngilizce YDS'den en az C düzeyi isteniyor. Başvurular 4-14 Aralık 2026 tarihleri arasında yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/turkiye-bilimler-akademisi-5-uzman-alimi-2026",
+   "tarih": "2026-12-02",
+   "id": "ce9ee2b5b4237a85",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Et ve Süt Kurumu 15 İşçi Alımı Başladı! 7 Şehirde KPSS Şartsız Başvuru Fırsatı Et ve Süt Kurumu, 2026 yılında Ankara, İstanbul, Adana, Erzurum, Erzincan, Van ve Diyarbakır'da toplam 15 sürekli işçi alımı gerçekleştiriyor. Şoför, iklimlendirme, makine bakım ve beden işçisi kadrolarını kapsayan alımlarda başvurular 2-7 Aralık 2026 tarihleri arasında.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/et-ve-sut-kurumu-15-isci-alimi-2026",
+   "tarih": "2026-12-02",
+   "id": "b0fb71721f64c466",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "İBB İSPER'den 50 Daimi Öğretmen Alımı! Başvurular 2 Aralık'ta Başlıyor İstanbul Büyükşehir Belediyesi İSPER A.Ş., 50 daimi okul öncesi öğretmeni alımı yapacak. Yeni mezun ve deneyimli adayların başvurabileceği ilanda başvurular 2-9 Aralık 2026 tarihleri arasında KariyerİBB üzerinden alınacak. Başvuru şartları ve çalışma koşulları açıklandı.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/ibb-50-daimi-ogretmen-alimi-basvuru-sartlari-2026",
+   "tarih": "2026-12-01",
+   "id": "1b6a109f449a9b3c",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "TÜRASAŞ 100 Daimi İşçi Alımı Yapıyor! Başvuru Şartları ve Kadro Dağılımı Türkiye Raylı Sistem Araçları Sanayi A.Ş. (TÜRASAŞ), Sakarya Bölge Müdürlüğünde görevlendirilmek üzere 7 meslek grubunda 100 daimi işçi alacak. Başvurular 4 Aralık 2026 tarihinde sona erecek. Adaylar, ilan şartlarına göre İŞKUR üzerinden başvuru yapabilecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/turasas-100-daimi-isci-alimi-2026-basvuru-sartlari",
+   "tarih": "2026-12-01",
+   "id": "9e3878e9960337bb",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Bandırma Onyedi Eylül Üniversitesi 7 Personel Alımı Yapacak! KPSS 60 Puan Şartı Bandırma Onyedi Eylül Üniversitesi, 5 temizlik personeli ile 2 mesleki destek personeli olmak üzere toplam 7 sözleşmeli personel alacak. En az 60 KPSS P94 puanı şartı aranan alımda başvurular 15 Aralık 2026 saat 13.00'e kadar devam edecek.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi",
+   "tarih": "2026-11-30",
+   "id": "1bd25590391c9b9d",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Dicle Kalkınma Ajansı 4 Uzman Personel Alımı Yapacak! Başvurular Aralık'ta Dicle Kalkınma Ajansı, 2026 yılında 4 uzman personel alacak. KPSS'den en az 80, İngilizce YDS'den 70 puan şartı aranıyor. Başvurular 4-18 Aralık 2026 tarihleri arasında yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/dicle-kalkinma-ajansi-4-uzman-personel-alimi-2026",
+   "tarih": "2026-11-30",
+   "id": "53747b76e7dde2e5",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Ankara Büyükşehir Belediyesi 5 Müfettiş Yardımcısı Alımı Yapacak! Ankara Büyükşehir Belediyesi, 5 müfettiş yardımcısı alımı gerçekleştirecek. Başvurular 23 Kasım-4 Aralık 2026 tarihleri arasında yapılacak. Adaylarda KPSS P48 puan türünden en az 75 puan ve ilgili lisans bölümlerinden mezuniyet şartı aranacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/ankara-buyuksehir-belediyesi-5-mufettis-yardimcisi-alimi-46fb6e",
+   "tarih": "2026-11-30",
+   "id": "9bb023c690b6c758",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Beylikdüzü Belediyesi 10 İşçi Alımı Yapıyor! KPSS Şartı Yok Beylikdüzü Belediyesi Personel A.Ş. 10 daimi beden işçisi alacak. KPSS ve deneyim şartı aranmayan alımda en az ilkokul mezunu, 45 yaşını geçmemiş ve Beylikdüzü'nde ikamet eden adaylar başvurabilecek. Başvurular 1-31 Aralık 2026 tarihleri arasında yapılacak.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/beylikduzu-belediyesi-10-isci-alimi",
+   "tarih": "2026-11-30",
+   "id": "ab0a33915bc68327",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı 2026! KPSS 70 Puan Şartı Bursa Büyükşehir Belediyesi 90 zabıta memuru alımı için başvurular 4-8 Ocak 2027 tarihleri arasında yapılacak. En az 70 KPSS puanı şartıyla gerçekleştirilecek alımda ön lisans ve lisans mezunlarına yönelik kadrolar bulunuyor.",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi-2026",
+   "tarih": "2026-11-29",
+   "id": "fb62683084b4a4d9",
    "gorulme": "2026-12-09"
   }
  ]
