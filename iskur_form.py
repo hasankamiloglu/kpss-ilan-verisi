@@ -24,13 +24,19 @@ def form_coz(metin):
         except Exception:
             pass
     ogr = None
-    for kalip, d in (
+    r = re.search(r"en az\s+(\w+(?:\s+\w+)?)\s+mezun", t)
+    if r:
+        w = r.group(1)
+        ogr = ("lisans" if w.startswith("lisans") else "onlisans" if "ön" in w or w.startswith("önlisans")
+               else "lise" if w.startswith("lise") else "ortaokul" if w.startswith(("ortaokul", "ilköğretim"))
+               else "ilkokul" if w.startswith("ilkokul") else None)
+    for kalip, d in (() if ogr else (
         (r"lisans mezunu|fakülte(?:si)? mezunu|fakülte mezunu", "lisans"),
         (r"ön ?lisans|myo mezunu|meslek yüksek", "onlisans"),
         (r"lise mezunu|ortaöğretim|lise ve dengi|mesleki ve teknik anadolu", "lise"),
         (r"ortaokul|ilköğretim mezunu", "ortaokul"),
         (r"ilkokul mezunu|okur yazar|ilkokul", "ilkokul"),
-    ):
+    )):
         if re.search(kalip, t):
             ogr = d
             break
