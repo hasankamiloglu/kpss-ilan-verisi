@@ -1,6 +1,6 @@
-https://www.ilan.gov.tr/sitemap/daily-ads.xml 404 0
-
-0 []
-https://www.ilan.gov.tr/sitemap/categories.xml 404 0
-
-0 []
+============================================================ https://www.kamuilantakvimi.com/ilanlar/elazig-il-ozel-idaresi-3-sozlesmeli-personel-alimi-2026 85
+BAŞ:  Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable. 
+HEAD:  Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable. 
+============================================================ https://www.kamuilantakvimi.com/ilanlar/ibb-50-daimi-okul-oncesi-ogretmeni-alimi-2026 85
+BAŞ:  Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable. 
+HEAD:  Service Unavailable Service Unavailable HTTP Error 503. The service is unavailable. 
