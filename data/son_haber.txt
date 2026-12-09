@@ -1,0 +1,6 @@
+[haber] Kurum duyuruları: 26
+[haber] isinolsa.com: 10
+[haber] Google Haberler: personel alımı: robots.txt izin vermiyor
+[haber] Google Haberler: KPSS: robots.txt izin vermiyor
+[haber] Google Haberler: işçi alımı: robots.txt izin vermiyor
+[bitti] 8 haber yazıldı.

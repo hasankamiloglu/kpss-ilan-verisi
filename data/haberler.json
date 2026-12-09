@@ -1,0 +1,105 @@
+{
+ "guncelleme": "2026-12-09T20:10+03:00",
+ "bugun": "2026-12-09",
+ "kaynaklar": [
+  {
+   "kaynak": "Kurum duyuruları",
+   "sayi": 26,
+   "hata": ""
+  },
+  {
+   "kaynak": "isinolsa.com",
+   "sayi": 10,
+   "hata": ""
+  },
+  {
+   "kaynak": "Google Haberler: personel alımı",
+   "sayi": 0,
+   "hata": "robots.txt izin vermiyor"
+  },
+  {
+   "kaynak": "Google Haberler: KPSS",
+   "sayi": 0,
+   "hata": "robots.txt izin vermiyor"
+  },
+  {
+   "kaynak": "Google Haberler: işçi alımı",
+   "sayi": 0,
+   "hata": "robots.txt izin vermiyor"
+  }
+ ],
+ "haberler": [
+  {
+   "baslik": "2026 Yılı Açıktan İcra Müdür ve İcra Müdür Yardımcılığı Sınav İlanı -03/10/2026 İcra İşleri Dairesi Başkanlığı",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://iidb.adalet.gov.tr/Home/SayfaDetay/2026-yili-aciktan-icra-mudur-ve-icra-mudur-yardimciligi-sinav-ilani02102026113030",
+   "tarih": "",
+   "id": "f9617ab1d542d9c9",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Bakanlık Merkez Teşkilatı ve Ankara Bekir Bozdağ Personel Eğitim Merkezi Müdürlüğü Destek Personeli (Şoför) Uygulamalı Sınav Yeri ve Tarihlerine İlişkin Duyuru -28/07/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanlik-merkez-teskilati-ve-ankara-personel-egitim-merkezi-mudurlugu-destek-personeli-so27072026053425",
+   "tarih": "",
+   "id": "96af95ef4f6324af",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Bakanlığımız Merkez Teşkilatı ve Personel Eğitim Merkezi Müdürlükleri ile Adli Destek ve Mağdur Hizmetleri Müdürlüklerinde Çalıştırılmak Üzere Sözleşmeli Personel Alımı -17/07/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
+   "tarih": "",
+   "id": "1381b35186adb86c",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Sözleşmeli İcra Kâtipliği Uygulamalı Sınav Metinleri ve Değerlendirme Kriterleri -14/07/2026 İcra İşleri Dairesi Başkanlığı",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://iidb.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-icra-k-tipligi-uygulamali-sinav-metinleri-ve-degerlendirme-kriterleri14072026104802",
+   "tarih": "",
+   "id": "dceb0c748922c22b",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "Sözleşmeli Zabıt Katibi Uygulamalı Sınav Metinleri ve Değerlendirme Kriterleri -13/07/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-zabit-katibi-uygulamali-sinav-metinleri-ve-degerlendirme-kriterleri13072026120135",
+   "tarih": "",
+   "id": "1dce61a8b5b0b844",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
+   "kaynak": "Emniyet Genel Müdürlüğü",
+   "tur": "duyuru",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi",
+   "tarih": "",
+   "id": "c969862343764239",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "19 Kasım 2026 Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Giriş Sınavı Duyurusu REHBERLİK VE TEFTİŞ BAŞKANLIĞI",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumu-Mufettis-Yardimciligi-Giris-Sinavi-Duyurusu-2026-11-23-09-54-59",
+   "tarih": "",
+   "id": "47e3ecdda8c91d02",
+   "gorulme": "2026-12-09"
+  },
+  {
+   "baslik": "MEB Akademisinde 15 Bin Öğretmen Adayı İçin Başvurular Başladı",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/meb-akademisinde-15-bin-ogretmen-adayi-icin-basvurular-basladi/",
+   "tarih": "2026-12-09",
+   "id": "d42dc461b4b8c03f",
+   "gorulme": "2026-12-09"
+  }
+ ]
+}
