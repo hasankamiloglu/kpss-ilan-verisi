@@ -19,7 +19,7 @@ def metin(htm):
 
 def detay_coz(htm):
     t = _k(metin(htm))
-    d = {}
+    d = {"v": 2}
     r = re.search(r"son başvuru(?: tarihi)?\s*:?\s*" + TAR, t)
     if r:
         d["son"] = _iso(r.groups())
@@ -43,7 +43,13 @@ def detay_coz(htm):
         d["kpssMin"] = float(r.group(2).replace(",", "."))
     r = re.search(r"en az (lisans|ön ?lisans|lise|ortaöğretim) mezunu", t)
     if r:
-        d["ogrenim"] = "lisans" if r.group(1) == "lisans" else "onlisans" if "ön" in r.group(1) else "lise"
+        w = r.group(1)
+    else:
+        bul = {("lisans" if x == "lisans" else "onlisans" if "ön" in x else "lise") for x in
+               re.findall(r"(?<![a-zçğıöşü])(lisans|ön ?lisans|lise|ortaöğretim) mezun", t)}
+        w = {"lisans": "lisans", "onlisans": "ön lisans", "lise": "lise"}[bul.pop()] if len(bul) == 1 else None
+    if w:
+        d["ogrenim"] = "lisans" if w == "lisans" else "onlisans" if "ön" in w else "lise"
     r = re.search(r"\b([a-gm]\d?) sınıfı sürücü", t)
     if r:
         d["ehliyet"] = r.group(1).upper()

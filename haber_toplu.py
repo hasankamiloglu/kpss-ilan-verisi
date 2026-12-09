@@ -188,10 +188,10 @@ def main():
     getirilen = 0
     for h in secilen:
         o = eski.get(h["id"])
-        if o and "detay" in o:
+        if o and (o.get("detay") or {}).get("v") == 2:
             h["detay"] = o["detay"]
             continue
-        if "kamuilantakvimi.com/haber/" in h["link"] and getirilen < 25:
+        if "kamuilantakvimi.com/haber/" in h["link"] and getirilen < 45:
             try:
                 r = nz.get(h["link"])
                 h["detay"] = detay_coz(r.text) if r.status_code == 200 else {}
