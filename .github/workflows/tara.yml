@@ -33,4 +33,4 @@ jobs:
           git config user.name "ilan-tarayici"
           git config user.email "ilan-tarayici@users.noreply.github.com"
           git add data/ilanlar_mobil.json data/son_tarama.txt data/ocr_onbellek.json
-          if git diff --cached --quiet; then echo "değişiklik yok"; else git commit -m "Ilan verisi güncellendi" && git push; fi
+          if git diff --cached --quiet; then echo "değişiklik yok"; else git commit -m "Ilan verisi güncellendi" && (git pull --rebase -X theirs -q || true) && git push; fi
