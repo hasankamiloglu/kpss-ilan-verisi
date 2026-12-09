@@ -11,6 +11,7 @@ from pathlib import Path
 
 import app
 from analiz import Nazik, Yasak
+from haber_detay import detay_coz
 
 KLASOR = Path(__file__).parent
 CIKTI = KLASOR / "data" / "haberler.json"
@@ -183,6 +184,21 @@ def main():
         if h["id"] not in ids and h.get("sirala", "") >= sinir and any(h["kaynak"].startswith(k.split(":")[0]) for k in hatali):
             secilen.append(h)
 
+    # kamuilantakvimi detay sayfaları: kesin tarih/şart (her çalışmada en çok 25 yeni sayfa)
+    getirilen = 0
+    for h in secilen:
+        o = eski.get(h["id"])
+        if o and "detay" in o:
+            h["detay"] = o["detay"]
+            continue
+        if "kamuilantakvimi.com/haber/" in h["link"] and getirilen < 25:
+            try:
+                r = nz.get(h["link"])
+                h["detay"] = detay_coz(r.text) if r.status_code == 200 else {}
+                getirilen += 1
+            except Exception as e:
+                print("[detay]", type(e).__name__, str(e)[:80], flush=True)
+    print(f"[detay] {getirilen} sayfa okundu", flush=True)
     if not secilen:
         sys.exit("Hiç haber çıkmadı; mevcut dosya korunuyor.")
     for h in secilen:
