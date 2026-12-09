@@ -693,7 +693,7 @@ function ilanKarti(i) {
   const ilk = i.nedenler.find(x => x.t === (i.durum === "ret" ? "ret" : i.durum === "kontrol" ? "uyari" : "ok"));
   const acil = i.kalan <= 3;
   return '<button class="kart" data-act="ac" data-id="' + i.id + '">' + yaprak(i) +
-    '<div><h3>' + esc(i.baslik) + '</h3><p class="alt">' + esc(i.kurum) + ' · ' + esc(i.il) + (i.kadro ? ' · ' + i.kadro + ' kadro' : '') + (i.kaynak === 'Resmî Gazete' ? ' · Resmî Gazete' : '') + '</p>' +
+    '<div><h3>' + esc(i.baslik) + '</h3><p class="alt">' + esc(i.kurum) + ' · ' + esc(i.il) + (i.kadro ? ' · ' + i.kadro + ' kadro' : '') + '</p>' +
     '<p class="ozet">' + esc(ilk ? ilk.m : "") + '</p>' +
     '<p class="alt"><span class="kalan' + (acil ? " acil" : "") + '">' + kalanMetin(i.kalan) + '</span>' + (S.takip[i.id] ? " · Takipte" : "") + '</p>' +
     (i.durum === "uygun" && gunFark(i.basTarih) <= 0 && gunFark(i.basTarih) >= -3 ? '<span class="rozet">Yeni açıldı</span>' : "") +
@@ -751,7 +751,7 @@ async function robotsIzin(url) {
   return izin ? "izin var" : "robots.txt yasak";
 }
 /* Resmî Gazete İlan Bölümü: telefondan, robots.txt izin verirse, yavaş. PDF metni pdf.js ile okunur; okunamayan ilan listeye girmez. */
-const RG_ANAHTAR = "kpssrehber.rg.v2";
+const RG_ANAHTAR = "kpssrehber.rg.v3";
 const RG_KURUM = /üniversite|rektör|bakanl|başkanl|genel müdürl|başsavcıl|hastane|valil|belediye|kurumu|komutanl|müdürl|mahkeme/i;
 let RG = { ilanlar: [], bakilan: {}, son: 0, durum: "bos", not: "", calisiyor: false };
 try { const c = JSON.parse(localStorage.getItem(RG_ANAHTAR) || "null"); if (c) RG = Object.assign(RG, c, { calisiyor: false }); } catch (e) {}
@@ -777,12 +777,13 @@ function rgCoz(metin, kurumAd, url) {
   const kp = {}; (t.match(/P\s?(3|93|94)\b/g) || []).forEach(x => { kp["P" + x.replace(/\D/g, "")] = 1; });
   const kpss = tur === "isci" ? [] : Object.keys(kp);
   const og = {}; const dn = trKucuk(t);
-  if (/lisans mezun|lisans programı|lisans diploma/.test(dn.replace(/ön\s*lisans/g, "")) ) og.lisans = 1;
+  if (/lisans (mezun|programı|diploma|düzeyinde|derecesi)/.test(dn.replace(/ön\s*lisans/g, "")) ) og.lisans = 1;
   if (/ön\s*lisans|önlisans/.test(dn)) og.onlisans = 1;
   if (/ortaöğretim|lise mezun|lise ve dengi/.test(dn)) og.ortaogretim = 1;
   if (/ilköğretim|ilkokul|ortaokul/.test(dn)) og.ilkogretim = 1;
   const ogK = Object.keys(og);
   const mp = {}; (t.match(/en az\s*(\d{2})\s*(?:\(\s*\S+\s*\)\s*)?puan/gi) || []).forEach(x => { mp[/(\d{2})/.exec(x)[1]] = 1; });
+  (t.match(/\bP\s?(?:3|93|94)\)?\s+(\d{2})(?:[.,]\d+)?(?!\d)/g) || []).forEach(x => { mp[/(\d{2})(?:[.,]\d+)?$/.exec(x.trim())[1]] = 1; });
   const mpK = Object.keys(mp);
   const il = ILLER.find(x => new RegExp("(?<![a-zçğıöşü])" + trKucuk(x) + "(?![a-zçğıöşü])").test(trKucuk(kurumAd))) || null;
   const b = /(\d+)\s*(?:adet|kişi|kadro)/i.exec(t);
