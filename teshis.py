@@ -1,14 +1,15 @@
-"""Teşhis 12: ilan.gov.tr site haritası."""
-import re
+"""Teşhis 13: kamuilantakvimi ilan detay sayfası."""
+import json, re, html
 from analiz import Nazik
 nz = Nazik()
-for u in ["https://www.ilan.gov.tr/sitemap/daily-ads.xml", "https://www.ilan.gov.tr/sitemap/categories.xml"]:
-    try:
-        r = nz.get(u); t = r.text
-        print(u, r.status_code, len(t)); print(t[:900])
-        ls = re.findall(r"<loc>([^<]+)</loc>", t); print(len(ls), ls[:8])
-        for l in ls[:2]:
-            if "/ilan/" in l:
-                d = nz.get(l); x = re.sub(r"<script[\s\S]*?</script>|<[^>]+>", " ", d.text); print(l, d.status_code, re.sub(r"\s+", " ", x)[:500])
-    except Exception as e:
-        print(u, "HATA", type(e).__name__, str(e)[:120])
+d = json.load(open("data/ilanlar_mobil.json", encoding="utf-8"))["ilanlar"]
+ls = [i["link"] for i in d if i["kaynak"].startswith("kamu") and not i["kpss"]][:2]
+for l in ls:
+    r = nz.get(l)
+    t = re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", " ", r.text)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t)); t = re.sub(r"\s+", " ", t)
+    print("=" * 60, l, len(t))
+    for m in re.finditer(r"KPSS", t):
+        print("...", t[max(0, m.start() - 150):m.start() + 250]); break
+    i = t.find("Başvuru"); print("BAŞ:", t[max(0, i - 200):i + 600])
+    print("HEAD:", t[:400])
