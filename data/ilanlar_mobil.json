@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T18:53+03:00",
+ "guncelleme": "2026-12-09T20:41+03:00",
  "bugun": "2026-12-09",
  "kaynaklar": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 122,
+   "sayi": 124,
    "hata": ""
   },
   {
@@ -343,7 +343,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "TEKNİK PERsoNEL fElektrik- ElektronikJ",
+    "acikIs": 2,
+    "ogrenimForm": "lisans",
+    "deneyim": "3 yılniteliği ıgeçici/daimi):",
+    "emekliOlmayan": true
+   }
   },
   {
    "id": "dcfa3fb2591f6e96",
@@ -501,7 +508,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "BEDEN İŞÇİSİ Açık İş Sayısı:6 (ALTI)",
+    "acikIs": 6,
+    "ogrenimForm": "ilkokul",
+    "yasAralik": [
+     20,
+     55
+    ],
+    "emekliOlmayan": true
+   }
   },
   {
    "id": "edd05a63721b9304",
@@ -904,7 +921,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2026-12-14",
+    "ogrenimForm": "lisans",
+    "ehliyet": true
+   }
   },
   {
    "id": "81fd6b5c51d66b80",
@@ -930,7 +952,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "meslek": "Nitel"
+   }
   },
   {
    "id": "00389ea130283f50",
@@ -956,7 +981,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Makine Teknikeri",
+    "ehliyet": "B",
+    "deneyim": "3 yıl"
+   }
   },
   {
    "id": "4dbc449f4e389e80",
@@ -1141,7 +1171,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-29",
+    "ehliyet": true
+   }
   },
   {
    "id": "55bb05fee3265848",
@@ -1375,7 +1409,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-28",
+    "ogrenimForm": "onlisans",
+    "ehliyet": true
+   }
   },
   {
    "id": "7d3f2f4809aacb9d",
@@ -1565,7 +1604,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-09",
+    "deneyim": "2 ay",
+    "emekliOlmayan": true
+   }
   },
   {
    "id": "56c323bc7af624d7",
@@ -1860,7 +1904,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2026-12-14"
+   }
   },
   {
    "id": "6a03674e3c10cf23",
@@ -1997,7 +2044,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "TEMİZLİK GÖREVLİSİ",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "ehliyet": true,
+    "deneyim": "başvuru adresi akharım ksb.his"
+   }
   },
   {
    "id": "e28d9f0915b03c05",
@@ -2303,7 +2357,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2027-01-19",
+    "ehliyet": true
+   }
   },
   {
    "id": "9763158cef7ed760",
@@ -2329,7 +2387,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-07",
+    "ogrenimForm": "onlisans",
+    "ehliyet": true
+   }
   },
   {
    "id": "96064d351836aab6",
@@ -2419,7 +2482,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-04",
+    "ogrenimForm": "onlisans",
+    "ehliyet": true
+   }
   },
   {
    "id": "456752bbfcb8a5b8",
@@ -2733,7 +2801,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-15",
+    "ehliyet": true
+   }
   },
   {
    "id": "503f9eead0482e73",
@@ -2818,7 +2890,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-23",
+    "ogrenimForm": "lise"
+   }
   },
   {
    "id": "5f398777f9b7ac2d",
@@ -2874,7 +2950,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2027-01-18"
+   }
   },
   {
    "id": "39f0b6d0b2d1d9f0",
@@ -2930,7 +3009,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-30",
+    "ogrenimForm": "onlisans",
+    "emekliOlmayan": true
+   }
   },
   {
    "id": "c48421ccde6a2866",
@@ -3149,7 +3233,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "ogrenimForm": "lisans",
+    "ehliyet": true
+   }
   },
   {
    "id": "5562b0b5419c6100",
@@ -3229,13 +3317,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-21",
+    "ehliyet": true
+   }
   },
   {
    "id": "74eeb6e07e132abc",
    "baslik": "Gündoğmuş Belediye Başkanlığı 4 Memur Alımı",
    "kurum": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
-   "il": "Türkiye Geneli",
+   "il": "Antalya",
    "kadro": 4,
    "ogrenimMetin": "Lisans",
    "ogrenim": [
@@ -3283,7 +3375,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-15",
+    "ogrenimForm": "lise",
+    "ehliyet": true
+   }
   },
   {
    "id": "212732dac037da4b",
@@ -3374,7 +3471,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-19",
+    "ehliyet": true
+   }
   },
   {
    "id": "cb92b0d9e5f6b3f3",
@@ -3400,7 +3501,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2027-01-24"
+   }
   },
   {
    "id": "a900b86eb597846b",
@@ -3431,7 +3535,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-11"
+   }
   },
   {
    "id": "4e5c457dee0c456a",
@@ -3487,16 +3594,23 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-02-01",
+    "ogrenimForm": "onlisans",
+    "ehliyet": true
+   }
   },
   {
-   "id": "acd8c76cce29c3f1",
-   "baslik": "Kuzey Anadolu Kalkınma Ajansı Personel Alım ilanı",
-   "kurum": "Kuzey Anadolu Kalkınma Ajansı Personel Alım ilanı",
-   "il": "Kastamonu",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
+   "id": "c682b9c2bad7c456",
+   "baslik": "KUZKA 4 Uzman Personel Alımı",
+   "kurum": "Kuzey Anadolu Kalkınma Ajansı (KUZKA)",
+   "il": "Kastamonu, Çankırı, Sinop",
+   "kadro": 4,
+   "ogrenimMetin": "Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
    "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
@@ -3505,9 +3619,14 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-14",
-   "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kuzka-4-uzman-personel-alimi-2027",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
@@ -3533,6 +3652,36 @@
    "son": "2027-01-20",
    "link": "https://www.iskur.gov.tr/medya/23znc1qa/gelir-idaresi-başkanlığı-devlet-gelir-uzman-yadımcılığı-sınav-ilanı-20012027.pdf",
    "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "5f71eff4dc543bff",
+   "baslik": "Mucur Belediyesi Memur Alımı",
+   "kurum": "Kırşehir Mucur Belediye Başkanlığı",
+   "il": "Kırşehir",
+   "kadro": 1,
+   "ogrenimMetin": "Lisans – İşletme, İstatistik veya İktisat mezunu olmak",
+   "ogrenim": [
+    "lisans"
+   ],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": "memur",
+   "masa": true,
+   "destek": false,
+   "son": "2027-01-20",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kirsehir-mucur-belediyesi-memur-alimi-2027",
+   "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
