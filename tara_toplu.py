@@ -123,12 +123,12 @@ def main():
     # İŞKUR PDF formlarından alan çıkar (taranmış PDF'lerde metin yok: alan eklenmez)
     okunan = 0
     for i in yeni:
-        if i.get("kaynak") == "İŞKUR" and i.get("link", "").lower().endswith(".pdf") and "form" not in i:
+        if i.get("kaynak") == "İŞKUR" and i.get("link", "").lower().endswith(".pdf"):
             try:
                 m, _ = metin_indir(nz, i["link"])
                 f = form_coz(m)
                 if f:
-                    i["form"] = f
+                    i["form"] = f; i["formKaynak"] = "ocr" if "OCR" in (_ or "") else "pdf"
                     okunan += 1
             except Exception as e:
                 print("[form]", type(e).__name__, str(e)[:80], flush=True)

@@ -140,6 +140,40 @@ def _pdf_metin(veri):
     return "\n".join(parcalar).strip()
 
 
+OCR_DOSYA = Path("data/ocr_onbellek.json")
+
+
+def _ocr_oku():
+    try:
+        return json.loads(OCR_DOSYA.read_text("utf-8"))
+    except Exception:
+        return {}
+
+
+def _ocr_pdf(veri):
+    """Taranmış PDF'in ilk 2 sayfasını tesseract ile okur. Araç yoksa '' döner."""
+    import shutil, subprocess, tempfile
+    if not (shutil.which("tesseract") and shutil.which("pdftoppm")):
+        return ""
+    with tempfile.TemporaryDirectory() as d:
+        pdf = Path(d) / "a.pdf"
+        pdf.write_bytes(veri)
+        try:
+            subprocess.run(["pdftoppm", "-r", "200", "-l", "2", "-png", str(pdf), str(Path(d) / "s")],
+                           check=True, timeout=90, capture_output=True)
+        except Exception:
+            return ""
+        metin = []
+        for png in sorted(Path(d).glob("s*.png")):
+            try:
+                r = subprocess.run(["tesseract", str(png), "-", "-l", "tur", "--psm", "6"],
+                                   timeout=90, capture_output=True, text=True)
+                metin.append(r.stdout)
+            except Exception:
+                pass
+        return "\n".join(metin).strip()
+
+
 def metin_indir(nazik, url):
     """(metin, neden) döner. Metin okunamazsa metin '' ve neden dolu olur. 3 gün önbellek."""
     c = onbellekten(url)
@@ -158,6 +192,21 @@ def metin_indir(nazik, url):
         if "pdf" in tip or url.lower().split("?")[0].endswith(".pdf") or veri[:4] == b"%PDF":
             metin = _pdf_metin(veri)
             neden = "" if len(metin) >= 300 else "PDF taranmış görüntü"
+            if len(metin) < 300:
+                oc = _ocr_oku()
+                anahtar = hashlib.sha1(url.encode()).hexdigest()[:16]
+                if anahtar in oc:
+                    metin = oc[anahtar]
+                else:
+                    metin = _ocr_pdf(veri)
+                    if metin:
+                        oc[anahtar] = metin
+                        OCR_DOSYA.parent.mkdir(exist_ok=True)
+                        OCR_DOSYA.write_text(json.dumps(oc, ensure_ascii=False), "utf-8")
+                neden = "OCR ile okundu" if len(metin) >= 150 else "PDF taranmış görüntü (OCR okuyamadı)"
+                if len(metin) >= 150:
+                    _kaydet(url, metin, neden)
+                    return metin, neden
         else:
             html = veri.decode(r.encoding or "utf-8", errors="replace")
             metin = _html_metin(html)
