@@ -23,7 +23,7 @@ def detay_coz(htm):
     r = re.search(r"son başvuru(?: tarihi)?\s*:?\s*" + TAR, t)
     if r:
         d["son"] = _iso(r.groups())
-    r = re.search(r"başvuru(?:lar)?[^.]{0,60}?" + TAR + r"[^.]{0,30}?başla[^.]{0,60}?" + TAR + r"[^.]{0,30}?sona", t)
+    r = re.search(r"(?:başvuru|müracaat)(?:lar)?[^.]{0,60}?" + TAR + r"[^.]{0,30}?başla[^.]{0,60}?" + TAR + r"[^.]{0,30}?sona", t)
     if r:
         g = r.groups()
         d["bas"] = _iso(g[:3]); d.setdefault("son", _iso(g[3:6]))
