@@ -26,6 +26,7 @@ def form_coz(metin):
     ogr = None
     r = re.search(r"en az\s+(\w+(?:\s+\w+)?)\s+mezun", t)
     if r:
+        s["ogrenimKesin"] = True
         w = r.group(1)
         ogr = ("lisans" if w.startswith("lisans") else "onlisans" if "ön" in w or w.startswith("önlisans")
                else "lise" if w.startswith("lise") else "ortaokul" if w.startswith(("ortaokul", "ilköğretim"))
