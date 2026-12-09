@@ -8,7 +8,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import app
-from analiz import Nazik, Yasak
+from analiz import Nazik, Yasak, metin_indir
+from iskur_form import form_coz
 
 KLASOR = Path(__file__).parent
 CIKTI = KLASOR / "data" / "ilanlar_mobil.json"
@@ -119,6 +120,19 @@ def main():
 
     if not yeni:
         sys.exit("Hiç ilan çıkmadı; mevcut veri dosyası korunuyor, işlem hata ile bitirildi.")
+    # İŞKUR PDF formlarından alan çıkar (taranmış PDF'lerde metin yok: alan eklenmez)
+    okunan = 0
+    for i in yeni:
+        if i.get("kaynak") == "İŞKUR" and i.get("link", "").lower().endswith(".pdf") and "form" not in i:
+            try:
+                m, _ = metin_indir(nz, i["link"])
+                f = form_coz(m)
+                if f:
+                    i["form"] = f
+                    okunan += 1
+            except Exception as e:
+                print("[form]", type(e).__name__, str(e)[:80], flush=True)
+    print(f"[form] {okunan} İŞKUR formu okundu", flush=True)
     yeni.sort(key=lambda i: (i["son"], i["baslik"]))
     CIKTI.parent.mkdir(exist_ok=True)
     CIKTI.write_text(json.dumps({
