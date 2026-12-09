@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T20:47+03:00",
+ "guncelleme": "2026-12-09T22:54+03:00",
  "bugun": "2026-12-09",
  "kaynaklar": [
   {
@@ -48,6 +48,34 @@
    "gorulme": "2026-12-09"
   },
   {
+   "baslik": "Kara Kuvvetleri 2026/5 Uzman Erbaş Alımı Başladı!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/kara-kuvvetleri-2026-5-uzman-erbas-alimi-basvuru-sartlari",
+   "tarih": "2026-12-09",
+   "id": "b597fd6669516046",
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-28",
+    "ogrenim": "lisans"
+   }
+  },
+  {
+   "baslik": "Kara Kuvvetleri Komutanlığı 2026/3 Dönem Sözleşmeli Er Alımı Başladı!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/kara-kuvvetleri-komutanligi-2026-3-donem-sozlesmeli-er-alimi",
+   "tarih": "2026-12-09",
+   "id": "a9471d4f81de881d",
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-28",
+    "bas": "2026-12-09"
+   }
+  },
+  {
    "baslik": "Gündoğmuş Belediyesi 4 Memur Alımı Yapacak!",
    "kaynak": "kamuilantakvimi.com",
    "tur": "haber",
@@ -56,11 +84,13 @@
    "id": "623e6a93d4f98081",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2027-01-05",
     "bas": "2026-12-21",
     "sinav": "2027-01-21",
     "kpssTur": "P3",
     "kpssMin": 60.0,
+    "ogrenim": "lisans",
     "ehliyet": "B"
    }
   },
@@ -73,6 +103,9 @@
    "id": "fbeab0ac157f3926",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
+    "bas": "2027-01-18",
+    "son": "2027-01-20",
     "kpssTur": "P3",
     "kpssMin": 55.0,
     "ogrenim": "lisans",
@@ -88,8 +121,10 @@
    "id": "1929a75034835792",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2027-01-14",
-    "bas": "2026-12-24"
+    "bas": "2026-12-24",
+    "ogrenim": "lisans"
    }
   },
   {
@@ -102,33 +137,6 @@
    "gorulme": "2026-12-09"
   },
   {
-   "baslik": "Sağlık Bakanlığı ve Polis Akademisi 48 Bin Personel ve Polis Alımı Yapacak",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/saglik-bakanligi-ve-polis-akademisi-48-bin-personel-ve-polis-alimi-yapacak/",
-   "tarih": "2026-12-08",
-   "id": "ccd5f3acfe190f8c",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "69 İlde Valiliklere 522 Personel Alımı: 60 KPSS Puanı Yeterli",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/69-ilde-valiliklere-522-personel-alimi-60-kpss-puani-yeterli/",
-   "tarih": "2026-12-08",
-   "id": "3e5ae03482cba116",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Sağlık Bakanlığı 38 Bin Personel Alacak: 9 Aralık’ta TBMM’de Ne Görüşülecek?",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/saglik-bakanligi-38-bin-personel-alacak-9-aralikta-tbmmde-ne-gorusulecek/",
-   "tarih": "2026-12-08",
-   "id": "e72e27e0926a36a1",
-   "gorulme": "2026-12-09"
-  },
-  {
    "baslik": "Kemer Belediyesi Personel Alımında Son Gün!",
    "kaynak": "kamuilantakvimi.com",
    "tur": "haber",
@@ -137,6 +145,7 @@
    "id": "469dced938c09ef4",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-07",
     "bas": "2026-12-03"
    }
@@ -150,6 +159,7 @@
    "id": "88b7e1bcc0a852cd",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "ogrenim": "lisans"
    }
   },
@@ -162,6 +172,7 @@
    "id": "28bd66e231730265",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "bas": "2027-01-11",
     "son": "2027-01-13",
     "kpssTur": "P93",
@@ -177,7 +188,10 @@
    "tarih": "2026-12-07",
    "id": "4430d6cd78b70dc9",
    "gorulme": "2026-12-09",
-   "detay": {}
+   "detay": {
+    "v": 2,
+    "ogrenim": "lisans"
+   }
   },
   {
    "baslik": "İZELMAN Okul Öncesi Öğretmeni Alımı 2026: Başvurular Başladı!",
@@ -188,6 +202,7 @@
    "id": "6a218d6ea9c20b5d",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-09",
     "bas": "2026-12-07"
    }
@@ -201,6 +216,7 @@
    "id": "7ba202dca93553c3",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "kpssTur": "P3",
     "kpssMin": 70.0
    }
@@ -214,6 +230,7 @@
    "id": "518c83f110e910c4",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-11",
     "bas": "2026-12-03"
    }
@@ -227,10 +244,12 @@
    "id": "d99eae6e1c70f463",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-13",
     "bas": "2026-12-04",
     "kpssTur": "P3",
-    "kpssMin": 70.0
+    "kpssMin": 70.0,
+    "ogrenim": "lisans"
    }
   },
   {
@@ -242,8 +261,10 @@
    "id": "763f246e26b41cb1",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-13",
-    "bas": "2026-12-04"
+    "bas": "2026-12-04",
+    "ogrenim": "lisans"
    }
   },
   {
@@ -255,10 +276,12 @@
    "id": "3f3a78f70a83fb24",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-13",
     "bas": "2026-12-04",
     "kpssTur": "P3",
-    "kpssMin": 70.0
+    "kpssMin": 70.0,
+    "ogrenim": "lisans"
    }
   },
   {
@@ -270,10 +293,12 @@
    "id": "22e3a0f1814d53ee",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-13",
     "bas": "2026-12-04",
     "kpssTur": "P94",
-    "kpssMin": 50.0
+    "kpssMin": 50.0,
+    "ogrenim": "lise"
    }
   },
   {
@@ -285,10 +310,12 @@
    "id": "bc17dccec1370537",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-13",
     "bas": "2026-12-04",
     "kpssTur": "P93",
-    "kpssMin": 70.0
+    "kpssMin": 70.0,
+    "ogrenim": "onlisans"
    }
   },
   {
@@ -300,8 +327,10 @@
    "id": "8ee604faf6368a21",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "kpssTur": "P94",
     "kpssMin": 50.0,
+    "ogrenim": "lise",
     "ehliyet": "B"
    }
   },
@@ -314,10 +343,12 @@
    "id": "94c283933aa97b0c",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "bas": "2026-12-07",
     "son": "2026-12-10",
     "kpssTur": "P3",
     "kpssMin": 60.0,
+    "ogrenim": "lisans",
     "ehliyet": "B"
    }
   },
@@ -330,6 +361,7 @@
    "id": "681467f77bb7d204",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-07",
     "bas": "2026-12-02",
     "ehliyet": "C"
@@ -344,11 +376,13 @@
    "id": "d1c7374fc77d8b2d",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "bas": "2027-01-06",
     "son": "2027-01-08",
     "sinav": "2027-01-15",
     "kpssTur": "P94",
     "kpssMin": 70.0,
+    "ogrenim": "lise",
     "ehliyet": "B"
    }
   },
@@ -360,7 +394,9 @@
    "tarih": "2026-12-03",
    "id": "721c3bd37d9dcfb4",
    "gorulme": "2026-12-09",
-   "detay": {}
+   "detay": {
+    "v": 2
+   }
   },
   {
    "baslik": "KGM(Karayolları Genel Müdürlüğü) 14 Personel Alımı Başladı!",
@@ -371,6 +407,7 @@
    "id": "4d9208fdbb1f7998",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-17",
     "bas": "2026-12-03",
     "kpssTur": "P3",
@@ -386,6 +423,7 @@
    "id": "03cd6b1a43416d78",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-05",
     "bas": "2026-12-03",
     "ogrenim": "lise"
@@ -399,7 +437,9 @@
    "tarih": "2026-12-03",
    "id": "4df6f8904d13f305",
    "gorulme": "2026-12-09",
-   "detay": {}
+   "detay": {
+    "v": 2
+   }
   },
   {
    "baslik": "Sağlık Bakanlığı 35 Müfettiş Yardımcısı Alıyor!",
@@ -410,10 +450,12 @@
    "id": "b9366826724e35e5",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "son": "2026-12-31",
     "bas": "2026-12-21",
     "kpssTur": "P48",
-    "kpssMin": 80.0
+    "kpssMin": 80.0,
+    "ogrenim": "lisans"
    }
   },
   {
@@ -425,10 +467,12 @@
    "id": "4772b2570f56ea03",
    "gorulme": "2026-12-09",
    "detay": {
+    "v": 2,
     "bas": "2026-12-07",
     "son": "2026-12-18",
     "kpssTur": "P43",
-    "kpssMin": 80.0
+    "kpssMin": 80.0,
+    "ogrenim": "lisans"
    }
   },
   {
@@ -438,7 +482,13 @@
    "link": "https://www.kamuilantakvimi.com/haber/iski-5-mufettis-yardimcisi-alimi-2026-basvuru-sartlari",
    "tarih": "2026-12-02",
    "id": "0f7d8b5e1b47d065",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P48",
+    "kpssMin": 70.0,
+    "ogrenim": "lisans"
+   }
   },
   {
    "baslik": "Türkiye Bilimler Akademisi 5 TÜBA Uzmanı Alımı Yapacak!",
@@ -447,7 +497,13 @@
    "link": "https://www.kamuilantakvimi.com/haber/turkiye-bilimler-akademisi-5-uzman-alimi-2026",
    "tarih": "2026-12-02",
    "id": "ce9ee2b5b4237a85",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-14",
+    "bas": "2026-12-04",
+    "ogrenim": "lisans"
+   }
   },
   {
    "baslik": "Et ve Süt Kurumu 15 İşçi Alımı Başladı!",
@@ -456,7 +512,13 @@
    "link": "https://www.kamuilantakvimi.com/haber/et-ve-sut-kurumu-15-isci-alimi-2026",
    "tarih": "2026-12-02",
    "id": "b0fb71721f64c466",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "bas": "2026-12-02",
+    "son": "2026-12-07",
+    "ogrenim": "lise"
+   }
   },
   {
    "baslik": "İBB İSPER'den 50 Daimi Öğretmen Alımı!",
@@ -465,7 +527,13 @@
    "link": "https://www.kamuilantakvimi.com/haber/ibb-50-daimi-ogretmen-alimi-basvuru-sartlari-2026",
    "tarih": "2026-12-01",
    "id": "1b6a109f449a9b3c",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-09",
+    "bas": "2026-12-02",
+    "ogrenim": "lisans"
+   }
   },
   {
    "baslik": "TÜRASAŞ 100 Daimi İşçi Alımı Yapıyor!",
@@ -474,7 +542,10 @@
    "link": "https://www.kamuilantakvimi.com/haber/turasas-100-daimi-isci-alimi-2026-basvuru-sartlari",
    "tarih": "2026-12-01",
    "id": "9e3878e9960337bb",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2
+   }
   },
   {
    "baslik": "Bandırma Onyedi Eylül Üniversitesi 7 Personel Alımı Yapacak!",
@@ -483,7 +554,13 @@
    "link": "https://www.kamuilantakvimi.com/haber/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi",
    "tarih": "2026-11-30",
    "id": "1bd25590391c9b9d",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P94",
+    "kpssMin": 60.0,
+    "ogrenim": "lise"
+   }
   },
   {
    "baslik": "Dicle Kalkınma Ajansı 4 Uzman Personel Alımı Yapacak!",
@@ -492,25 +569,14 @@
    "link": "https://www.kamuilantakvimi.com/haber/dicle-kalkinma-ajansi-4-uzman-personel-alimi-2026",
    "tarih": "2026-11-30",
    "id": "53747b76e7dde2e5",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Ankara Büyükşehir Belediyesi 5 Müfettiş Yardımcısı Alımı Yapacak!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/ankara-buyuksehir-belediyesi-5-mufettis-yardimcisi-alimi-46fb6e",
-   "tarih": "2026-11-30",
-   "id": "9bb023c690b6c758",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Beylikdüzü Belediyesi 10 İşçi Alımı Yapıyor!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/beylikduzu-belediyesi-10-isci-alimi",
-   "tarih": "2026-11-30",
-   "id": "ab0a33915bc68327",
-   "gorulme": "2026-12-09"
+   "gorulme": "2026-12-09",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-18",
+    "bas": "2026-12-04",
+    "kpssTur": "P21",
+    "kpssMin": 80.0
+   }
   }
  ]
 }
