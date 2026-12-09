@@ -30,9 +30,13 @@ def tr_kucuk(s):
     return app.tr_kucuk(s)
 
 
+KADRO_KELIME = ("personel", "işçi", "memur", "öğretmen", "kadro", "sözleşmeli", "polis", "zabıta", "bekçi", "uzman", "müfettiş", "katip", "kâtip", "hemşire", "güvenlik", "istihdam")
+
+
 def ilgili(baslik):
     k = tr_kucuk(baslik)
-    return any(x in k for x in ALIM) and any(x in k for x in KAMU) and not any(x in k for x in ELE_HABER)
+    return (any(x in k for x in ALIM) and any(x in k for x in KADRO_KELIME) and any(x in k for x in KAMU)
+            and not any(x in k for x in ELE_HABER))
 
 
 def tarih_of(it):
@@ -80,7 +84,12 @@ def kamuilantakvimi_haber(nz):
                 continue
             goruldu.add(href)
             yeni += 1
-            out.append({"baslik": m.group(3), "kaynak": "kamuilantakvimi.com", "tur": "haber", "ozel": True,
+            t = a.css_first('[class*="title"], h2, h3, h4')
+            baslik = app.temiz(t.text()) if t is not None and app.temiz(t.text()) else ""
+            if not baslik:   # başlık kutusu bulunamazsa ilk cümle sonuna kadar al
+                k = re.match(r"^(.{15,140}?[!?])\s", m.group(3) + " ")
+                baslik = k.group(1) if k else m.group(3)[:120]
+            out.append({"baslik": baslik, "kaynak": "kamuilantakvimi.com", "tur": "haber", "ozel": True,
                         "link": "https://www.kamuilantakvimi.com" + href, "tarih": app.tarih_coz(m.group(2)) or ""})
         if not yeni:
             break
