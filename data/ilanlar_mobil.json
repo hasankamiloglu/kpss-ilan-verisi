@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T20:41+03:00",
+ "guncelleme": "2026-12-10T00:05+03:00",
  "bugun": "2026-12-09",
  "kaynaklar": [
   {
@@ -9,8 +9,8 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 124,
-   "hata": ""
+   "sayi": 0,
+   "hata": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.kamuilantakvimi.com/ilanlar?Sort=newest&PageSize=50&Page=1'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   {
    "kaynak": "kamuilan.sbb.gov.tr",
@@ -63,7 +63,18 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Pide Ustası Açık İş Sayısı:1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "yasAralik": [
+     18,
+     45
+    ],
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "5bb8a133795bbe9f",
@@ -129,6 +140,32 @@
    "lisansUnvani": true
   },
   {
+   "id": "28a9187fc4db165b",
+   "baslik": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Sınav İlanı 09.12.2026",
+   "kurum": "Gelir İdaresi Başkanlığı Sözleşmeli Avukat Sınav İlanı 09.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "sozlesmeli",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-09",
+   "link": "https://www.iskur.gov.tr/medya/ryrh40f4/gelir-idaresi-başkanlığı-soezleşmeli-avukat-sınav-ilanı-09122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true
+  },
+  {
    "id": "b2c300f84c25749e",
    "baslik": "Kartursaş Ulaşım Turz. Sağlık ve Eğitim Hiz.San.ve Tic. A.Ş.",
    "kurum": "Kartursaş Ulaşım Turz. Sağlık ve Eğitim Hiz.San.ve Tic. A.Ş.",
@@ -178,7 +215,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik-Beden işçisi Açık İş Sayısı:3",
+    "acikIs": 3,
+    "basvuruSon": "2026-12-03",
+    "deneyim": "1 ay"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "15c64344b48722d2",
@@ -265,7 +309,48 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-02",
+    "ogrenimForm": "ortaokul",
+    "ehliyet": "A2",
+    "deneyim": "en az 2 yıl"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "83fb735e320fd964",
+   "baslik": "İstanbul Personel Yönetim A.Ş. (İSPER)",
+   "kurum": "İstanbul Personel Yönetim A.Ş.",
+   "il": "İstanbul",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-09",
+   "link": "https://www.iskur.gov.tr/medya/pgrj5t4w/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_okul-oencesi-oeğretmeni-9-aralık.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "OKUL ÖNCESİ ÖĞRETMENİ (| Açık İş Sayısı: 50 ( Elli )",
+    "acikIs": 50,
+    "basvuruSon": "2026-12-01",
+    "ogrenimForm": "lisans",
+    "deneyim": "yeni mezun & deneyimli"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "97aa9b6c62352389",
@@ -291,7 +376,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Büro Memuru (Genel)-4110.03 ) Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-04"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "052aefede6a5f008",
@@ -317,7 +408,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-11-30",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul",
+    "ehliyet": true,
+    "deneyim": "yok |"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "e7af54e71d23dd6b",
@@ -347,10 +446,12 @@
    "form": {
     "meslek": "TEKNİK PERsoNEL fElektrik- ElektronikJ",
     "acikIs": 2,
-    "ogrenimForm": "lisans",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
     "deneyim": "3 yılniteliği ıgeçici/daimi):",
     "emekliOlmayan": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "dcfa3fb2591f6e96",
@@ -376,7 +477,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "5131.02 - Servis Elemanı(Garson lAçıkİşSayıs: IKİŞ,,,,,,,,, |",
+    "acikIs": 3,
+    "basvuruSon": "2026-12-08",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "deneyim": ";"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c8d02cc9a376b1cd",
@@ -402,7 +512,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "ŞÖFOR - YÜK TAŞIMA Açık İş Sayısı:1(BİR",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-10",
+    "ogrenimForm": "ortaokul",
+    "ehliyet": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "058dd7657e658921",
@@ -428,7 +546,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "BEDEN İŞÇİSİ (GENEL) (| AçıkİşSayısıl",
+    "basvuruSon": "2026-12-10",
+    "ogrenimForm": "ilkokul"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "610676228b099db7",
@@ -482,7 +606,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "BÜRO İŞÇİSİ Açık İşSâyıs:3.,.,,« 0 Gİ",
+    "basvuruSon": "2026-12-11",
+    "deneyim": "2 a,"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "bb62997cb960c59d",
@@ -512,13 +642,15 @@
    "form": {
     "meslek": "BEDEN İŞÇİSİ Açık İş Sayısı:6 (ALTI)",
     "acikIs": 6,
+    "ogrenimKesin": true,
     "ogrenimForm": "ilkokul",
     "yasAralik": [
      20,
      55
     ],
     "emekliOlmayan": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "edd05a63721b9304",
@@ -544,7 +676,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Avukat — 1 Adet Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-08",
+    "ogrenimForm": "lisans",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "da72b613b8bdda4a",
@@ -596,7 +736,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "İdari Destek Görevlisi Açık İş Sayısı:1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "ogrenimForm": "lise"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "94d9bc61e5288b5c",
@@ -622,7 +769,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Beden İşçisi Genel — 10 Adet Açık İş Sayısı: 10",
+    "acikIs": 10,
+    "basvuruSon": "2026-12-08",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "29cc3bc4cee33590",
@@ -681,7 +835,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik işçisi alımı g dna",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-11",
+    "ogrenimForm": "ilkokul",
+    "ehliyet": true,
+    "deneyim": "en az 3 ay"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "4a094961f339fb8c",
@@ -707,7 +870,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Antrenör(Spor Eğitmeni) | Açık İş Sayısı: | i Normal N İ",
+    "basvuruSon": "2026-12-07",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "ehliyet": true,
+    "deneyim": "| |",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "20b2342da1d6a788",
@@ -733,7 +906,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-03",
+    "deneyim": "belirtilmemiştir."
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "7fdd569bde29a492",
@@ -759,7 +937,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "ogrenimForm": "ortaokul",
+    "deneyim": "en az 2 yıl"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "3ec813b461797fb8",
@@ -813,7 +996,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-07",
+    "ogrenimForm": "ortaokul",
+    "deneyim": "3 yıl"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "7f3a1cf2e6ea2046",
@@ -867,7 +1056,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik Personeli(Vefa Programı) açıkişSayısı: 1.,.,|,|*«*«(«(«(«",
+    "basvuruSon": "2026-12-14",
+    "ogrenimForm": "lise",
+    "ehliyet": "B"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "b659f7455cfca83f",
@@ -926,7 +1122,8 @@
     "basvuruSon": "2026-12-14",
     "ogrenimForm": "lisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "81fd6b5c51d66b80",
@@ -955,7 +1152,8 @@
    "lisansUnvani": true,
    "form": {
     "meslek": "Nitel"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "00389ea130283f50",
@@ -986,7 +1184,8 @@
     "meslek": "Makine Teknikeri",
     "ehliyet": "B",
     "deneyim": "3 yıl"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "4dbc449f4e389e80",
@@ -1012,7 +1211,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "9112.06-Temizlik Görevlisi Açık İş Sayısı: 6",
+    "acikIs": 6,
+    "basvuruSon": "2026-12-11",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "4180e24979bf195b",
@@ -1093,7 +1301,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Servis Personeli (Komi) Açık İş Sayısı:100",
+    "acikIs": 100,
+    "basvuruSon": "2026-12-11",
+    "deneyim": "tercihen en az 6 ay"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "de8690898dad38e3",
@@ -1119,7 +1334,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "İçi ÇA. >< 0"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "1c73a4c1dff28f40",
@@ -1175,7 +1394,8 @@
    "form": {
     "basvuruSon": "2026-12-29",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "55bb05fee3265848",
@@ -1201,7 +1421,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Büro İşçisi | Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "deneyim": "i başvuru tarihleri: 09.12.202"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c312f8c46facbc3b",
@@ -1227,7 +1456,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Beden İşçisi (Temizlik Açık İş Sayısı:1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-08",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "14ae4dec0920926b",
@@ -1253,7 +1490,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-11",
+    "yasAralik": [
+     18,
+     50
+    ],
+    "deneyim": "aranmıyor. ni"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "b22ffe7e53d972c0",
@@ -1279,7 +1525,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "acikIs": 1
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "1a17f97f2f8923df",
@@ -1305,7 +1555,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Harita Teknikeri TA EMA",
+    "basvuruSon": "2026-11-26",
+    "ogrenimForm": "onlisans",
+    "ehliyet": "B",
+    "deneyim": "yok"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "a6067d1f7b283e68",
@@ -1331,7 +1589,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "9613.03 Temizlik İşçisi (el ile — cadde, i",
+    "acikIs": 3,
+    "basvuruSon": "2026-12-08",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "252dc8ffcefb82e2",
@@ -1357,7 +1623,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik Görevlisi Açık İş Sayısı:1 ” |",
+    "acikIs": 1,
+    "yasAralik": [
+     26,
+     47
+    ]
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "2b51be739046b6ab",
@@ -1383,7 +1658,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Çocuk Gelişimcisi Açık İş Sayısı: 2 (İki)",
+    "acikIs": 2,
+    "basvuruSon": "2026-12-04",
+    "ogrenimKesin": true,
+    "ogrenimForm": "onlisans",
+    "deneyim": "yeni mezun & deneyimli"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "82bfd67dcec4200f",
@@ -1414,7 +1698,8 @@
     "basvuruSon": "2026-12-28",
     "ogrenimForm": "onlisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "7d3f2f4809aacb9d",
@@ -1440,7 +1725,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "AŞÇI YARDIMCISI Açık İş Sayısı: 1 (BİR)",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "ogrenimForm": "ortaokul",
+    "deneyim": "en az 2 yıl"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "2c5eca8bccad2283",
@@ -1466,7 +1759,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "acikIs": 5,
+    "basvuruSon": "2026-12-08",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "deneyim": "belirtilmemiştir."
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c5c39bfe0b66e16a",
@@ -1578,7 +1879,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "A SINIFI İŞ GÜVENLİĞİ UZMANI © TAçıkişSaysı2 |",
+    "basvuruSon": "2026-12-11",
+    "ogrenimForm": "lisans",
+    "deneyim": "-"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "cb6aa5fa1a886004",
@@ -1607,9 +1915,11 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-09",
+    "ogrenimKesin": true,
     "deneyim": "2 ay",
     "emekliOlmayan": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "56c323bc7af624d7",
@@ -1635,7 +1945,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Ar-Ge Kıdemli Uzmanı-Uzmanı Açık İş Sayısı: 5",
+    "acikIs": 5,
+    "basvuruSon": "2026-08-28",
+    "deneyim": "en az 4 yıl ve üzeri"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "14e9ff8dc1cf0980",
@@ -1691,7 +2008,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "ogrenimForm": "onlisans",
+    "ehliyet": "E",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "5cf757a6aa9e1c89",
@@ -1747,7 +2070,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Yardımcı Hizmet Görevlisi Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-04",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "ehliyet": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "39b51feaeee618ad",
@@ -1787,6 +2119,38 @@
    "lisansUnvani": false
   },
   {
+   "id": "8640b23a223a5161",
+   "baslik": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı 4B Sözleşmeli Destek Personeli Şoför Alım İlanı 14.12.2026",
+   "kurum": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı 4B Sözleşmeli Destek Personeli Şoför Alım İlanı 14.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "sozlesmeli",
+   "masa": true,
+   "destek": true,
+   "son": "2026-12-14",
+   "link": "https://www.iskur.gov.tr/medya/dr2lehoc/dışişleri-bakanlığı-avrupa-birliği-başkanlığı-4b-soezleşmeli-destek-personeli-şofoer-alım-ilanı-14122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-14",
+    "ogrenimForm": "lisans",
+    "ehliyet": "B"
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "8c80bd986ac2f189",
    "baslik": "Sivas Ulaş Belediyesi Erbelsan Turizm İnş. Tic. San. Ltd. Şti. 14.12.2026",
    "kurum": "Sivas Ulaş Belediyesi Erbelsan Turizm İnş. Tic. San. Ltd. Şti. 14.12.2026",
@@ -1810,7 +2174,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Beden İşçisi Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-09",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "d7c980a3fe8fdf53",
@@ -1881,6 +2253,42 @@
    "lisansUnvani": false
   },
   {
+   "id": "70f233f2718ccaab",
+   "baslik": "Türkiye Bilimler Akademisi TÜBA Uzmanı Alım İlanı 14.12.2026",
+   "kurum": "Türkiye Bilimler Akademisi TÜBA Uzmanı Alım İlanı 14.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-14",
+   "link": "https://www.iskur.gov.tr/medya/efodu4jr/tuerkiye-bilimler-akademisi-tueba-uzmanı-alım-ilanı-14122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-01",
+    "deneyim": "(yıl) ÷ 15) × 45 — en çok 45 p"
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "79268d108c83f29c",
    "baslik": "Yükseköğretim Kalite Kurulu Başkanlığı YÖKAK Uzman Yardımcısı Alım İlanı 14.12.2026",
    "kurum": "Yükseköğretim Kalite Kurulu Başkanlığı YÖKAK Uzman Yardımcısı Alım İlanı 14.12.2026",
@@ -1907,7 +2315,8 @@
    "lisansUnvani": true,
    "form": {
     "basvuruSon": "2026-12-14"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "6a03674e3c10cf23",
@@ -1966,7 +2375,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "BEDEN İŞÇİSİ (GENEL) Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-07",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "8cc94040079da907",
@@ -1992,7 +2409,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Elektrik Teknikeri/Teknisyeni Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-14",
+    "ogrenimKesin": true,
+    "ogrenimForm": "onlisans",
+    "ehliyet": "B",
+    "deneyim": "3 yıl tercihen"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "db8351c5fcfc99ec",
@@ -2018,7 +2445,16 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Destek Personeli Açık İş Sayısı: 1 (Bir)",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-08",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "deneyim": "yeni mezun & deneyimli"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "cc0989073a6b2e37",
@@ -2051,7 +2487,8 @@
     "basvuruSon": "2026-12-07",
     "ehliyet": true,
     "deneyim": "başvuru adresi akharım ksb.his"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "e28d9f0915b03c05",
@@ -2112,7 +2549,11 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "ogrenimForm": "onlisans"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "186915c6b8ecd353",
@@ -2138,7 +2579,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "HAMURKAR (Endüstriyel || | ali NN",
+    "basvuruSon": "2026-12-15",
+    "deneyim": "2-3 yıl arası"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c15f483863ba62be",
@@ -2164,7 +2611,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "GARSON Açık İş Sayısı: 5",
+    "acikIs": 5,
+    "basvuruSon": "2026-12-17"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "0eb80a99e34bbc18",
@@ -2204,6 +2657,39 @@
    "lisansUnvani": false
   },
   {
+   "id": "a98c550a650008b7",
+   "baslik": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alım İlanı 17.12.2026",
+   "kurum": "Karayolları Genel Müdürlüğü Sözleşmeli Personel Alım İlanı 17.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "sozlesmeli",
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-17",
+   "link": "https://www.iskur.gov.tr/medya/lkepsqps/karayolları-genel-mueduerlueğue-soezleşmeli-personel-alım-ilanı-17122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2022-06-03",
+    "ogrenimForm": "lisans",
+    "ehliyet": "B",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "830d020417eafd43",
    "baslik": "Çankaya Belediyesi Personel A.Ş. (ÇANPAŞ)",
    "kurum": "Çankaya Belediyesi Personel A.Ş.",
@@ -2227,7 +2713,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "OTOMOTİV MEKANİKÇİSİ (BİNEK ARAÇ- | Açık İş Sayısı: 3 (Üç)",
+    "acikIs": 3,
+    "basvuruSon": "2026-12-07",
+    "ehliyet": true,
+    "deneyim": "-"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "7864abc168844bb7",
@@ -2265,6 +2759,74 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "ef7c5583c4ee78e4",
+   "baslik": "Dicle Kalkınma Ajansı Personel Alım İlanı 18.12.2026",
+   "kurum": "Dicle Kalkınma Ajansı Personel Alım İlanı 18.12.2026",
+   "il": "Mardin",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "link": "https://www.iskur.gov.tr/medya/pigp3g3p/dicle-kalkınma-ajansı-personel-alım-ilanı-18122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "2aa22252775d46c0",
+   "baslik": "Hakimler ve Savcılar Kurulu Personel Alım İlanı 18.12.2026",
+   "kurum": "Hakimler ve Savcılar Kurulu Personel Alım İlanı 18.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "link": "https://www.iskur.gov.tr/medya/ghihzwco/hakimler-ve-savcılar-kurulu-personel-alım-ilanı-18122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-28",
+    "ogrenimForm": "onlisans",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "2dc45a3b1b84c5bf",
@@ -2361,7 +2923,8 @@
    "form": {
     "basvuruSon": "2027-01-19",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "9763158cef7ed760",
@@ -2392,7 +2955,8 @@
     "basvuruSon": "2027-01-07",
     "ogrenimForm": "onlisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "96064d351836aab6",
@@ -2429,6 +2993,37 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": true
+  },
+  {
+   "id": "0dd8f3283c09afcd",
+   "baslik": "Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Sınav İlanı 18.12.2026",
+   "kurum": "Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Sınav İlanı 18.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "link": "https://www.iskur.gov.tr/medya/wrelylsb/sosyal-guevenlik-kurumu-muefettiş-yardımcılığı-sınav-ilanı-18122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true,
+   "form": {
+    "basvuruSon": "2004-09-26",
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "7610b30b578639f6",
@@ -2487,7 +3082,8 @@
     "basvuruSon": "2027-01-04",
     "ogrenimForm": "onlisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "456752bbfcb8a5b8",
@@ -2506,6 +3102,37 @@
    "destek": false,
    "son": "2026-12-20",
    "link": "https://www.iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "acikIs": 50,
+    "basvuruSon": "2026-12-19"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "f6f7a4da3f07206f",
+   "baslik": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı Proje Bazlı Sözleşmeli Personel Alım İlanı 21.12.2026",
+   "kurum": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı Proje Bazlı Sözleşmeli Personel Alım İlanı 21.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "sozlesmeli",
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-21",
+   "link": "https://www.iskur.gov.tr/medya/pbrhgxj3/cumhurbaşkanlığı-savunma-sanayii-başkanlığı-proje-bazlı-soezleşmeli-personel-alım-ilanı-21122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
    "iptal": false,
@@ -2547,6 +3174,36 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": true
+  },
+  {
+   "id": "2792c5bd07a2d959",
+   "baslik": "Rekabet Kurumu Başkanlığı Rekabet Uzman Yardımcılığı Sınav İlanı 21.12.2026",
+   "kurum": "Rekabet Kurumu Başkanlığı Rekabet Uzman Yardımcılığı Sınav İlanı 21.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-21",
+   "link": "https://www.iskur.gov.tr/medya/p4gdn3ps/rekabet-kurumu-başkanlığı-rekabet-uzman-yardımcılığı-sınav-ilanı-21122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-21"
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "17ad31f018cef21e",
@@ -2657,6 +3314,36 @@
    "lisansUnvani": true
   },
   {
+   "id": "e064b34a400b4676",
+   "baslik": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Sınav İlanı 23.12.2026",
+   "kurum": "Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Sınav İlanı 23.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-23",
+   "link": "https://www.iskur.gov.tr/medya/u4mgbezk/kueltuer-ve-turizm-bakanlığı-kueltuer-ve-turizm-uzman-yardımcılığı-sınav-ilanı-23122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-11-24"
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "e2e6fa034b7dd654",
    "baslik": "Ula Belediye Başkanlığı 4 Zabıta Memuru Alımı",
    "kurum": "ULA BELEDİYE BAŞKANLIĞI",
@@ -2743,6 +3430,37 @@
    "lisansUnvani": false
   },
   {
+   "id": "ab585ff77dc9c319",
+   "baslik": "Antalya Akseki Belediyesi Memur Alım İlanı 25.12.2026",
+   "kurum": "Antalya Akseki Belediyesi Memur Alım İlanı 25.12.2026",
+   "il": "Antalya",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-25",
+   "link": "https://www.iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-alım-ilanı-25122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-25",
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "28f9ee5b499c6c95",
    "baslik": "Antalya Akseki Belediyesi Mühendis Alımı",
    "kurum": "Antalya Akseki Belediye Başkanlığı",
@@ -2805,7 +3523,8 @@
    "form": {
     "basvuruSon": "2027-01-15",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "503f9eead0482e73",
@@ -2894,7 +3613,8 @@
    "form": {
     "basvuruSon": "2027-01-23",
     "ogrenimForm": "lise"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "5f398777f9b7ac2d",
@@ -2953,7 +3673,8 @@
    "lisansUnvani": true,
    "form": {
     "basvuruSon": "2027-01-18"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "39f0b6d0b2d1d9f0",
@@ -3014,7 +3735,8 @@
     "basvuruSon": "2026-12-30",
     "ogrenimForm": "onlisans",
     "emekliOlmayan": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "c48421ccde6a2866",
@@ -3040,7 +3762,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Telmiler —Tebrsyy",
+    "ogrenimForm": "onlisans",
+    "ehliyet": "B",
+    "deneyim": "3 yıl ve üzeri"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "d39d9eff3fa9d831",
@@ -3074,6 +3803,37 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "21096f9a131a888c",
+   "baslik": "Beylikdüzü Belediyesi Personel A.Ş",
+   "kurum": "Beylikdüzü Belediyesi Personel A.Ş",
+   "il": "İstanbul",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "link": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2025-17-27",
+    "ogrenimForm": "ilkokul"
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "81be4d9b09afd74c",
@@ -3125,7 +3885,13 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "DİKİŞ MAKİNELERİ ii",
+    "basvuruSon": "2022-12-09",
+    "deneyim": "2 ay a,"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "dafd0797c5eb6b7d",
@@ -3151,7 +3917,15 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "MAKİNE OPERATÖRÜ i",
+    "acikIs": 1,
+    "basvuruSon": "2027-01-04",
+    "ogrenimForm": "onlisans",
+    "deneyim": "1-3 yıl"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "a5e545957af13592",
@@ -3237,7 +4011,8 @@
    "form": {
     "ogrenimForm": "lisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "5562b0b5419c6100",
@@ -3285,7 +4060,12 @@
    "son": "2026-12-31",
    "link": "https://www.iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf",
    "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "digerKaynaklar": [
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
@@ -3321,7 +4101,8 @@
    "form": {
     "basvuruSon": "2027-01-21",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "74eeb6e07e132abc",
@@ -3380,7 +4161,8 @@
     "basvuruSon": "2027-01-15",
     "ogrenimForm": "lise",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "212732dac037da4b",
@@ -3418,6 +4200,38 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "8bbe1443839f1c3d",
+   "baslik": "Bursa Büyükşehir Belediyesi Zabıta Memuru Alım İlanı 08.01.2027",
+   "kurum": "Bursa Büyükşehir Belediyesi Zabıta Memuru Alım İlanı 08.01.2027",
+   "il": "Bursa",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": true,
+   "destek": false,
+   "son": "2027-01-08",
+   "link": "https://www.iskur.gov.tr/medya/m2ndkhrl/bursa-bueyuekşehir-belediyesi-zabıta-memuru-alım-ilanı-08012027.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-25",
+    "ogrenimForm": "onlisans",
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "fbe3f837eab257be",
@@ -3475,7 +4289,8 @@
    "form": {
     "basvuruSon": "2027-01-19",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "cb92b0d9e5f6b3f3",
@@ -3504,7 +4319,8 @@
    "lisansUnvani": true,
    "form": {
     "basvuruSon": "2027-01-24"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "a900b86eb597846b",
@@ -3538,7 +4354,8 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-11"
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "4e5c457dee0c456a",
@@ -3599,7 +4416,8 @@
     "basvuruSon": "2027-02-01",
     "ogrenimForm": "onlisans",
     "ehliyet": true
-   }
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "c682b9c2bad7c456",
@@ -3633,6 +4451,36 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "acd8c76cce29c3f1",
+   "baslik": "Kuzey Anadolu Kalkınma Ajansı Personel Alım ilanı",
+   "kurum": "Kuzey Anadolu Kalkınma Ajansı Personel Alım ilanı",
+   "il": "Kastamonu",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2027-01-14",
+   "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-14"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "8ae0acd5183e925b",
@@ -3714,7 +4562,12 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "AR-GE Uzman Yardımcısı AçıkİşSayıs: 1,",
+    "deneyim": "yeni mezun / 1 yıl"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "a28e55849cef4bb2",
@@ -3740,7 +4593,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "IT Personeli Açık İş Sayısı: 1",
+    "acikIs": 1,
+    "basvuruSon": "2027-02-28",
+    "deneyim": "en az 1 yıl ve üzeri"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "735516a74ff67b3b",
@@ -3766,7 +4626,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Satın Alma Şefi Açık İş Sayısı:1",
+    "acikIs": 1,
+    "basvuruSon": "2027-05-30",
+    "deneyim": "5 yıl ve üzeri"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c20a94ced993cf7c",
@@ -3792,7 +4659,21 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "USTA (İŞ MAKİNELERİ : ,",
+    "acikIs": 5,
+    "basvuruSon": "2027-07-23",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul",
+    "yasAralik": [
+     23,
+     40
+    ],
+    "deneyim": "en az 5 yıl",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "2a85b8898433c411",
@@ -3818,7 +4699,21 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "USTA (AĞIR VASITA FREN i ,",
+    "acikIs": 10,
+    "basvuruSon": "2027-08-05",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul",
+    "yasAralik": [
+     23,
+     40
+    ],
+    "deneyim": "en az 3 yıl",
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   }
  ]
 }
