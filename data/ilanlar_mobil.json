@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T15:48+03:00",
+ "guncelleme": "2026-12-10T16:25+03:00",
  "bugun": "2026-12-10",
  "kaynaklar": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "kaynak": "Kurum sayfaları",
-   "sayi": 26,
+   "sayi": 25,
    "hata": ""
   },
   {
@@ -68,7 +68,6 @@
    "form": {
     "acikIs": 1,
     "basvuruSon": "2026-12-10",
-    "basvuruBas": "2026-12-10",
     "deneyim": "en az 7 yıl ve üzeri ğ"
    },
    "formKaynak": "ocr"
@@ -580,7 +579,6 @@
    "form": {
     "meslek": "BÜRO ELEMANI o AçıkİŞSAYISI00000000000000000",
     "basvuruSon": "2026-12-10",
-    "basvuruBas": "2026-12-10",
     "deneyim": "2 ay",
     "emekliOlmayan": true
    },
@@ -721,7 +719,6 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-03",
-    "basvuruBas": "2026-12-03",
     "deneyim": "belirtilmemiştir."
    },
    "formKaynak": "ocr"
@@ -1639,7 +1636,6 @@
     "meslek": "AŞÇI YARDIMCISI Açık İş Sayısı: 1 (BİR)",
     "acikIs": 1,
     "basvuruSon": "2026-12-07",
-    "basvuruBas": "2026-12-07",
     "ogrenimForm": "ortaokul",
     "deneyim": "en az 2 yıl"
    },
@@ -2332,8 +2328,7 @@
    "meslekUnvani": false,
    "lisansUnvani": true,
    "form": {
-    "basvuruSon": "2026-12-14",
-    "basvuruBas": "2026-12-14"
+    "basvuruSon": "2026-12-14"
    },
    "formKaynak": "pdf"
   },
@@ -3602,8 +3597,7 @@
    "meslekUnvani": false,
    "lisansUnvani": true,
    "form": {
-    "basvuruSon": "2027-01-18",
-    "basvuruBas": "2027-01-18"
+    "basvuruSon": "2027-01-18"
    },
    "formKaynak": "pdf"
   },
