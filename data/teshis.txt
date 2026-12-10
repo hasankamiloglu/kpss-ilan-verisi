@@ -1,18 +1,431 @@
-GET 200 40403 https://www.kamuilantakvimi.com/ilanlar/eyyubiye-belediye-baskanligi-9-memur-alimi-2026
-   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
-   /uploads/official-documents/collector/65c0528f2a1e27bf.pdf
-   https://cdn.jsdelivr.net/npm/sweetalert2@11
-   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
-  ~ alık 2026 ile 10 Aralık 2026 arasında. Son gün 10 Aralık 2026; bitiş saatini de PDF’den kontrol edin.</p></div>                             </section>          
-GET 200 39696 https://www.kamuilantakvimi.com/ilanlar/mersin-universitesi-1-adet-sozlesmeli-bilisim-personeli-alimi-2026
-   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
-   /uploads/official-documents/collector/4c4b745100a6a1da.pdf
-   https://cdn.jsdelivr.net/npm/sweetalert2@11
-   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
-  ~ nun Hükmünde Kararnamenin Ek 6 ncı maddesi ile 31/12/2008 tarih ve 27097 sayılı Resmi Gazetede yayımlanan “Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Bir
-GET 200 40422 https://www.kamuilantakvimi.com/ilanlar/akhisar-belediye-baskanligi-1-memur-alimi-2026
-   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
-   /uploads/official-documents/collector/32e22253486fc4d2.pdf
-   https://cdn.jsdelivr.net/npm/sweetalert2@11
-   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
-  ~ asım 2026 ile 11 Aralık 2026 arasında. Son gün 11 Aralık 2026; bitiş saatini de PDF’den kontrol edin.</p></div>                             </section>          
+===== https://www.kamuilantakvimi.com/ilanlar/eyyubiye-belediye-baskanligi-9-memur-alimi-2026
+
+Eyyübiye Belediye Başkanlığı 9 Memur Alımı - Kamu İlan Takvimi
+Kamu
+ İlan 
+Takvimi
+Giriş Yap
+Ana Sayfa
+Güncel İlanlar
+                    Alım Türleri 
+ İşçi Alımları
+ Memur Alımları
+ Sözleşmeli Personel
+ Belediye Personeli
+ Üniversite Personeli
+ Akademik Personel
+ Sağlık Personeli
+ Güvenlik Personeli
+ Askeri Personel
+ KPSS'siz Alımlar
+Kategoriler
+Haberler
+Rehberler
+ Uygunluk
+Soru Sor
+Kamu
+ İlan 
+Takvimi
+Ana Sayfa
+Güncel İlanlar
+Uygunluk Sorgula
+Soru Sor
+İşçi Alımları
+Memur Alımları
+Sözleşmeli Personel Alımları
+KPSS'siz Alımlar
+Haberler
+Giriş Yap
+Kayıt Ol
+ Anasayfa
+Güncel İlanlar
+EYYÜBİYE BELEDİYE BAŞKANLIĞI
+ İlan Listesine Dön
+ Bugün Son Gün
+ Türkiye Geneli
+ Son 0 Gün
+EYYÜBİYE BELEDİYE BAŞKANLIĞI
+Eyyübiye Belediye Başkanlığı 9 Memur Alımı
+ Pozisyon: 
+MEMUR
+2285
+ okunma
+KONTENJAN
+9 Kişi
+EĞİTİM
+Lisans
+KPSS ŞARTI
+P3
+SON BAŞVURU
+10 Aralık 2026
+ İlan Detayları
+ Şartlar & Belgeler
+ Soru - Cevap
+İlan Özeti
+Eyyübiye Belediye Başkanlığı 9 Memur alımı için son başvuru tarihi 10 Aralık 2026. Başvurular Şahsen başvuru üzerinden alınacaktır.
+Favorilere Ekle
+Bu ilan ne anlatıyor?
+Eyyübiye Belediye Başkanlığı, 9 kişi için Memur alımı yapacak.
+Kimler başvurabilir?
+İlandaki eğitim düzeyleri: Lisans. Yalnızca bu düzeyde mezun olmak yeterli olmayabilir; kadronun istediği bölümü de kontrol edin.
+EYYÜBİYE BELEDİYE BAŞKANLIĞINA İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIMI İLANI Şanlıurfa ili Eyyübiye Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan tü…
+KPSS şartı ne?
+P3 puan türünde en az 60 puan gerekiyor. Sınav yılı ve diğer özel şartları da sağlamanız gerekir.
+Nasıl başvururum?
+Başvuru yöntemi: Şahsen başvuru. Belgeleri ilanda belirtilen birime teslim edin.
+Son gün ne zaman?
+Başvurular 7 Aralık 2026 ile 10 Aralık 2026 arasında. Son gün 10 Aralık 2026; bitiş saatini de PDF’den kontrol edin.
+Başvuru Detayları
+İlanın resmî başvuru şartları, gerekli belgeler ve başvuru yöntemine ilişkin ayrıntıları resmî ilan belgesinden inceleyebilirsiniz.
+Başlangıç
+7 Aralık 2026
+Son Başvuru
+10 Aralık 2026
+Resmî İlan Belgesini Görüntüle
+Başvuru Şartları
+EYYÜBİYE BELEDİYE BAŞKANLIĞINA İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIMI İLANI Şanlıurfa ili Eyyübiye Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan tü…
+Gerekli Belgeler
+Belge listesi ayrı alanlara aktarılmamış. Resmî PDF'deki başvuru belgeleri bölümünü esas alın.
+ Başvuru nereden yapılır?
+Başvuru yöntemi: Şahsen başvuru. Belgeleri ilanda belirtilen birime teslim edin.
+ KPSS puanı zorunlu mu?
+P3 puan türünde en az 60 puan gerekiyor. Sınav yılı ve diğer özel şartları da sağlamanız gerekir.
+Karşılaştırmaya Ekle
+Karşılaştırma Ekranını Aç
+İnceleyebileceğin Güncel İlanlar
+Başvurusu açık veya başlayacak ilanları incele. Bu öneriler başvuruya uygunluk sonucu değildir; her ilanın şartlarını ayrıca kontrol et.
+Aynı alım kategorisindeki ilanlar
+Bergama Belediye Başkanlığı 4 Memur Alımı
+BERGAMA BELEDİYE BAŞKANLIĞI · Şehir resmî belgede
+Lisans
+Son başvuru: 
+11.12.2026
+İlanı İncele
+Akhisar Belediye Başkanlığı 1 Memur Alımı
+AKHİSAR BELEDİYE BAŞKANLIĞI · Şehir resmî belgede
+Lisans
+Son başvuru: 
+11.12.2026
+İlanı İncele
+Diğer güncel ilanlar
+Tanoba Belediye Başkanlığı 1 Memur Alımı
+TANOBA BELEDİYE BAŞKANLIĞI · Tokat
+Ön Lisans
+Başvuru başlangıcı: 
+16.12.2026
+Son başvuru: 
+18.12.2026
+İlanı İncele
+Karatay Belediye Başkanlığı 9 Memur Alımı
+KARATAY BELEDİYE BAŞKANLIĞI · Şehir resmî belgede
+Ön Lisans
+Başvuru başlangıcı: 
+14.12.2026
+Son başvuru: 
+18.12.2026
+İlanı İncele
+ Bu İlanı Paylaş:
+ WhatsApp
+ X / Twitter
+ Facebook
+ Bağlantıyı Kopyala
+ Okur yorumları
+İlan Yorumları
+0 yorum
+Henüz yayınlanmış yorum yok.
+İlk yorumu gönderin; admin onayından sonra burada görünecek.
+Yorum Yaz
+Yorumunuz admin onayından sonra yayınlanır. E-posta adresiniz sitede gösterilmez.
+Ad Soyad
+E-posta
+Mesaj
+3 + 8 kaç eder?
+ Onaya Gönder
+BENZER İLANLAR
+BERGAMA BELEDİYE BAŞKANLIĞI
+Bergama Belediye Başkanlığı 4 Memur Alımı
+2183
+11 Ara
+AKHİSAR BELEDİYE BAŞKANLIĞI
+Akhisar Belediye Başkanlığı 1 Memur Alımı
+2305
+11 Ara
+TANOBA BELEDİYE BAŞKANLIĞI
+Tanoba Belediye Başkanlığı 1 Memur Alımı
+2174
+18 Ara
+KARATAY BELEDİYE BAŞKANLIĞI
+Karatay Belediye Başkanlığı 9 Memur Alımı
+2344
+18 Ara
+HIZLI ERİŞİM
+Başvuru Takibim 
+Tüm İlanlar 
+Kategoriler 
+Başv
+===== https://www.kamuilantakvimi.com/ilanlar/gaziosmanpasa-belediye-baskanligi-36-zabita-memuru-alimi-2026
+
+Gaziosmanpaşa Belediye Başkanlığı 36 Zabıta Memuru Alımı - Kamu İlan Takvimi
+Kamu
+ İlan 
+Takvimi
+Giriş Yap
+Ana Sayfa
+Güncel İlanlar
+                    Alım Türleri 
+ İşçi Alımları
+ Memur Alımları
+ Sözleşmeli Personel
+ Belediye Personeli
+ Üniversite Personeli
+ Akademik Personel
+ Sağlık Personeli
+ Güvenlik Personeli
+ Askeri Personel
+ KPSS'siz Alımlar
+Kategoriler
+Haberler
+Rehberler
+ Uygunluk
+Soru Sor
+Kamu
+ İlan 
+Takvimi
+Ana Sayfa
+Güncel İlanlar
+Uygunluk Sorgula
+Soru Sor
+İşçi Alımları
+Memur Alımları
+Sözleşmeli Personel Alımları
+KPSS'siz Alımlar
+Haberler
+Giriş Yap
+Kayıt Ol
+ Anasayfa
+Güncel İlanlar
+GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI
+ İlan Listesine Dön
+ Son 3 Gün
+ Türkiye Geneli
+ Son 1 Gün
+GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI
+Gaziosmanpaşa Belediye Başkanlığı 36 Zabıta Memuru Alımı
+ Pozisyon: 
+ZABITA MEMURU
+2690
+ okunma
+KONTENJAN
+36 Kişi
+EĞİTİM
+Ön Lisans / Lisans
+KPSS ŞARTI
+P3
+SON BAŞVURU
+11 Aralık 2026
+ İlan Detayları
+ Şartlar & Belgeler
+ Soru - Cevap
+İlan Özeti
+Gaziosmanpaşa Belediye Başkanlığı 36 Zabıta Memuru alımı için son başvuru tarihi 11 Aralık 2026. Başvurular Şahsen başvuru üzerinden alınacaktır.
+Favorilere Ekle
+Bu ilan ne anlatıyor?
+Gaziosmanpaşa Belediye Başkanlığı, 36 kişi için Zabıta Memuru alımı yapacak.
+Kimler başvurabilir?
+İlandaki eğitim düzeyleri: Ön Lisans / Lisans. Yalnızca bu düzeyde mezun olmak yeterli olmayabilir; kadronun istediği bölümü de kontrol edin.
+GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞINA İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIMI İLANI İstanbul ili Gaziosmanpaşa Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPS…
+KPSS şartı ne?
+P3 puan türünde en az 65 puan gerekiyor. Sınav yılı ve diğer özel şartları da sağlamanız gerekir.
+Nasıl başvururum?
+Başvuru yöntemi: Şahsen başvuru. Belgeleri ilanda belirtilen birime teslim edin.
+Son gün ne zaman?
+Başvurular 7 Aralık 2026 ile 11 Aralık 2026 arasında. Son gün 11 Aralık 2026; bitiş saatini de PDF’den kontrol edin.
+Başvuru Detayları
+İlanın resmî başvuru şartları, gerekli belgeler ve başvuru yöntemine ilişkin ayrıntıları resmî ilan belgesinden inceleyebilirsiniz.
+Başlangıç
+7 Aralık 2026
+Son Başvuru
+11 Aralık 2026
+Resmî İlan Belgesini Görüntüle
+Başvuru Şartları
+GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞINA İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIMI İLANI İstanbul ili Gaziosmanpaşa Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPS…
+Gerekli Belgeler
+Belge listesi ayrı alanlara aktarılmamış. Resmî PDF'deki başvuru belgeleri bölümünü esas alın.
+ Başvuru nereden yapılır?
+Başvuru yöntemi: Şahsen başvuru. Belgeleri ilanda belirtilen birime teslim edin.
+ KPSS puanı zorunlu mu?
+P3 puan türünde en az 65 puan gerekiyor. Sınav yılı ve diğer özel şartları da sağlamanız gerekir.
+Karşılaştırmaya Ekle
+Karşılaştırma Ekranını Aç
+İnceleyebileceğin Güncel İlanlar
+Başvurusu açık veya başlayacak ilanları incele. Bu öneriler başvuruya uygunluk sonucu değildir; her ilanın şartlarını ayrıca kontrol et.
+Benzer kadrolar
+Ula Belediye Başkanlığı 4 Zabıta Memuru Alımı
+ULA BELEDİYE BAŞKANLIĞI · Muğla
+Ön Lisans
+Başvuru başlangıcı: 
+21.12.2026
+Son başvuru: 
+23.12.2026
+İlanı İncele
+Gerede Belediyesi Zabıta Memuru Alımı
+Gerede Belediyesi · Bolu
+Ortaöğretim (Lise)
+Başvuru başlangıcı: 
+06.01.2027
+Son başvuru: 
+08.01.2027
+İlanı İncele
+Aynı alım kategorisindeki ilanlar
+Bursa Büyükşehir Belediyesi 90 Zabıta Memuru Alımı
+Bursa Büyükşehir Belediyesi · Bursa
+Ön Lisans / Lisans
+Başvuru başlangıcı: 
+04.01.2027
+Son başvuru: 
+08.01.2027
+İlanı İncele
+Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı
+Zeytinburnu Belediyesi · İstanbul
+Ön lisans
+Başvuru başlangıcı: 
+11.01.2027
+Son başvuru: 
+13.01.2027
+İlanı İncele
+Diğer güncel ilanlar
+Afyonkarahisar Sağlık Bilimleri Üniversitesi 19 Öğretim Üyesi Alımı
+AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ · Şehir resmî belgede
+İlgili akademik kadronun özel şartları
+Son başvuru: 
+10.12.2026
+İlanı İncele
+Kahramanmaraş Sütçü İmam Üniversitesi 55 Öğretim Elemanı Alımı
+KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ · Şehir resmî belgede
+İlgili akademik kadronun özel şartları
+Son başvuru: 
+10.12.2026
+İlanı İncele
+ Bu İlanı Paylaş:
+ WhatsApp
+ X / Twitter
+ Facebook
+ Bağlantıyı Kopyala
+ Okur yorumları
+İlan Yorumları
+0 yorum
+Henüz yayınlanmış yorum yok.
+İlk yorumu gönderin; admin onayından sonra burada görünecek.
+Yorum Yaz
+Yorumunuz admin onayından sonra yayınl
+===== https://www.kamuilantakvimi.com/ilanlar/sgk-50-mufettis-yardimcisi-alimi-2026
+
+SGK (Sosyal Güvenlik Kurumu) 50 Müfettiş Yardımcısı Alımı - Kamu İlan Takvimi
+Kamu
+ İlan 
+Takvimi
+Giriş Yap
+Ana Sayfa
+Güncel İlanlar
+                    Alım Türleri 
+ İşçi Alımları
+ Memur Alımları
+ Sözleşmeli Personel
+ Belediye Personeli
+ Üniversite Personeli
+ Akademik Personel
+ Sağlık Personeli
+ Güvenlik Personeli
+ Askeri Personel
+ KPSS'siz Alımlar
+Kategoriler
+Haberler
+Rehberler
+ Uygunluk
+Soru Sor
+Kamu
+ İlan 
+Takvimi
+Ana Sayfa
+Güncel İlanlar
+Uygunluk Sorgula
+Soru Sor
+İşçi Alımları
+Memur Alımları
+Sözleşmeli Personel Alımları
+KPSS'siz Alımlar
+Haberler
+Giriş Yap
+Kayıt Ol
+ Anasayfa
+Güncel İlanlar
+Sosyal Güvenlik Kurumu Başkanlığı
+ İlan Listesine Dön
+ Başvurular Başladı
+ Ankara
+ Son 8 Gün
+Sosyal Güvenlik Kurumu Başkanlığı
+SGK (Sosyal Güvenlik Kurumu) 50 Müfettiş Yardımcısı Alımı
+ Pozisyon: 
+Müfettiş Yardımcısı
+489
+ okunma
+KONTENJAN
+50 Kişi
+EĞİTİM
+Lisans (en az 4 yıllık yükseköğretim)
+KPSS ŞARTI
+KPSS P43 / P48
+SON BAŞVURU
+18 Aralık 2026
+ İlan Detayları
+ Şartlar & Belgeler
+ Soru - Cevap
+İlan Özeti
+Sosyal Güvenlik Kurumu Başkanlığı, 2026 yılında 50 müfettiş yardımcısı alımı yapacak. Başvurular 7-18 Aralık 2026 tarihleri arasında alınacak. Adayların 2025 veya 2026 KPSS P43 ya da P48 puan türlerinden en az 80 puan almış olması gerekiyor. Görev yeri Ankara olarak açıklandı. Yazılı giriş sınavı 16-17 Ocak 2027 tarihlerinde üç oturum halinde yapılacak.
+Favorilere Ekle
+Bu ilan ne anlatıyor?
+Sosyal Güvenlik Kurumu (SGK), Rehberlik ve Teftiş Başkanlığında görevlendirilmek üzere 50 müfettiş yardımcısı alımı yapacak. Adaylar yazılı giriş sınavına katılmak için başvurularını belirtilen tarihler arasında gerçekleştirebilecek.
+Kimler başvurabilir?
+İlana, en az dört yıllık yükseköğretim kurumlarının aşağıdaki bölüm ve fakültelerinden mezun olan adaylar başvurabilecek:
+Hukuk
+Siyasal Bilgiler
+İktisat
+İşletme
+İktisadi ve İdari Bilimler Fakülteleri
+Sosyal Hizmetler
+Sağlık İdaresi
+Sağlık Yönetimi
+Aktüerya
+Bankacılık
+Sigortacılık
+Adayların ayrıca 657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki şartları taşıması ve 1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olması gerekiyor.
+KPSS şartı ne?
+Adayların 2025 veya 2026 KPSS sınavlarından P43 ya da P48 puan türlerinden en az 80 puan almış olması gerekiyor. Yazılı sınava katılmaya hak kazanacak adaylar KPSS puan sıralamasına göre belirlenecek.
+Görev yeri neresi?
+Alım kapsamında görevlendirme Ankara'da yapılacak. Yazılı giriş sınavı, Sosyal Güvenlik Kurumu Başkanlığının Ziyabey Caddesi No: 6, Balgat/Ankara adresinde gerçekleştirilecek.
+Sınav ne zaman yapılacak?
+Yazılı giriş sınavı 16 Ocak 2027 Cumartesi günü sabah ve öğleden sonra, 17 Ocak 2027 Pazar günü ise sabah olmak üzere toplam üç oturumda yapılacak.
+Nasıl başvururum?
+Başvurular internet üzerinden alınacak. Adaylar, e-Devlet üzerinden SGK/Kariyer Kapısı Kamu İşe Alım hizmetini veya Kariyer Kapısı platformunu kullanarak başvuru işlemlerini tamamlayabilecek. Elektronik ortam dışında yapılan başvurular kabul edilmeyecek.
+Başvuru adresi:
+Kariyer Kapısı Kamu İşe Alım
+Son başvuru günü ne zaman?
+SGK 50 müfettiş yardımcısı alımı için başvurular 7 Aralık 2026 tarihinde başlayacak ve 18 Aralık 2026 tarihinde sona erecek. Adayların başvurularını son gün dolmadan tamamlaması gerekiyor.
+Başvuru şartları ve sınav ayrıntıları için resmî ilan metninin incelenmesi önem taşıyor.
+Detaylar için:
+ www.kamuilantakvimi.com
+Başvuru Detayları
+İlanın resmî başvuru şartları, gerekli belgeler ve başvuru yöntemine ilişkin ayrıntıları resmî ilan belgesinden inceleyebilirsiniz.
+Başlangıç
+7 Aralık 2026
+Son Başvuru
+18 Aralık 2026
+Resmî İlan Belgesini Görüntüle
+Başvuru Bağlantısını Aç
+Başvuru Şartları
+Bölüm, yaş, ehliyet ve diğer özel şartlar için ilan açıklamasını ve resmî PDF'yi kontrol edin. Yalnızca eğitim düzeyinin eşleşmesi yeterli olmayabilir.
+Gerekli Belgeler
+Belge listesi ayrı alanlara aktarılmamış. Resmî PDF'deki başvuru belgeleri bölümünü esas alın.
+ Başvuru nereden yapılır?
+Başvurular internet üzerinden alınacak. Adaylar, e-Devlet üzerinden SGK/Kariyer Kapısı Kamu İşe Alım hizmetini veya Kariyer Kapısı platformunu kullanarak başvuru işlemlerini tamamlayabilecek. Elektronik ortam dışında yapılan başvurular kabul edilm
