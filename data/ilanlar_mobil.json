@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T15:35+03:00",
+ "guncelleme": "2026-12-10T15:48+03:00",
  "bugun": "2026-12-10",
  "kaynaklar": [
   {
@@ -102,7 +102,8 @@
    "form": {
     "meslek": "Büro Memuru (Genel)-4110.03 ) Açık İş Sayısı: 1",
     "acikIs": 1,
-    "basvuruSon": "2026-12-04"
+    "basvuruSon": "2026-12-04",
+    "ogrenimForm": "lisans"
    },
    "formKaynak": "ocr"
   },
@@ -222,8 +223,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -239,7 +242,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-07",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/65c0528f2a1e27bf.pdf",
+   "minPuan": 60.0
   },
   {
    "id": "c936dfa1104d8fbc",
@@ -517,8 +523,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -539,7 +547,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-26",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/4c4b745100a6a1da.pdf"
   },
   {
    "id": "26a518319a1a1e71",
@@ -758,8 +768,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -775,7 +787,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-30",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/32e22253486fc4d2.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "3a24a119e866d37d",
@@ -820,8 +835,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -837,7 +854,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-09",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/68af3cf658d4dee3.pdf",
+   "minPuan": 80.0
   },
   {
    "id": "0e1cbd26bea243fa",
@@ -884,8 +904,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": null,
@@ -901,7 +923,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-09",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/3566531dbce60ce9.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "ce96b22f0ce0f49d",
@@ -1049,8 +1074,10 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -1066,7 +1093,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-07",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/46422b6005f9905a.pdf",
+   "minPuan": 65.0
   },
   {
    "id": "ec18ad3e00c5f65f",
@@ -1076,7 +1106,7 @@
    "kadro": 183,
    "ogrenimMetin": "İlanda belirtilmemiş",
    "ogrenim": [],
-   "kpssMetin": "",
+   "kpssMetin": "Belirtilmemiş",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -1093,7 +1123,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-03",
+   "belge": "https://www.iskur.gov.tr/medya/2lchradv/konbelta%C5%9F%C5%9F.pdf"
   },
   {
    "id": "ee86e45be5219137",
@@ -1704,7 +1736,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-09"
   },
   {
    "id": "ce91d8eb11adee65",
@@ -1718,8 +1751,12 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "Lisans: P3; ön lisans: P93; lise P94",
+   "kpss": [
+    "P3",
+    "P93",
+    "P94"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "sozlesmeli",
@@ -1735,7 +1772,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-07",
+   "belge": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/icerikYonetimi/Duyurular/2026/Sinav-Ilani-ve-Ekleri.pdf"
   },
   {
    "id": "441c23b52a43924d",
@@ -1905,7 +1944,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-30",
+   "belge": "https://kariyerkapisi.gov.tr/Ups/Evraklar/ATK-171126-EK1.pdf"
   },
   {
    "id": "3017d5ef90db2789",
@@ -1969,7 +2010,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-04",
+   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-16.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "50e3b3466606626a",
@@ -2112,7 +2156,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-27",
+   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-8.pdf"
   },
   {
    "id": "ada1c4d54283d696",
@@ -2193,8 +2239,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -2215,7 +2263,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-30",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/3ea3f7ef019c657c.pdf"
   },
   {
    "id": "1d8bcd86e62dadda",
@@ -2251,7 +2301,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-04",
+   "belge": "https://www.iskur.gov.tr/medya/efodu4jr/tuerkiye-bilimler-akademisi-tueba-uzman%C4%B1-al%C4%B1m-ilan%C4%B1-14122026.pdf"
   },
   {
    "id": "79268d108c83f29c",
@@ -2295,7 +2347,7 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
+   "kpssMetin": "Bölüme göre değişir (Tablo 2)",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
@@ -2317,7 +2369,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-25",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/40c32d2cae25206f.pdf"
   },
   {
    "id": "370cdbba815bf9c1",
@@ -2497,7 +2551,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-30",
+   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-6.pdf"
   },
   {
    "id": "8b893d968234b12f",
@@ -2634,7 +2690,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-03",
+   "belge": "https://www.iskur.gov.tr/medya/lkepsqps/karayollar%C4%B1-genel-mueduerlue%C4%9Fue-soezle%C5%9Fmeli-personel-al%C4%B1m-ilan%C4%B1-17122026.pdf"
   },
   {
    "id": "830d020417eafd43",
@@ -2681,8 +2739,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P1,2,3,4,14,15,16,19,20,21,24,25,26 vs.",
+   "kpss": [
+    "P1"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -2707,7 +2767,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-04",
+   "belge": "https://www.iskur.gov.tr/medya/pigp3g3p/dicle-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-18122026.pdf"
   },
   {
    "id": "84f0e960dbf296a9",
@@ -2778,7 +2840,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.hsk.gov.tr/Eklentiler/271120261016duyuru-metnipdf.pdf"
   },
   {
    "id": "6e14d4474b787009",
@@ -2790,8 +2854,10 @@
    "ogrenim": [
     "onlisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P93",
+   "kpss": [
+    "P93"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -2807,7 +2873,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/baf8feb49657bccf.pdf",
+   "minPuan": 60.0
   },
   {
    "id": "de6ea4db0942194f",
@@ -2911,7 +2980,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-07",
+   "belge": "https://www.sgk.gov.tr/Download/DownloadFile?f=2de936f0-4793-4cb9-a5ab-68a75eb11373.pdf&d=8239a229-a87e-4cb7-833f-3e114f5682f7"
   },
   {
    "id": "7610b30b578639f6",
@@ -2923,8 +2994,10 @@
    "ogrenim": [
     "onlisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P93",
+   "kpss": [
+    "P93"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -2940,7 +3013,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/cf6bc4a368e5e4a6.pdf",
+   "minPuan": 60.0
   },
   {
    "id": "35f567edc004ce68",
@@ -3018,8 +3094,13 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P19, P24, P26, P27 ve diğer puan türleri",
+   "kpss": [
+    "P19",
+    "P24",
+    "P26",
+    "P27"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -3040,7 +3121,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-07"
   },
   {
    "id": "17ad31f018cef21e",
@@ -3074,7 +3156,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-20",
+   "belge": "https://www.ssb.gov.tr/storage/img/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-ilan-metni.pdf"
   },
   {
    "id": "746a181d2ee02133",
@@ -3112,7 +3196,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-05",
+   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf"
   },
   {
    "id": "02c532020b333c12",
@@ -3151,7 +3237,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-09",
+   "belge": "https://www.iskur.gov.tr/medya/u4mgbezk/kueltuer-ve-turizm-bakanl%C4%B1%C4%9F%C4%B1-kueltuer-ve-turizm-uzman-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-23122026.pdf"
   },
   {
    "id": "e2e6fa034b7dd654",
@@ -3163,8 +3251,10 @@
    "ogrenim": [
     "onlisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P93",
+   "kpss": [
+    "P93"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -3180,7 +3270,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-21",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/32a73b660774ff6b.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "24b83b7bb58ed01f",
@@ -3211,7 +3304,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-17"
   },
   {
    "id": "910eaea993e1ff1b",
@@ -3223,8 +3317,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -3240,7 +3336,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-21",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/5ef6123017099e1b.pdf",
+   "minPuan": 75.0
   },
   {
    "id": "28f9ee5b499c6c95",
@@ -3276,7 +3375,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-21",
+   "belge": "https://kurumilan.com/ilan-pdf/akseki-belediye-baskanligi-1-memur-alacak-43560.pdf"
   },
   {
    "id": "84ac5af377d34211",
@@ -3321,8 +3422,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "sozlesmeli",
@@ -3338,7 +3441,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/7c62e2ccae3e03d2.pdf",
+   "minPuan": 75.0
   },
   {
    "id": "db7fa82f10d21fc7",
@@ -3432,7 +3538,8 @@
    "askeri": true,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-09"
   },
   {
    "id": "5f398777f9b7ac2d",
@@ -3463,7 +3570,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-21",
+   "belge": "https://www.iskur.gov.tr/medya/gviluesy/istanbul-bueyuek%C5%9Fehir-belediyesi-iski-genel-mueduerlue%C4%9Fue-muefetti%C5%9F-yard%C4%B1mc%C4%B1s%C4%B1-s%C4%B1nav-ilan%C4%B1-28122026.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "a952bdbade82e677",
@@ -3526,7 +3636,10 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-01",
+   "belge": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/personel-genel-mud/2027_kaymakam/kaymakam_2027.pdf",
+   "minPuan": 70.0
   },
   {
    "id": "22318226e4a3c14e",
@@ -3628,7 +3741,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-01",
+   "belge": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf"
   },
   {
    "id": "81be4d9b09afd74c",
@@ -3833,7 +3948,7 @@
    "ogrenim": [
     "onlisans"
    ],
-   "kpssMetin": "",
+   "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -3850,7 +3965,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-10-21"
   },
   {
    "id": "0d28085ba4d2de64",
@@ -3862,8 +3978,11 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P48 / P4",
+   "kpss": [
+    "P4",
+    "P48"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": null,
@@ -3879,7 +3998,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true
+   "lisansUnvani": true,
+   "bas": "2026-12-21",
+   "belge": "https://dosyamerkez.saglik.gov.tr/Eklenti/56948/0/mufettisyardimcisialimilanipdf.pdf"
   },
   {
    "id": "f9b7774270d6dc65",
@@ -3940,7 +4061,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-11-23"
   },
   {
    "id": "0a4c812f4c1ca052",
@@ -4012,8 +4134,10 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -4029,7 +4153,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-21",
+   "belge": "https://www.iskur.gov.tr/medya/mldd3swk/antalya-guendo%C4%9Fmu%C5%9F-belediyesi-memur-al%C4%B1m-ilan%C4%B1-05012027.pdf"
   },
   {
    "id": "7c60593a68ad0117",
@@ -4101,7 +4227,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2027-01-04",
+   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf"
   },
   {
    "id": "fbe3f837eab257be",
@@ -4113,8 +4241,10 @@
    "ogrenim": [
     "ortaogretim"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P94",
+   "kpss": [
+    "P94"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -4130,7 +4260,8 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2027-01-06"
   },
   {
    "id": "9f3634bb0ac71ed4",
@@ -4230,7 +4361,8 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-11",
-    "basvuruBas": "2026-12-25"
+    "basvuruBas": "2026-12-25",
+    "ogrenimForm": "lisans"
    },
    "formKaynak": "pdf"
   },
@@ -4263,7 +4395,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2027-01-11",
+   "belge": "https://zeytinburnu.istanbul/wp-content/uploads/2026/12/5-Yayimlanan-I%CC%87lan.pdf"
   },
   {
    "id": "6a319635dd16040f",
@@ -4309,8 +4443,19 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P12,P14,P19,P24,P29,P34,P39 / P1,P2,P3",
+   "kpss": [
+    "P1",
+    "P12",
+    "P14",
+    "P19",
+    "P2",
+    "P24",
+    "P29",
+    "P3",
+    "P34",
+    "P39"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -4331,7 +4476,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2026-12-24",
+   "belge": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-14012027-kastamonu.pdf"
   },
   {
    "id": "8ae0acd5183e925b",
@@ -4389,7 +4536,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2027-01-18",
+   "belge": "https://www.iskur.gov.tr/medya/sysiss4e/k%C4%B1r%C5%9Fehir-mucur-belediyesi-memur-al%C4%B1m-ilan%C4%B1-20012027.pdf"
   },
   {
    "id": "b7d12a9428fdc63a",
