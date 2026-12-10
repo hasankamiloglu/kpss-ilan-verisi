@@ -642,7 +642,7 @@ function ilanZenginlestir(i) {
 }
 function liste() {
   if (!S.profil) return [];
-  return ILANLAR.map(ilanZenginlestir).map(i => Object.assign({}, i, { basGosterim: i.gercek ? (i.basGercek || (i.detay && i.detay.bas) || null) : null, basTarih: i.gercek ? null : gunEkle(BUGUN, i.gun - 10), tarih: i.gercek ? i.sonTarih : gunEkle(BUGUN, i.gun), sonuc: i.sonucGun != null ? gunEkle(BUGUN, i.sonucGun) : null, kalan: i.gun }, degerlendir(i, S.profil)));
+  return ILANLAR.map(ilanZenginlestir).map(i => Object.assign({}, i, { basGosterim: i.gercek ? isoCoz(String(i.basGercek || (i.detay && i.detay.bas) || "").slice(0, 10) || null) : null, basTarih: i.gercek ? null : gunEkle(BUGUN, i.gun - 10), tarih: i.gercek ? i.sonTarih : gunEkle(BUGUN, i.gun), sonuc: i.sonucGun != null ? gunEkle(BUGUN, i.sonucGun) : null, kalan: i.gun }, degerlendir(i, S.profil)));
 }
 function uyarilar(L) {
   const u = [];
@@ -1135,14 +1135,20 @@ function navUygula() {
   try { history.pushState({ kr: NAVD.yigin.length + 1 }, "", "#kr" + (NAVD.yigin.length + 1)); } catch (e) {}
   NAVD.yigin.push(NAVD.son); NAVD.son = k;
 }
-window.addEventListener("popstate", () => {
+function navGeri() {
   const onceki = NAVD.yigin.pop();
-  if (onceki === undefined) return;
+  if (onceki === undefined) return false;
   const p = onceki.split("|"); NAVD.son = onceki;
   if (S.giris) S.giris = false; else if (S.rehber) S.rehber = null;
   S.tab = p[0] || "bugun"; S.sheet = p[1] || null; S.hsheet = p[2] || null;
   ciz0();
-});
+  return true;
+}
+window.addEventListener("popstate", () => { navGeri(); });
+try {
+  const AP = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App;
+  if (AP && AP.addListener) AP.addListener("backButton", () => { if (!navGeri()) AP.exitApp(); });
+} catch (e) {}
 function ciz() { ciz0(); navUygula(); }
 function ciz0() {
   if (S.karsila && !S.profil && !S.form) { nav.style.display = "none"; app.innerHTML = ekranKarsila(); return; }
