@@ -1154,11 +1154,11 @@ async function pdfGoster(i) {
       const iz = await robotsIzin(url); if (iz !== "izin var") throw new Error("Sitenin kuralı sayfayı okumaya izin vermiyor. İndir düğmesiyle sayfayı tarayıcıda aç.");
       const pr = await htmCek(url); if (pr.kod !== 200) throw new Error("İlan sayfası açılamadı (kod " + pr.kod + ").");
       const mutlak = (u) => { try { return new URL(u.replace(/&amp;/g, "&"), url).href; } catch (e) { return null; } };
-      const tum = []; const re = /href="([^"#]+)"/gi; let m; while ((m = re.exec(pr.govde))) { const u = mutlak(m[1]); if (u && !/kamuilantakvimi\.com/.test(u) && /^https?:/.test(u)) tum.push(u); }
+      const tum = []; const re = /href="([^"#]+)"/gi; let m; while ((m = re.exec(pr.govde))) { const u = mutlak(m[1]); if (u && /^https?:/.test(u) && (!/kamuilantakvimi\.com/.test(u) || /\.pdf(\?|$)/i.test(u))) tum.push(u); }
       const tek = Array.from(new Set(tum));
       const pdfler = tek.filter(u => /\.pdf(\?|$)/i.test(u));
       const resmi = tek.filter(u => /\.gov\.tr|\.bel\.tr|\.edu\.tr|\.k12\.tr|\.tsk\.tr|\.pol\.tr/i.test(u) && !/\.pdf(\?|$)/i.test(u));
-      if (pdfler.length) { url = pdfler[0]; }
+      if (pdfler.length) { url = pdfler[0]; const iz2 = await robotsIzin(url); if (iz2 !== "izin var") throw new Error("Sitenin kuralı bu dosyayı uygulamada açmaya izin vermiyor. İndir düğmesiyle tarayıcıda aç."); }
       else {
         d.innerHTML = ""; d.className = "ds";
         const yaz = document.createElement("p"); yaz.textContent = resmi.length ? "Sayfada PDF yok ama resmî bağlantı bulundu:" : "Bu ilan sayfasında resmî PDF veya resmî site bağlantısı bulunamadı."; d.appendChild(yaz);
