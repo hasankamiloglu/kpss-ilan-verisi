@@ -1020,7 +1020,7 @@ function sayfaAyrinti(i) {
     '<div class="eylem">' + (t ? '<button class="btn ikincil" data-act="takipAc" data-id="' + i.id + '">Takipte</button>' : '<button class="btn" data-act="takipEkle" data-id="' + i.id + '">Takibe al</button>') +
     '<a class="btn ikincil" href="' + (i.link || k.url) + '" target="_blank" rel="noopener">İlana git</a>' +
     '<button class="btn ikincil" data-act="rehber" data-id="' + i.id + '">Başvuru yolu</button>' +
-    (/\.pdf(\?|$)/i.test(i.link || "") ? '<button class="btn ikincil" data-act="pdfAc" data-id="' + i.id + '">İlan PDF\'i</button>' : '') + '</div>' +
+    (/\.pdf(\?|$)/i.test(i.link || "") || /kamuilantakvimi\.com\/ilanlar\//.test(i.link || "") ? '<button class="btn ikincil" data-act="pdfAc" data-id="' + i.id + '">İlan PDF\'i</button>' : '') + '</div>' +
     '<p class="not" style="margin-top:12px">Başvurmadan önce resmî ilanı oku. Bu karar bir yardımcıdır, ilanın yerine geçmez. ' + (i.gercek ? 'İlan bilgileri otomatik okunur, okunamayan şartlar "doğrula" diye işaretlenir.' : 'Bu önizlemede ilan örnektir.') + '</p></div></div>';
 }
 function sayfaRehber(i) {
@@ -1144,11 +1144,29 @@ async function pdfGoster(i) {
   el.querySelector("b").textContent = i.baslik;
   document.body.appendChild(el);
   el.querySelector("#pdfk").onclick = pdfKapat;
-  el.querySelector("#pdfi").onclick = () => { try { window.open(i.link, "_system"); } catch (e) { location.href = i.link; } };
+  let url = i.link;
+  el.querySelector("#pdfi").onclick = () => { try { window.open(url, "_system"); } catch (e) { location.href = url; } };
   const d = el.querySelector("#pdfd"), gov = el.querySelector(".gov");
   try {
     if (!NH()) throw new Error("Bu özellik yalnızca telefon uygulamasında çalışır. İndir düğmesiyle tarayıcıda açabilirsin.");
-    const h = NH(); const r = await h.request({ url: i.link, method: "GET", headers: { "User-Agent": UA_UYG }, responseType: "arraybuffer", connectTimeout: 15000, readTimeout: 40000 });
+    if (!/\.pdf(\?|$)/i.test(url)) {
+      d.textContent = "Resmî ilan bağlantısı aranıyor…";
+      const iz = await robotsIzin(url); if (iz !== "izin var") throw new Error("Sitenin kuralı sayfayı okumaya izin vermiyor. İndir düğmesiyle sayfayı tarayıcıda aç.");
+      const pr = await htmCek(url); if (pr.kod !== 200) throw new Error("İlan sayfası açılamadı (kod " + pr.kod + ").");
+      const mutlak = (u) => { try { return new URL(u.replace(/&amp;/g, "&"), url).href; } catch (e) { return null; } };
+      const tum = []; const re = /href="([^"#]+)"/gi; let m; while ((m = re.exec(pr.govde))) { const u = mutlak(m[1]); if (u && !/kamuilantakvimi\.com/.test(u) && /^https?:/.test(u)) tum.push(u); }
+      const tek = Array.from(new Set(tum));
+      const pdfler = tek.filter(u => /\.pdf(\?|$)/i.test(u));
+      const resmi = tek.filter(u => /\.gov\.tr|\.bel\.tr|\.edu\.tr|\.k12\.tr|\.tsk\.tr|\.pol\.tr/i.test(u) && !/\.pdf(\?|$)/i.test(u));
+      if (pdfler.length) { url = pdfler[0]; }
+      else {
+        d.innerHTML = ""; d.className = "ds";
+        const yaz = document.createElement("p"); yaz.textContent = resmi.length ? "Sayfada PDF yok ama resmî bağlantı bulundu:" : "Bu ilan sayfasında resmî PDF veya resmî site bağlantısı bulunamadı."; d.appendChild(yaz);
+        resmi.slice(0, 4).forEach(u => { const a = document.createElement("a"); a.className = "btn ikincil"; a.style.cssText = "display:block;margin:8px 0;word-break:break-all"; a.href = u; a.target = "_blank"; a.rel = "noopener"; a.textContent = u.replace(/^https?:\/\//, "").slice(0, 70); d.appendChild(a); });
+        return;
+      }
+    }
+    const h = NH(); const r = await h.request({ url: url, method: "GET", headers: { "User-Agent": UA_UYG }, responseType: "arraybuffer", connectTimeout: 15000, readTimeout: 40000 });
     if (r.status !== 200 || !r.data) throw new Error("İlan dosyası açılamadı (kod " + r.status + "). İndir düğmesini dene.");
     const bin = atob(r.data), u8 = new Uint8Array(bin.length); for (let n = 0; n < bin.length; n++) u8[n] = bin.charCodeAt(n);
     const lib = await pdfJsHazir(); const pdf = await lib.getDocument({ data: u8 }).promise;
