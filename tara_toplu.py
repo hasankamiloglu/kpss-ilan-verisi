@@ -63,7 +63,7 @@ def sinifla(il):
         "kadro": kadro_say, "ogrenimMetin": il.get("ogrenim", ""), "ogrenim": seviyeler(il.get("ogrenim", "")),
         "kpssMetin": il.get("kpss", ""), "kpss": kpss_turleri, "kpssSartsiz": bool(sartsiz),
         "kadroTuru": il.get("kadro_turu", ""), "tur": tur, "masa": masa_v, "destek": "destek personeli" in baslik,
-        "son": il.get("son_tarih", ""), "link": il.get("link", ""), "kaynak": il.get("kaynak", ""),
+        "son": il.get("son_tarih", ""), "yayin": il.get("yayin_tarihi", ""), "link": il.get("link", ""), "kaynak": il.get("kaynak", ""),
         "digerKaynaklar": il.get("diger_kaynaklar", []),
         "iptal": ("iptal" in baslik or "düzeltme ilanı" in baslik),
         "ozelKota": any(x in baslik for x in app.OZEL_KOTA),

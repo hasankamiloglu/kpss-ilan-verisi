@@ -21,6 +21,12 @@ def form_coz(metin):
     if len(r) >= 2:
         try:
             s["basvuruSon"] = "%s-%02d-%02d" % (r[-1][2], int(r[-1][1]), int(r[-1][0]))
+            b = "%s-%02d-%02d" % (r[-2][2], int(r[-2][1]), int(r[-2][0]))
+            # Yalnızca makul bir başvuru aralığıysa (0-60 gün) başlangıç sayılır
+            import datetime as _dt
+            g = (_dt.date.fromisoformat(s["basvuruSon"]) - _dt.date.fromisoformat(b)).days
+            if 0 <= g <= 60:
+                s["basvuruBas"] = b
         except Exception:
             pass
     ogr = None
