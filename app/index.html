@@ -236,7 +236,7 @@ function donustur(r) {
     id: r.id, baslik: r.baslik, kurum: r.kurum, il: r.il || "Türkiye geneli", kadro: typeof r.kadro === "number" ? r.kadro : (r.form && r.form.acikIs ? r.form.acikIs : null),
     tur: r.tur || "memur", masa: r.masa === null || r.masa === undefined ? "bilinmiyor" : r.masa, destek: !!r.destek,
     ogrenim: (r.ogrenim && r.ogrenim.length) ? r.ogrenim : ((r.formKaynak !== "ocr" || (r.form && r.form.ogrenimKesin)) ? formOgrenim(r.form) : []), form: r.form || null, kpss: r.kpss || [], kpssSartsiz: !!r.kpssSartsiz, minPuan: typeof r.minPuan === "number" ? r.minPuan : null,
-    gun: son ? gunFark(son) : 999, sonTarih: son, basGercek: r.bas || (r.form && r.form.basvuruBas) || r.yayin || null, link: r.link || "", kaynak: r.kaynak || "", iptal: !!r.iptal,
+    gun: son ? gunFark(son) : 999, sonTarih: son, belge: r.belge || null, basGercek: r.bas || (r.form && r.form.basvuruBas) || r.yayin || null, link: r.link || "", kaynak: r.kaynak || "", iptal: !!r.iptal,
     ozelKota: !!r.ozelKota, askeri: !!r.askeri, ehliyetGerekli: !!r.ehliyetGerekli, meslekUnvani: !!r.meslekUnvani, lisansUnvani: !!r.lisansUnvani, gercek: true
   };
 }
@@ -245,7 +245,7 @@ function veriUygula(d, kaydetCache) {
   try { ilkKaydet(ILANLAR); } catch (e) {}
   const k = {}; (d.ilanlar || []).forEach(x => { k[x.kaynak] = 1; });
   try { rgBirlestir(); } catch (e) {}
-  VERI = { durum: "tamam", guncelleme: d.guncelleme || "", sayi: ILANLAR.length, kaynaklar: Object.keys(k).join(", "), ornek: false, yukleniyor: false };
+  VERI = { durum: "tamam", guncelleme: d.guncelleme || "", sayi: ILANLAR.length, kaynaklar: Object.keys(k).join(", "), ornek: false, yukleniyor: false, hataliKaynak: (d.kaynaklar || []).filter(x => x && x.hata).map(x => x.kaynak) };
   if (kaydetCache) { try { localStorage.setItem(VERI_ANAHTAR, JSON.stringify(d)); } catch (e) {} }
 }
 async function veriYukle() {
@@ -376,6 +376,13 @@ function veriSatiri() {
   else if (VERI.durum === "ornek") m = "ÖRNEK VERİ. Bu önizlemede gerçek ilanlara ulaşılamadı, listedeki ilanlar uydurmadır.";
   else if (VERI.durum === "hata") m = "İlanlar yüklenemedi. İnternet bağlantını kontrol edip yeniden dene.";
   else m = "";
+  let uyari = "";
+  if (VERI.guncelleme && VERI.durum !== "ornek") {
+    const sa = Math.round((Date.now() - new Date(VERI.guncelleme).getTime()) / 3600000);
+    if (sa >= 30) uyari += "Liste " + (sa >= 48 ? Math.floor(sa / 24) + " gündür" : sa + " saattir") + " güncellenmedi, tarihler eski olabilir. ";
+  }
+  if (VERI.hataliKaynak && VERI.hataliKaynak.length) uyari += "Okunamayan kaynak: " + VERI.hataliKaynak.join(", ") + ". Bu kaynaklardaki ilanlar eksik olabilir. ";
+  if (uyari) m += " " + uyari.trim();
   return '<div class="not" style="display:flex;gap:10px;align-items:center;justify-content:space-between;margin:8px 0 12px"><span>' + esc(m) + '</span><button class="btn ikincil kucuk" data-act="veriYenile"' + (VERI.yukleniyor ? " disabled" : "") + '>Yenile</button></div>';
 }
 
@@ -1006,7 +1013,7 @@ function tarihCizgisi(i) {
   return '<ol class="cizgi">' +
     ((i.basTarih || i.basGosterim) ? '<li><b>Başvuru başlıyor</b><span>' + uzunTarih(i.basTarih || i.basGosterim) + '</span></li>' : '') +
     '<li class="' + (acil ? "acil" : "") + '"><b>Son başvuru</b><span>' + uzunTarih(i.tarih) + ' · ' + kalanMetin(i.kalan).toLowerCase() + '</span></li>' +
-    (i.sonuc ? '<li><b>Sonuç açıklanıyor (tahmini)</b><span>' + uzunTarih(i.sonuc) + '. İlandaki takvimden doğrula.</span></li>' : '<li class="belirsiz"><b>Sonuç tarihi ilanda yok</b><span>Açıklanınca Takip sekmesinden tarihi sen ekleyebilirsin.</span></li>') + '</ol>';
+    (i.sonuc ? '<li><b>Sonuç açıklanıyor (tahmini)</b><span>' + uzunTarih(i.sonuc) + '. İlandaki takvimden doğrula.</span></li>' : '<li class="belirsiz"><b>Sonuç tarihi ilanda yok</b><span>Açıklanınca resmî ilan sayfasından kontrol et.</span></li>') + '</ol>';
 }
 function sayfaAyrinti(i) {
   const t = S.takip[i.id], k = KANAL[KANAL_ID[i.id] || "kurum"];
@@ -1014,13 +1021,13 @@ function sayfaAyrinti(i) {
     '<button class="btn ikincil kucuk kapat" data-act="kapat">Kapat</button>' +
     '<span class="damga ' + i.durum + '" style="position:static;display:inline-block;margin-bottom:10px">' + DAMGA[i.durum] + '</span>' +
     '<h2>' + esc(i.baslik) + '</h2><p class="alt">' + esc(i.kurum) + '</p>' +
-    '<dl class="satirlar"><dt>İl</dt><dd>' + esc(i.il) + '</dd><dt>Kadro</dt><dd>' + (i.kadro ? i.kadro + ' kişi, ' : '') + TUR_ADI[i.tur] + '</dd><dt>Öğrenim</dt><dd>' + (i.ogrenim.length ? i.ogrenim.map(x => SEVIYE_ADI[x]).join(", ") : "İlandan doğrula") + '</dd><dt>KPSS</dt><dd>' + (i.kpss.length ? i.kpss.join(", ") + (i.minPuan ? ", en az " + i.minPuan : "") : (i.gercek && !i.kpssSartsiz ? "İlandan doğrula" : "Şartsız")) + '</dd><dt>Başvuru yeri</dt><dd>' + esc(k.ad) + '</dd>' + (i.kaynak ? '<dt>Veri kaynağı</dt><dd>' + esc(i.kaynak) + '</dd>' : '') + '</dl>' +
+    '<dl class="satirlar"><dt>İl</dt><dd>' + esc(i.il) + '</dd><dt>Kadro</dt><dd>' + (i.kadro ? i.kadro + ' kişi, ' : '') + TUR_ADI[i.tur] + '</dd><dt>Öğrenim</dt><dd>' + (i.ogrenim.length ? i.ogrenim.map(x => SEVIYE_ADI[x]).join(", ") : "İlandan doğrula") + '</dd><dt>KPSS</dt><dd>' + (i.kpss.length ? i.kpss.join(", ") + (i.minPuan ? ", en az " + i.minPuan : "") : (i.gercek && !i.kpssSartsiz ? "İlandan doğrula" : "Şartsız")) + '</dd><dt>Başvuru yeri</dt><dd>' + esc(k.ad) + '</dd>' + (i.kaynak ? '<dt>Veri kaynağı</dt><dd>' + esc(i.kaynak) + '</dd>' : '') + '' + ((i.form && i.form.deneyim) ? '<dt>Deneyim</dt><dd>' + esc(i.form.deneyim) + '</dd>' : '') + ((i.form && i.form.ehliyet) ? '<dt>Ehliyet</dt><dd>' + (i.form.ehliyet === true ? 'Gerekli, sınıfı ilandan doğrula' : esc(i.form.ehliyet) + ' sınıfı') + '</dd>' : '') + '</dl>' +
     '<h3 style="font-size:17px">Önemli tarihler</h3>' + tarihCizgisi(i) +
     '<h3 style="font-size:17px">Neden bu karar?</h3><ul class="nedenler">' + i.nedenler.map(x => '<li><i class="' + (x.t === "ok" ? "" : x.t) + '"></i><span>' + esc(x.m) + '</span></li>').join("") + '</ul>' +
     '<div class="eylem">' + (t ? '<button class="btn ikincil" data-act="takipAc" data-id="' + i.id + '">Takipte</button>' : '<button class="btn" data-act="takipEkle" data-id="' + i.id + '">Takibe al</button>') +
     '<a class="btn ikincil" href="' + (i.link || k.url) + '" target="_blank" rel="noopener">İlana git</a>' +
     '<button class="btn ikincil" data-act="rehber" data-id="' + i.id + '">Başvuru yolu</button>' +
-    (/\.pdf(\?|$)/i.test(i.link || "") || /kamuilantakvimi\.com\/ilanlar\//.test(i.link || "") ? '<button class="btn ikincil" data-act="pdfAc" data-id="' + i.id + '">İlan PDF\'i</button>' : '') + '</div>' +
+    (i.belge || /\.pdf(\?|$)/i.test(i.link || "") || /kamuilantakvimi\.com\/ilanlar\//.test(i.link || "") ? '<button class="btn ikincil" data-act="pdfAc" data-id="' + i.id + '">İlan PDF\'i</button>' : '') + '</div>' +
     '<p class="not" style="margin-top:12px">Başvurmadan önce resmî ilanı oku. Bu karar bir yardımcıdır, ilanın yerine geçmez. ' + (i.gercek ? 'İlan bilgileri otomatik okunur, okunamayan şartlar "doğrula" diye işaretlenir.' : 'Bu önizlemede ilan örnektir.') + '</p></div></div>';
 }
 function sayfaRehber(i) {
@@ -1144,7 +1151,7 @@ async function pdfGoster(i) {
   el.querySelector("b").textContent = i.baslik;
   document.body.appendChild(el);
   el.querySelector("#pdfk").onclick = pdfKapat;
-  let url = i.link;
+  let url = i.belge || i.link;
   el.querySelector("#pdfi").onclick = () => { try { window.open(url, "_system"); } catch (e) { location.href = url; } };
   const d = el.querySelector("#pdfd"), gov = el.querySelector(".gov");
   try {
