@@ -106,7 +106,7 @@ button.kart{cursor:pointer}
 .yaprak.acil b,.yaprak.acil span{color:var(--acil)}
 .kart .meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin:0 0 5px;padding-right:76px;font-size:12.5px;font-weight:600;color:var(--soluk)}.kart .meta span{white-space:normal}.kart .ik2{margin-right:3px;font-style:normal}.kart .ik{filter:grayscale(1);opacity:.7;margin-right:3px;font-style:normal}.kart .konum{margin:6px 0 0;font-size:12px;color:var(--soluk);text-align:right}.tema{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:6px}.tema button{border:2px solid var(--cizgi);background:var(--kart);color:var(--murek);border-radius:14px;padding:12px 10px;font:inherit;font-weight:600;text-align:left;cursor:pointer}.tema button[aria-pressed="true"]{border-color:var(--muhur)}.tema i{display:block;height:34px;border-radius:8px;margin-bottom:8px;border:1px solid var(--cizgi)}.tarih2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.tarih2 div{background:var(--kagit);border:1px solid var(--cizgi);border-radius:12px;padding:8px 10px}.tarih2 small{display:block;color:var(--soluk);font-size:12px}.tarih2 b{font-size:14px}.kart h3{font-size:16px;font-weight:700;line-height:1.25;padding-right:76px}
 .alt{margin:3px 0 0;font-size:12.5px;color:var(--soluk)}
-.ozet{margin:5px 0 0;font-size:13px;line-height:1.4}.kart h3{font-size:15px!important;line-height:1.3}.kart .meta{font-size:12px!important}.sirasec{width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--kart);color:var(--murek);border:1px solid var(--cizgi);border-radius:12px;padding:12px 14px;font:inherit;cursor:pointer}.sirakutu{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;margin-top:6px;overflow:hidden}.sirakutu button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px solid var(--cizgi);color:var(--murek);font:inherit;padding:12px 14px;text-align:left;cursor:pointer}.sirakutu button:last-child{border-bottom:0}.sirakutu button[aria-pressed=true]{color:var(--muhur);font-weight:600}
+.ozet{margin:5px 0 0;font-size:13px;line-height:1.4}.kart h3{font-size:15px!important;line-height:1.3}.kart .meta{font-size:12px!important}.pdfg{position:fixed;inset:0;z-index:60;background:var(--kagit);display:flex;flex-direction:column}.pdfg header{display:flex;gap:8px;align-items:center;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px;border-bottom:1px solid var(--cizgi)}.pdfg header b{flex:1;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pdfg .gov{flex:1;overflow:auto;padding:10px;background:var(--cizgi);-webkit-overflow-scrolling:touch}.pdfg canvas{display:block;width:100%;height:auto;background:#fff;margin:0 auto 10px;border-radius:4px}.pdfg .ds{padding:24px;text-align:center;color:var(--soluk)}.sirasec{width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--kart);color:var(--murek);border:1px solid var(--cizgi);border-radius:12px;padding:12px 14px;font:inherit;cursor:pointer}.sirakutu{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;margin-top:6px;overflow:hidden}.sirakutu button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px solid var(--cizgi);color:var(--murek);font:inherit;padding:12px 14px;text-align:left;cursor:pointer}.sirakutu button:last-child{border-bottom:0}.sirakutu button[aria-pressed=true]{color:var(--muhur);font-weight:600}
 .damga{position:absolute;top:10px;right:10px;transform:rotate(-4deg);font:800 13px/1 var(--font-baslik);padding:4px 8px;border:2px solid currentColor;border-radius:6px;outline:1px solid currentColor;outline-offset:2px;background:transparent}
 .damga.uygun{color:var(--uygun)}.damga.kontrol{color:var(--dikkat)}.damga.ret{color:var(--ret)}
 .rozet{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--muhur-acik);color:var(--muhur);margin:6px 6px 0 0}
@@ -1019,7 +1019,8 @@ function sayfaAyrinti(i) {
     '<h3 style="font-size:17px">Neden bu karar?</h3><ul class="nedenler">' + i.nedenler.map(x => '<li><i class="' + (x.t === "ok" ? "" : x.t) + '"></i><span>' + esc(x.m) + '</span></li>').join("") + '</ul>' +
     '<div class="eylem">' + (t ? '<button class="btn ikincil" data-act="takipAc" data-id="' + i.id + '">Takipte</button>' : '<button class="btn" data-act="takipEkle" data-id="' + i.id + '">Takibe al</button>') +
     '<a class="btn ikincil" href="' + (i.link || k.url) + '" target="_blank" rel="noopener">İlana git</a>' +
-    '<button class="btn ikincil" data-act="rehber" data-id="' + i.id + '">Başvuru yolu</button></div>' +
+    '<button class="btn ikincil" data-act="rehber" data-id="' + i.id + '">Başvuru yolu</button>' +
+    (/\.pdf(\?|$)/i.test(i.link || "") ? '<button class="btn ikincil" data-act="pdfAc" data-id="' + i.id + '">İlan PDF\'i</button>' : '') + '</div>' +
     '<p class="not" style="margin-top:12px">Başvurmadan önce resmî ilanı oku. Bu karar bir yardımcıdır, ilanın yerine geçmez. ' + (i.gercek ? 'İlan bilgileri otomatik okunur, okunamayan şartlar "doğrula" diye işaretlenir.' : 'Bu önizlemede ilan örnektir.') + '</p></div></div>';
 }
 function sayfaRehber(i) {
@@ -1135,7 +1136,35 @@ function navUygula() {
   try { history.pushState({ kr: NAVD.yigin.length + 1 }, "", "#kr" + (NAVD.yigin.length + 1)); } catch (e) {}
   NAVD.yigin.push(NAVD.son); NAVD.son = k;
 }
+function pdfKapat() { const e = document.getElementById("pdfg"); if (e) { e.remove(); return true; } return false; }
+async function pdfGoster(i) {
+  pdfKapat();
+  const el = document.createElement("div"); el.id = "pdfg"; el.className = "pdfg"; el.setAttribute("role", "dialog");
+  el.innerHTML = '<header><button class="btn ikincil kucuk" id="pdfk">Kapat</button><b></b><button class="btn kucuk" id="pdfi">İndir</button></header><div class="gov"><p class="ds" id="pdfd">İlan PDF\'i yükleniyor…</p></div>';
+  el.querySelector("b").textContent = i.baslik;
+  document.body.appendChild(el);
+  el.querySelector("#pdfk").onclick = pdfKapat;
+  el.querySelector("#pdfi").onclick = () => { try { window.open(i.link, "_system"); } catch (e) { location.href = i.link; } };
+  const d = el.querySelector("#pdfd"), gov = el.querySelector(".gov");
+  try {
+    if (!NH()) throw new Error("Bu özellik yalnızca telefon uygulamasında çalışır. İndir düğmesiyle tarayıcıda açabilirsin.");
+    const h = NH(); const r = await h.request({ url: i.link, method: "GET", headers: { "User-Agent": UA_UYG }, responseType: "arraybuffer", connectTimeout: 15000, readTimeout: 40000 });
+    if (r.status !== 200 || !r.data) throw new Error("İlan dosyası açılamadı (kod " + r.status + "). İndir düğmesini dene.");
+    const bin = atob(r.data), u8 = new Uint8Array(bin.length); for (let n = 0; n < bin.length; n++) u8[n] = bin.charCodeAt(n);
+    const lib = await pdfJsHazir(); const pdf = await lib.getDocument({ data: u8 }).promise;
+    d.remove();
+    const gen = Math.min(gov.clientWidth - 20, 900), say = Math.min(pdf.numPages, 12);
+    for (let n = 1; n <= say; n++) {
+      if (!document.getElementById("pdfg")) return;
+      const pg = await pdf.getPage(n); const v0 = pg.getViewport({ scale: 1 }); const olc = (gen / v0.width) * (window.devicePixelRatio || 1.5);
+      const v = pg.getViewport({ scale: olc }); const c = document.createElement("canvas"); c.width = v.width; c.height = v.height; gov.appendChild(c);
+      await pg.render({ canvasContext: c.getContext("2d"), viewport: v }).promise;
+    }
+    if (pdf.numPages > say) { const p = document.createElement("p"); p.className = "ds"; p.textContent = "İlk " + say + " sayfa gösterildi. Tamamı için İndir düğmesini kullan."; gov.appendChild(p); }
+  } catch (e) { d.textContent = (e && e.message) || "İlan dosyası gösterilemedi. İndir düğmesini dene."; }
+}
 function navGeri() {
+  if (pdfKapat()) return true;
   const onceki = NAVD.yigin.pop();
   if (onceki === undefined) return false;
   const p = onceki.split("|"); NAVD.son = onceki;
@@ -1230,6 +1259,7 @@ document.addEventListener("click", (ev) => {
   }
   else if (a === "taniCalistir") { taniCalistir(); return; }
   else if (a === "rgTara") { rgTara(true); return; }
+  else if (a === "pdfAc") { const ii = liste().find(x => x.id === el.dataset.id); if (ii) pdfGoster(ii); return; }
   else if (a === "bildirimIste") {
     if (LN()) { bildirimIzin(true).then(ok => { bildir(ok ? "Bildirimler açık. Takibe aldığın ilanlar için hatırlatırım." : "Bildirim izni verilmedi. Telefon ayarlarından uygulamaya izin ver."); if (ok) bildirimPlanlaGec(); }); return; }
     try { if (!("Notification" in window)) throw new Error("yok"); Notification.requestPermission().then(r => bildir(r === "granted" ? "Bildirimler açıldı." : "Bildirim izni verilmedi. Telefon ayarlarından açabilirsin.")).catch(() => bildir("Bu önizlemede bildirim izni verilemiyor.")); }
