@@ -1,3 +1,18 @@
-HATA https://www.resmigazete.gov.tr/robots.txt ReadTimeout The read operation timed out
-HATA https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4.htm ConnectTimeout timed out
-HATA https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4.htm ReadTimeout The read operation timed out
+GET 200 40403 https://www.kamuilantakvimi.com/ilanlar/eyyubiye-belediye-baskanligi-9-memur-alimi-2026
+   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
+   /uploads/official-documents/collector/65c0528f2a1e27bf.pdf
+   https://cdn.jsdelivr.net/npm/sweetalert2@11
+   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
+  ~ alık 2026 ile 10 Aralık 2026 arasında. Son gün 10 Aralık 2026; bitiş saatini de PDF’den kontrol edin.</p></div>                             </section>          
+GET 200 39696 https://www.kamuilantakvimi.com/ilanlar/mersin-universitesi-1-adet-sozlesmeli-bilisim-personeli-alimi-2026
+   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
+   /uploads/official-documents/collector/4c4b745100a6a1da.pdf
+   https://cdn.jsdelivr.net/npm/sweetalert2@11
+   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
+  ~ nun Hükmünde Kararnamenin Ek 6 ncı maddesi ile 31/12/2008 tarih ve 27097 sayılı Resmi Gazetede yayımlanan “Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Bir
+GET 200 40422 https://www.kamuilantakvimi.com/ilanlar/akhisar-belediye-baskanligi-1-memur-alimi-2026
+   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
+   /uploads/official-documents/collector/32e22253486fc4d2.pdf
+   https://cdn.jsdelivr.net/npm/sweetalert2@11
+   /js/job-list.js?v=ZdAFRSWWerbxx77EKSxQusGpZOZ5aVP-mxZSCcXcb7M
+  ~ asım 2026 ile 11 Aralık 2026 arasında. Son gün 11 Aralık 2026; bitiş saatini de PDF’den kontrol edin.</p></div>                             </section>          
