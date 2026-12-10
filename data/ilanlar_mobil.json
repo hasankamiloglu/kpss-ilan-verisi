@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T08:37+03:00",
+ "guncelleme": "2026-12-10T11:38+03:00",
  "bugun": "2026-12-10",
  "kaynaklar": [
   {
@@ -19,12 +19,12 @@
   },
   {
    "kaynak": "Kariyer Kapısı",
-   "sayi": 23,
+   "sayi": 25,
    "hata": ""
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 114,
+   "sayi": 123,
    "hata": ""
   },
   {
@@ -39,6 +39,40 @@
   }
  ],
  "ilanlar": [
+  {
+   "id": "a134db9f7bb8e2ce",
+   "baslik": "ASFAT ASKERİ FABRİKA VE TERSANE İŞLETME A.Ş",
+   "kurum": "ASFAT ASKERİ FABRİKA VE TERSANE İŞLETME A.Ş",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-10",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/ox0edq0h/asfat-deniz-programları-iş-geliştirme-uzmanı.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "acikIs": 1,
+    "basvuruSon": "2026-12-10",
+    "basvuruBas": "2026-12-10",
+    "deneyim": "en az 7 yıl ve üzeri ğ"
+   },
+   "formKaynak": "ocr"
+  },
   {
    "id": "97aa9b6c62352389",
    "baslik": "ATA ADANA TARIM AKADEMİ ANONİM ŞİRKETİ",
@@ -55,6 +89,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/00ihinzh/ata-adana-tarim-akademi-anonim-şirketi.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -87,6 +122,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/mgygiqz2/bel-pa.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -122,6 +158,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/b5flp2a1/2026120815044500196.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -157,6 +194,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/shrjdvjv/dikili-jeotermal-gıda-turz-teks-tic-ve-san-aş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -169,6 +207,7 @@
    "form": {
     "meslek": "BEDEN İŞÇİSİ (GENEL) (| AçıkİşSayısıl",
     "basvuruSon": "2026-12-10",
+    "basvuruBas": "2026-12-08",
     "ogrenimForm": "ilkokul"
    },
    "formKaynak": "ocr"
@@ -191,6 +230,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/eyyubiye-belediye-baskanligi-9-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -217,6 +257,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/11ubfagw/kardelen.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -229,6 +270,7 @@
    "form": {
     "meslek": "BÜRO İŞÇİSİ Açık İşSâyıs:3.,.,,« 0 Gİ",
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-10",
     "deneyim": "2 a,"
    },
    "formKaynak": "ocr"
@@ -249,6 +291,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qhsf1ajl/kitaş10122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -272,6 +315,42 @@
    "formKaynak": "pdf"
   },
   {
+   "id": "3e47813c407112cd",
+   "baslik": "Kastamonu Tosbel Hizmet Taah. Per. Ltd. Şti",
+   "kurum": "Kastamonu Tosbel Hizmet Taah. Per. Ltd. Şti",
+   "il": "Kastamonu",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-10",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/11zf2szl/tosbel-hizmet-taah-ve-per-ltd-şti-10122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Beden İşçisi Genel (9622.02) Açık İş Sayısı: 17",
+    "acikIs": 17,
+    "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-10",
+    "ehliyet": true,
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
+  },
+  {
    "id": "edd05a63721b9304",
    "baslik": "Kemer Belediyesi Personel Ltd. Şti.",
    "kurum": "Kemer Belediyesi Personel Ltd. Şti.",
@@ -287,6 +366,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/10dni2rz/kemer-bel-per-ltd-şti-10122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -321,6 +401,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qidmtu3k/merkezefendi-temulaşticaş-10122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -347,6 +428,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/gi5fb4t4/22062319_33159426-3-1.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -380,6 +462,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/a0pgxy2q/mavinar.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -415,6 +498,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/mersin-universitesi-1-adet-sozlesmeli-bilisim-personeli-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -446,6 +530,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/gowakhua/sarbel091226.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -459,6 +544,7 @@
     "meslek": "Temizlik işçisi alımı g dna",
     "acikIs": 1,
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-10",
     "ogrenimForm": "ilkokul",
     "ehliyet": true,
     "deneyim": "en az 3 ay"
@@ -481,6 +567,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/umqllyl3/filyos-belediye-şirketi-aralık-2026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -502,6 +589,39 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "32a757be93d8285d",
+   "baslik": "ÇANKAYA BELDE SOSYAL ETKİNLİKLER GIDA TEMİZLİK EĞİTİM BİLİŞİM SANAYİ VE TİCARET A.Ş",
+   "kurum": "ÇANKAYA BELDE SOSYAL ETKİNLİKLER GIDA TEMİZLİK EĞİTİM BİLİŞİM SANAYİ VE TİCARET A.Ş",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-10",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/vacb2wwd/çankaya-belde.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Sosyal Hizmet Uzmanı Açık İş Sayısı: 2",
+    "acikIs": 2,
+    "deneyim": "başvuru tarihi: 10.12.2026"
+   },
+   "formKaynak": "ocr"
+  },
+  {
    "id": "20b2342da1d6a788",
    "baslik": "İsper İstanbul Personel Yönetim A.Ş.",
    "kurum": "İsper İstanbul Personel Yönetim A.Ş.",
@@ -517,6 +637,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/2zcjxe03/isper-8-10.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -528,6 +649,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-03",
+    "basvuruBas": "2026-12-03",
     "deneyim": "belirtilmemiştir."
    },
    "formKaynak": "ocr"
@@ -548,6 +670,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-10",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qv4djlcr/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_cenaze-hizmetleri-gassal.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -581,6 +704,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/akhisar-belediye-baskanligi-1-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -607,6 +731,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qwhfmjbn/antalya-ulaşım-hiz-pet-san-ve-tic-aş-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -641,6 +766,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/bergama-belediye-baskanligi-4-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -667,6 +793,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/3rgln2fw/bolu-mengen-sydv-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -679,6 +806,7 @@
    "form": {
     "meslek": "Temizlik Personeli(Vefa Programı) açıkişSayısı: 1.,.,|,|*«*«(«(«(«",
     "basvuruSon": "2026-12-14",
+    "basvuruBas": "2026-12-11",
     "ogrenimForm": "lise",
     "ehliyet": "B"
    },
@@ -702,6 +830,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/eleskirt-belediye-baskanligi-1-itfaiye-eri-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -728,6 +857,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/133obqsy/araştırmacı.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -739,6 +869,7 @@
    "lisansUnvani": true,
    "form": {
     "basvuruSon": "2026-12-14",
+    "basvuruBas": "2026-12-01",
     "ogrenimForm": "lisans",
     "ehliyet": true
    },
@@ -760,6 +891,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/blhbwxfg/araştırmacı-astronom.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -790,6 +922,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/4tfkhntm/makine-teknikeri.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -822,6 +955,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/dgciaaxg/şenkayam-tarım.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -835,6 +969,7 @@
     "meslek": "9112.06-Temizlik Görevlisi Açık İş Sayısı: 6",
     "acikIs": 6,
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-09",
     "ogrenimKesin": true,
     "ogrenimForm": "ortaokul",
     "emekliOlmayan": true
@@ -860,6 +995,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/gaziosmanpasa-belediye-baskanligi-36-zabita-memuru-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -886,6 +1022,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/konbeltas-103-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -912,6 +1049,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/2lchradv/konbeltaşş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -925,6 +1063,7 @@
     "meslek": "Servis Personeli (Komi) Açık İş Sayısı:100",
     "acikIs": 100,
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-03",
     "deneyim": "tercihen en az 6 ay"
    },
    "formKaynak": "ocr"
@@ -945,6 +1084,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/g0lhm5id/kep-iletisi-personel-alımı-ilanı-hk_ek_ilan-formu.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -975,6 +1115,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/dgrpg04a/ilan-3.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1001,6 +1142,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/1hln1m0j/manisa-akhisar-belediyesi-memur-alım-ilanı-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1012,6 +1154,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-29",
+    "basvuruBas": "2026-12-21",
     "ehliyet": true
    },
    "formKaynak": "pdf"
@@ -1032,6 +1175,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/f5zhty2m/mazi-petrol-ilan-formu-08122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1045,6 +1189,7 @@
     "meslek": "Büro İşçisi | Açık İş Sayısı: 1",
     "acikIs": 1,
     "basvuruSon": "2026-12-07",
+    "basvuruBas": "2026-12-04",
     "ogrenimKesin": true,
     "ogrenimForm": "lise",
     "deneyim": "i başvuru tarihleri: 09.12.202"
@@ -1067,6 +1212,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/dd4nyxjk/nar-bel-narlıbahçe-imar-tekn-ve-turz-hizm-tic-ltd-şti.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1101,6 +1247,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/wovjxfvi/sivas-akıncılar-sosyal-yardımlaşma-ve-dayanışma-vakfı-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1112,6 +1259,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-04",
     "yasAralik": [
      18,
      50
@@ -1136,6 +1284,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/e1qlm3xk/sivas-altınyayla-belediyesi-albelsan-mak-araç-gereç-inştur-san-ve-tic-ltd-şti-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1166,6 +1315,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/3z4hk0l3/sivas-goelova-belediyesi-personel-ltd-şti-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1200,6 +1350,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/mkdnsuyh/tuerkeli-belediyesi-personel-ltd-şti.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1219,6 +1370,46 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "844d190bd88fc521",
+   "baslik": "Van Erciş MEV Deprem Şehitleri Öğretmenevi ve Akşam Sanat Okulu Müdürlüğü İktisadi İşletmesi",
+   "kurum": "Van Erciş MEV Deprem Şehitleri Öğretmenevi ve Akşam Sanat Okulu Müdürlüğü İktisadi İşletmesi",
+   "il": "Van",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-11",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/0fslp0lc/erciş-oeğretmenevi-10122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Aşçı,|,|*«*«*«(«(( ii il gla gz",
+    "basvuruSon": "2026-12-14",
+    "basvuruBas": "2026-12-11",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "yasAralik": [
+     18,
+     55
+    ],
+    "deneyim": "6 a"
+   },
+   "formKaynak": "ocr"
+  },
+  {
    "id": "252dc8ffcefb82e2",
    "baslik": "Zonguldak Kilimli Belediyesi Personel Ltd. Şti",
    "kurum": "Zonguldak Kilimli Belediyesi Personel Ltd. Şti",
@@ -1234,6 +1425,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/u2idz4nc/kilimli-belediye-şirketi-aralık-2026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1269,6 +1461,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qjqnijv4/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_kadin-ve-aile-hizmetleri-çocuk-gelişimcisi-2202612-199-7-11-aralik.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1304,6 +1497,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/jehfht3q/istanbul-gaziosmanpaşa-belediyesi-zabıta-memuru-alım-ilanı-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1315,6 +1509,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-28",
+    "basvuruBas": "2026-12-18",
     "ogrenimForm": "onlisans",
     "ehliyet": true
    },
@@ -1336,6 +1531,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/du5njdi1/isper-9-11.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1349,6 +1545,7 @@
     "meslek": "AŞÇI YARDIMCISI Açık İş Sayısı: 1 (BİR)",
     "acikIs": 1,
     "basvuruSon": "2026-12-07",
+    "basvuruBas": "2026-12-07",
     "ogrenimForm": "ortaokul",
     "deneyim": "en az 2 yıl"
    },
@@ -1370,6 +1567,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/balah0rd/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_6814861616848646531.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1404,6 +1602,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/ju1j0rwt/ilan-11122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1434,6 +1633,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/bergama-belediyesi-4-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -1464,6 +1664,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-11",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/icisleri-bakanligi-1170-sozlesmeli-personel-alimi",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -1490,6 +1691,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-12",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/bzadiau2/denizli-peraş-denizli-bueyuekşehir-belediyesi-personel-tem-ulaşım-san-ve-ticaş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1502,6 +1704,7 @@
    "form": {
     "meslek": "A SINIFI İŞ GÜVENLİĞİ UZMANI © TAçıkişSaysı2 |",
     "basvuruSon": "2026-12-11",
+    "basvuruBas": "2026-12-08",
     "ogrenimForm": "lisans",
     "deneyim": "-"
    },
@@ -1523,6 +1726,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-12",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/cl3h43zf/denizli-çardak-beltaş-taşakarsınkimtekstemhizulaşsan-ve-ticltdşti.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1534,6 +1738,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-09",
+    "basvuruBas": "2026-12-04",
     "ogrenimKesin": true,
     "deneyim": "2 ay",
     "emekliOlmayan": true
@@ -1556,6 +1761,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-12",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/i0ipwear/11387218.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1593,6 +1799,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-13",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/adli-tip-kurumu-infaz-koruma-memuru-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -1619,6 +1826,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-13",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/jf2etkix/doğa-koruma-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-personel-alım-ilanı-13122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1655,6 +1863,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-13",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/dkmp-10-avukat-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -1681,6 +1890,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/k3bpcrx0/ilan-formu-beyşehir.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1722,6 +1932,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/disisleri-bakanligi-5-sofor-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -1753,6 +1964,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/buqn2mzw/sivas-ulaş-belediyesi-erbelsan-turizm-inş-tic-san-ltd-şti-14122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1789,6 +2001,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/turk-alman-universitesi-5-sozlesmeli-bilisim-personeli-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -1820,6 +2033,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/turkiye-bilimler-akademisi-5-tuba-uzmani-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -1855,6 +2069,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/d3bpmtc5/yueksekoeğretim-kalite-kurulu-başkanlığı-yoekak-uzman-yardımcısı-alım-ilanı-14122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1865,7 +2080,8 @@
    "meslekUnvani": false,
    "lisansUnvani": true,
    "form": {
-    "basvuruSon": "2026-12-14"
+    "basvuruSon": "2026-12-14",
+    "basvuruBas": "2026-12-14"
    },
    "formKaynak": "pdf"
   },
@@ -1887,6 +2103,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/zafer-kalkinma-ajansi-2-uzman-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -1918,6 +2135,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/xjoiixpw/kdz-ereğli-belediye-şirketi-aralık-2026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1952,6 +2170,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/ypmpwj54/istgueven.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -1965,6 +2184,7 @@
     "meslek": "Elektrik Teknikeri/Teknisyeni Açık İş Sayısı: 1",
     "acikIs": 1,
     "basvuruSon": "2026-12-14",
+    "basvuruBas": "2026-12-08",
     "ogrenimKesin": true,
     "ogrenimForm": "onlisans",
     "ehliyet": "B",
@@ -1988,6 +2208,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-14",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/yz1kgyul/isper-9-14.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2023,6 +2244,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-15",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/thhnrzaf/afyonkarahisar-akharım-taşımacılık-petrol-petrol-ueruenleri-tem-inş-14122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2061,6 +2283,7 @@
    "masa": true,
    "destek": true,
    "son": "2026-12-15",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/bandirma-onyedi-eylul-universitesi-7-destek-personeli-alimi",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2092,6 +2315,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-15",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/hnocgdoj/elmalı.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2122,6 +2346,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-15",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/lg0dz3dn/kay-tur-kayseri-turizm-aş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2134,6 +2359,7 @@
    "form": {
     "meslek": "HAMURKAR (Endüstriyel || | ali NN",
     "basvuruSon": "2026-12-15",
+    "basvuruBas": "2026-11-24",
     "deneyim": "2-3 yıl arası"
    },
    "formKaynak": "ocr"
@@ -2154,6 +2380,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-16",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/2zyhvoap/cnk-kueltuer7.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2166,7 +2393,8 @@
    "form": {
     "meslek": "GARSON Açık İş Sayısı: 5",
     "acikIs": 5,
-    "basvuruSon": "2026-12-17"
+    "basvuruSon": "2026-12-17",
+    "basvuruBas": "2026-12-16"
    },
    "formKaynak": "ocr"
   },
@@ -2192,6 +2420,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-17",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2223,6 +2452,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-17",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/yyih05cq/çanpaş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2259,6 +2489,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/dika-4-uzman-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2298,6 +2529,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/hsk-8-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2335,6 +2567,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/karatay-belediye-baskanligi-9-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2361,6 +2594,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/pg4nbkwf/karayolları-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-18122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2372,6 +2606,7 @@
    "lisansUnvani": true,
    "form": {
     "basvuruSon": "2027-01-19",
+    "basvuruBas": "2026-12-18",
     "ehliyet": true
    },
    "formKaynak": "pdf"
@@ -2392,6 +2627,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/gral20t1/konya-karatay-belediyesi-zabıta-memuru-alım-ilanı-18122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2403,6 +2639,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-07",
+    "basvuruBas": "2026-12-25",
     "ogrenimForm": "onlisans",
     "ehliyet": true
    },
@@ -2429,6 +2666,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/sgk-50-mufettis-yardimcisi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2462,6 +2700,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/tanoba-belediye-baskanligi-1-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2488,6 +2727,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-18",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/nqbjhtnz/tokat-tanoba-belediyesi-memur-alım-ilanı-18122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2499,6 +2739,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-04",
+    "basvuruBas": "2026-12-28",
     "ogrenimForm": "onlisans",
     "ehliyet": true
    },
@@ -2520,6 +2761,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-20",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2553,6 +2795,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-21",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/rekabet-kurumu-55-rekabet-uzman-yardimcisi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2586,6 +2829,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-21",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/savunma-sanayii-baskanligi-26-sozlesmeli-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2623,6 +2867,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-22",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/istanbul-universitesi-cerrahpasa-59-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2661,6 +2906,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-23",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/kultur-ve-turizm-bakanligi-20-uzman-yardimcisi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2694,6 +2940,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-23",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/ula-belediye-baskanligi-4-zabita-memuru-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2724,6 +2971,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-24",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/tigem-82-personel-alimi",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2752,6 +3000,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/akseki-belediye-baskanligi-1-memur-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2782,6 +3031,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/antalya-akseki-belediyesi-1-muhendis-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -2813,6 +3063,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/xlknxj40/bolu-mudurnu-belediyesi-soezleşmeli-personel-alım-ilanı-25122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2824,6 +3075,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-15",
+    "basvuruBas": "2027-01-08",
     "ehliyet": true
    },
    "formKaynak": "pdf"
@@ -2846,6 +3098,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/mudurnu-belediye-baskanligi-1-sozlesmeli-personel-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2872,6 +3125,7 @@
    "masa": true,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [
@@ -2903,6 +3157,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-25",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/0dwh3rr0/yurtdışı-tuerkler-ve-akraba-topluluklar-başkanlığı-alan-uzmanı-alım-ilanı-25122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -2914,6 +3169,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-23",
+    "basvuruBas": "2026-12-25",
     "ogrenimForm": "lise"
    },
    "formKaynak": "pdf"
@@ -2936,6 +3192,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-28",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/kara-kuvvetleri-2026-5-donem-uzman-erbas-alimi",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2966,6 +3223,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-28",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/iski-5-mufettis-yardimcisi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -2992,6 +3250,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-28",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/gviluesy/istanbul-bueyuekşehir-belediyesi-iski-genel-mueduerlueğue-muefettiş-yardımcısı-sınav-ilanı-28122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3002,7 +3261,8 @@
    "meslekUnvani": false,
    "lisansUnvani": true,
    "form": {
-    "basvuruSon": "2027-01-18"
+    "basvuruSon": "2027-01-18",
+    "basvuruBas": "2027-01-18"
    },
    "formKaynak": "pdf"
   },
@@ -3026,6 +3286,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-29",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/icisleri-bakanligi-60-kaymakam-adayi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3052,6 +3313,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-30",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/34kdpfqb/kueltuer-ve-turizm-bakanlığı-soezleşmeli-restoratoer-alım-ilanı-30122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3063,6 +3325,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2026-12-30",
+    "basvuruBas": "2026-12-16",
     "ogrenimForm": "onlisans",
     "emekliOlmayan": true
    },
@@ -3084,6 +3347,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-30",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-dışı-kamu-işçi-alımı_ek_iş-ilanı12.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3119,6 +3383,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/beylikduzu-belediyesi-10-isci-alimi",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -3150,6 +3415,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuekşehir-belediyesi-ulaşim-aş-31122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3176,6 +3442,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/cnmae1ck/esker.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3193,6 +3460,71 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "dfbd35b998ca1783",
+   "baslik": "Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş (Tecrübeli Dikiş Personeli)",
+   "kurum": "Erzurum Esker İnş. Taah. Enerji Üretim Gıda ve Deri Mam. San. Tic. A.Ş",
+   "il": "Erzurum",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/npyogmu5/esker.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "TECRÜBELİ DİKİŞ PERSONELİ | Açık İş Sayısı: 5 (BE",
+    "acikIs": 5,
+    "basvuruSon": "2026-12-10",
+    "deneyim": "2 ay nn a,"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "e08cccb16e59e4e3",
+   "baslik": "Nükleer Düzenleme Kurumu Personel Alımı Sınav İlanı 31.12.2026",
+   "kurum": "Nükleer Düzenleme Kurumu Personel Alımı Sınav İlanı 31.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/munnkkim/nuekleer-duezenleme-kurumu-personel-alımı-sınav-ilanı-31122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "dafd0797c5eb6b7d",
    "baslik": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (PALANDÖKEN AŞ) )MAKİNE OPERATÖRÜ- PARKE TAŞI)",
    "kurum": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ",
@@ -3208,6 +3540,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/qvyneiad/makine-operatoerue.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3221,6 +3554,7 @@
     "meslek": "MAKİNE OPERATÖRÜ i",
     "acikIs": 1,
     "basvuruSon": "2027-01-04",
+    "basvuruBas": "2026-12-31",
     "ogrenimForm": "onlisans",
     "deneyim": "1-3 yıl"
    },
@@ -3244,6 +3578,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3272,6 +3607,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/saglik-bakanligi-35-mufettis-yardimcisi-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3298,6 +3634,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/q05mpr4a/sağlık-bakanlığı-muefettiş-yardımcılığı-sınav-ilanı-31122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3331,6 +3668,7 @@
    "masa": null,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/thy-engelli-personel-alimi-2026-basvuru-sartlari",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3357,6 +3695,7 @@
    "masa": false,
    "destek": false,
    "son": "2026-12-31",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3383,6 +3722,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-05",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/mldd3swk/antalya-guendoğmuş-belediyesi-memur-alım-ilanı-05012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3394,6 +3734,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-21",
+    "basvuruBas": "2027-01-11",
     "ehliyet": true
    },
    "formKaynak": "pdf"
@@ -3416,6 +3757,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-05",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/gundogmus-belediye-baskanligi-4-memur-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3442,6 +3784,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-08",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/4iki3qfl/bolu-gerede-belediyesi-zabıta-memuru-alım-ilanı-08012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3453,6 +3796,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-15",
+    "basvuruBas": "2027-01-11",
     "ogrenimForm": "lise",
     "ehliyet": true
    },
@@ -3480,6 +3824,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-08",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/bursa-buyuksehir-belediyesi-90-zabita-memuru-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -3513,6 +3858,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-08",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/gerede-belediyesi-zabita-memuru-alimi-2026",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3539,6 +3885,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-08",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/k5jmkixm/karaman-başyayla-belediyesi-soezleşmeli-personel-alım-ilanı-08012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3550,6 +3897,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-01-19",
+    "basvuruBas": "2027-01-12",
     "ehliyet": true
    },
    "formKaynak": "pdf"
@@ -3570,6 +3918,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-08",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/5bnj0oqi/tcdd-işletmesi-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-08012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3580,7 +3929,8 @@
    "meslekUnvani": false,
    "lisansUnvani": true,
    "form": {
-    "basvuruSon": "2027-01-24"
+    "basvuruSon": "2027-01-24",
+    "basvuruBas": "2027-01-18"
    },
    "formKaynak": "pdf"
   },
@@ -3600,6 +3950,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-11",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [
@@ -3615,7 +3966,8 @@
    "meslekUnvani": false,
    "lisansUnvani": false,
    "form": {
-    "basvuruSon": "2027-01-11"
+    "basvuruSon": "2027-01-11",
+    "basvuruBas": "2026-12-25"
    },
    "formKaynak": "pdf"
   },
@@ -3639,6 +3991,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-13",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/zeytinburnu-belediyesi-30-zabita-memuru-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3665,6 +4018,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-13",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/rypdmuls/istanbul-zeytinburnu-belediyesi-zabıta-memuru-alım-ilanı-13012026.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3676,6 +4030,7 @@
    "lisansUnvani": false,
    "form": {
     "basvuruSon": "2027-02-01",
+    "basvuruBas": "2027-01-20",
     "ogrenimForm": "onlisans",
     "ehliyet": true
    },
@@ -3699,6 +4054,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-14",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/kuzka-4-uzman-personel-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
@@ -3730,6 +4086,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-20",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/23znc1qa/gelir-idaresi-başkanlığı-devlet-gelir-uzman-yadımcılığı-sınav-ilanı-20012027.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3760,6 +4117,7 @@
    "masa": true,
    "destek": false,
    "son": "2027-01-20",
+   "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/kirsehir-mucur-belediyesi-memur-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
@@ -3786,6 +4144,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-01-25",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-dışı-kamu-işçi-alımı_ek_kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3817,6 +4176,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-02-28",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/q0xlyq35/isbak2.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3831,6 +4191,38 @@
     "acikIs": 1,
     "basvuruSon": "2027-02-28",
     "deneyim": "en az 1 yıl ve üzeri"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "818f33f4c34f0130",
+   "baslik": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
+   "kurum": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
+   "il": "Kayseri",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2027-04-30",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/xwnnhked/kay-tur.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "KOMİ (SERVİS ELEMANI - “Ni AN ici Asi a",
+    "basvuruSon": "2026-12-08"
    },
    "formKaynak": "ocr"
   },
@@ -3850,6 +4242,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-05-30",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/i43lfreq/isbak1.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3883,6 +4276,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-07-23",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/yehfpa1t/iş-makineleri-tamircisi.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
@@ -3923,6 +4317,7 @@
    "masa": null,
    "destek": false,
    "son": "2027-08-05",
+   "yayin": "",
    "link": "https://www.iskur.gov.tr/medya/0hajmg4j/fren-tamircisi.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
