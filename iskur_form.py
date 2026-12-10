@@ -38,9 +38,9 @@ def form_coz(metin):
                else "lise" if w.startswith("lise") else "ortaokul" if w.startswith(("ortaokul", "ilköğretim"))
                else "ilkokul" if w.startswith("ilkokul") else None)
     for kalip, d in (() if ogr else (
-        (r"lisans mezunu|fakülte(?:si)? mezunu|fakülte mezunu", "lisans"),
+        (r"lisans\s*mezu|fakülte(?:si)?\s*mezu", "lisans"),
         (r"ön ?lisans|myo mezunu|meslek yüksek", "onlisans"),
-        (r"lise mezunu|ortaöğretim|lise ve dengi|mesleki ve teknik anadolu", "lise"),
+        (r"lise\s*mezu|ortaöğretim|lise ve dengi|mesleki ve teknik anadolu", "lise"),
         (r"ortaokul|ilköğretim mezunu", "ortaokul"),
         (r"ilkokul mezunu|okur yazar|ilkokul", "ilkokul"),
     )):

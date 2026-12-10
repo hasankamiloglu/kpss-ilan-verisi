@@ -10,6 +10,7 @@ from pathlib import Path
 import app
 from analiz import Nazik, Yasak, metin_indir
 from iskur_form import form_coz
+import kil_detay
 
 KLASOR = Path(__file__).parent
 CIKTI = KLASOR / "data" / "ilanlar_mobil.json"
@@ -120,6 +121,10 @@ def main():
 
     if not yeni:
         sys.exit("Hiç ilan çıkmadı; mevcut veri dosyası korunuyor, işlem hata ile bitirildi.")
+    try:
+        kil_detay.zenginlestir(nz, yeni)
+    except Exception as e:
+        print('[kil] hata', type(e).__name__, str(e)[:80], flush=True)
     # İŞKUR PDF formlarından alan çıkar (taranmış PDF'lerde metin yok: alan eklenmez)
     okunan = 0
     for i in yeni:
