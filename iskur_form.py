@@ -25,7 +25,7 @@ def form_coz(metin):
             # Yalnızca makul bir başvuru aralığıysa (0-60 gün) başlangıç sayılır
             import datetime as _dt
             g = (_dt.date.fromisoformat(s["basvuruSon"]) - _dt.date.fromisoformat(b)).days
-            if 0 <= g <= 60:
+            if 1 <= g <= 60:
                 s["basvuruBas"] = b
         except Exception:
             pass

@@ -649,7 +649,7 @@ function ilanZenginlestir(i) {
 }
 function liste() {
   if (!S.profil) return [];
-  return ILANLAR.map(ilanZenginlestir).map(i => Object.assign({}, i, { basGosterim: i.gercek ? isoCoz(String(i.basGercek || (i.detay && i.detay.bas) || "").slice(0, 10) || null) : null, basTarih: i.gercek ? null : gunEkle(BUGUN, i.gun - 10), tarih: i.gercek ? i.sonTarih : gunEkle(BUGUN, i.gun), sonuc: i.sonucGun != null ? gunEkle(BUGUN, i.sonucGun) : null, kalan: i.gun }, degerlendir(i, S.profil)));
+  return ILANLAR.map(ilanZenginlestir).map(i => Object.assign({}, i, { basGosterim: i.gercek && (!i.sonTarih || (i.basGercek && new Date(String(i.basGercek).slice(0, 10)) < i.sonTarih)) ? isoCoz(String(i.basGercek || (i.detay && i.detay.bas) || "").slice(0, 10) || null) : null, basTarih: i.gercek ? null : gunEkle(BUGUN, i.gun - 10), tarih: i.gercek ? i.sonTarih : gunEkle(BUGUN, i.gun), sonuc: i.sonucGun != null ? gunEkle(BUGUN, i.sonucGun) : null, kalan: i.gun }, degerlendir(i, S.profil)));
 }
 function uyarilar(L) {
   const u = [];
