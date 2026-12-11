@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-10T10:41+03:00",
- "bugun": "2026-12-10",
+ "guncelleme": "2026-12-11T05:40+03:00",
+ "bugun": "2026-12-11",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 26,
+   "sayi": 25,
    "hata": ""
   },
   {
@@ -30,21 +30,21 @@
  ],
  "haberler": [
   {
+   "baslik": "Polis, Jandarma ve Subay Alım Şartları Yürürlüğe Girdi: PMYO’da 26, JSGA’da 21 Yaş Sınırı",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/polis-jandarma-ve-subay-alim-sartlari-yururluge-girdi-pmyoda-26-jsgada-21-yas-siniri/",
+   "tarih": "2026-12-10",
+   "id": "e830d9ccef5c7348",
+   "gorulme": "2026-12-11"
+  },
+  {
    "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
    "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi",
    "tarih": "",
    "id": "c969862343764239",
-   "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "19 Kasım 2026 Sosyal Güvenlik Kurumu Müfettiş Yardımcılığı Giriş Sınavı Duyurusu REHBERLİK VE TEFTİŞ BAŞKANLIĞI",
-   "kaynak": "SGK",
-   "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/Sosyal-Guvenlik-Kurumu-Mufettis-Yardimciligi-Giris-Sinavi-Duyurusu-2026-11-23-09-54-59",
-   "tarih": "",
-   "id": "47e3ecdda8c91d02",
    "gorulme": "2026-12-09"
   },
   {
