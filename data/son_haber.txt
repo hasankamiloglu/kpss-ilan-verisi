@@ -4,4 +4,4 @@
 [haber] CNN Türk eğitim: 35
 [haber] Hürriyet eğitim: 100
 [detay] 0 sayfa okundu
-[bitti] 37 haber yazıldı.
+[bitti] 39 haber yazıldı.
