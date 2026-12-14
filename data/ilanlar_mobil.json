@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-13T20:02+03:00",
- "bugun": "2026-12-13",
+ "guncelleme": "2026-12-14T08:35+03:00",
+ "bugun": "2026-12-14",
  "kaynaklar": [
   {
    "kaynak": "kpssvakti.com",
@@ -9,7 +9,7 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 135,
+   "sayi": 136,
    "hata": ""
   },
   {
@@ -19,12 +19,12 @@
   },
   {
    "kaynak": "Kariyer Kapısı",
-   "sayi": 29,
+   "sayi": 30,
    "hata": ""
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 83,
+   "sayi": 80,
    "hata": ""
   },
   {
@@ -39,182 +39,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "14e9ff8dc1cf0980",
-   "baslik": "Adli Tıp Kurumu 1 İnfaz ve Koruma Memuru Alımı",
-   "kurum": "Adli Tıp Kurumu Başkanlığı",
-   "il": "İstanbul",
-   "kadro": 1,
-   "ogrenimMetin": "Ortaöğretim (Lise ve dengi okul)",
-   "ogrenim": [
-    "ortaogretim"
-   ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "",
-   "tur": "memur",
-   "masa": true,
-   "destek": false,
-   "son": "2026-12-13",
-   "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/adli-tip-kurumu-infaz-koruma-memuru-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-11-30",
-   "belge": "https://kariyerkapisi.gov.tr/Ups/Evraklar/ATK-171126-EK1.pdf"
-  },
-  {
-   "id": "e3bf84d534780e4e",
-   "baslik": "BEL-PA ANKARA EĞT. SAĞ. HİZ. İNŞ. ENERJİ GIDA TEM. İTH. İHR. TİC. A.Ş.",
-   "kurum": "BEL-PA ANKARA EĞT. SAĞ. HİZ. İNŞ. ENERJİ GIDA TEM. İTH. İHR. TİC. A.Ş.",
-   "il": "Ankara",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-13",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/u3sjguyg/belpa-11122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "PSiKoLoG",
-    "acikIs": 1,
-    "basvuruSon": "2026-12-02",
-    "ogrenimForm": "lisans",
-    "deneyim": "3 yıl",
-    "emekliOlmayan": true
-   },
-   "formKaynak": "pdf"
-  },
-  {
-   "id": "efd0ad6cfa59709d",
-   "baslik": "Doğa Koruma Ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alımı",
-   "kurum": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ",
-   "il": "Türkiye Geneli",
-   "kadro": 406,
-   "ogrenimMetin": "Lise / Ön Lisans / Lisans",
-   "ogrenim": [
-    "ortaogretim",
-    "onlisans",
-    "lisans"
-   ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "Memur",
-   "tur": "sozlesmeli",
-   "masa": true,
-   "destek": false,
-   "son": "2026-12-13",
-   "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [
-    {
-     "kaynak": "İŞKUR",
-     "link": "https://www.iskur.gov.tr/medya/jf2etkix/doğa-koruma-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-personel-alım-ilanı-13122026.pdf"
-    }
-   ],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-04",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/0f3065f2a102fee2.pdf"
-  },
-  {
-   "id": "5cf757a6aa9e1c89",
-   "baslik": "Doğa Koruma ve Milli Parklar Müdürlüğü 10 Avukat Alımı",
-   "kurum": "Tarım ve Orman Bakanlığı – Doğa Koruma ve Millî Parklar Genel Müdürlüğü",
-   "il": "Türkiye Geneli – Taşra Teşkilatı",
-   "kadro": 10,
-   "ogrenimMetin": "Hukuk Fakültesi Lisans Mezunu",
-   "ogrenim": [
-    "lisans"
-   ],
-   "kpssMetin": "P3 (2026  Lisans)",
-   "kpss": [
-    "P3"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "",
-   "tur": null,
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-13",
-   "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/dkmp-10-avukat-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-04",
-   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-16.pdf",
-   "minPuan": 70.0
-  },
-  {
-   "id": "50e3b3466606626a",
-   "baslik": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
-   "kurum": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
-   "il": "İstanbul",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-13",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/zn3irens/ilan.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "FİZYOTERAPİST lAçkişSayıs:1.,,,,,,,,, |||",
-    "basvuruSon": "2026-12-10",
-    "emekliOlmayan": true
-   },
-   "formKaynak": "ocr"
-  },
   {
    "id": "5aca1ef8a10836c1",
    "baslik": "1253127",
@@ -1096,8 +920,10 @@
    "kurum": "MERSİN ÜNİVERSİTESİ",
    "il": "Türkiye Geneli",
    "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
+   "ogrenimMetin": "Lisans / Yüksek Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
    "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
@@ -1606,6 +1432,37 @@
    "lisansUnvani": true,
    "bas": "2026-12-07",
    "belge": "https://www.sgk.gov.tr/Download/DownloadFile?f=2de936f0-4793-4cb9-a5ab-68a75eb11373.pdf&d=8239a229-a87e-4cb7-833f-3e114f5682f7"
+  },
+  {
+   "id": "8858166b305b986a",
+   "baslik": "T.c.devlet Demiryolları İşletmesi Genel Müdürlüğü 67 Engelli Ve 20 Eski Hükümlü/tmy İşçi Alımı",
+   "kurum": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "il": "Türkiye Geneli",
+   "kadro": 67,
+   "ogrenimMetin": "Lise",
+   "ogrenim": [
+    "ortaogretim"
+   ],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/t-c-devlet-demiryollari-isletmesi-genel-mudurlugu-67-engelli-ve-20-eski-hukumlu-tmy-isci-alimi-2026",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": true,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/d7d1b553e27b5531.pdf"
   },
   {
    "id": "7610b30b578639f6",
@@ -2425,6 +2282,45 @@
    "lisansUnvani": false
   },
   {
+   "id": "8f9e32928bf9186d",
+   "baslik": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "kurum": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-25",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/1iqlfebp/sydv.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik Görevlisi >> | AçıklşSayısk11.*>E*<«",
+    "basvuruSon": "2026-12-11",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "yasAralik": [
+     18,
+     50
+    ],
+    "ehliyet": "B"
+   },
+   "formKaynak": "ocr"
+  },
+  {
    "id": "b0affac2dc67712f",
    "baslik": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Alan Uzmanı Alım İlanı 25.12.2026",
    "kurum": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Alan Uzmanı Alım İlanı 25.12.2026",
@@ -2623,6 +2519,42 @@
     "basvuruSon": "2027-01-18"
    },
    "formKaynak": "pdf"
+  },
+  {
+   "id": "5a1c34bd83c16290",
+   "baslik": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı",
+   "kurum": "GAZİ ÜNİVERSİTESİ",
+   "il": "Türkiye Geneli",
+   "kadro": 20,
+   "ogrenimMetin": "Lise / Ön Lisans / Lisans",
+   "ogrenim": [
+    "ortaogretim",
+    "onlisans",
+    "lisans"
+   ],
+   "kpssMetin": "P94",
+   "kpss": [
+    "P94"
+   ],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": "sozlesmeli",
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-29",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/gazi-universitesi-20-sozlesmeli-personel-alimi-2026",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/3e2748be88b3eb7a.pdf",
+   "minPuan": 60.0
   },
   {
    "id": "bdf0005ee71d5cec",
