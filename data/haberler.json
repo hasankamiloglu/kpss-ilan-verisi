@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T00:38+03:00",
+ "guncelleme": "2026-12-14T17:06+03:00",
  "bugun": "2026-12-14",
  "kaynaklar": [
   {
@@ -30,12 +30,129 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURASI HAKKINDA",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kurasi-hakkinda",
    "tarih": "",
-   "id": "c969862343764239",
+   "id": "449e9b8daa064ddc",
+   "gorulme": "2026-12-14"
+  },
+  {
+   "baslik": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/gazi-universitesi-20-sozlesmeli-personel-alimi-2026",
+   "tarih": "2026-12-14",
+   "id": "d8857fe681af7513",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P94",
+    "kpssMin": 60.0
+   }
+  },
+  {
+   "baslik": "Siber Güvenlik Başkanlığı 255 Personel Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/siber-guvenlik-baskanligi-255-personel-alimi-2026",
+   "tarih": "2026-12-14",
+   "id": "b6c6e835c48816e8",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-25",
+    "kpssTur": "P3",
+    "kpssMin": 70.0
+   }
+  },
+  {
+   "baslik": "Siber Güvenlik Başkanlığı 23 Teknisyen Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/siber-guvenlik-baskanligi-23-teknisyen-alimi",
+   "tarih": "2026-12-14",
+   "id": "d0a7630721142ddd",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P94",
+    "kpssMin": 60.0,
+    "ogrenim": "lise"
+   }
+  },
+  {
+   "baslik": "Siber Güvenlik Başkanlığı 43 Büro Personeli Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/siber-guvenlik-baskanligi-43-buro-personeli-alimi",
+   "tarih": "2026-12-14",
+   "id": "247b47342c5d3676",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P3",
+    "kpssMin": 70.0
+   }
+  },
+  {
+   "baslik": "Siber Güvenlik Başkanlığı 60 Güvenlik Görevlisi Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/siber-guvenlik-baskanligi-60-guvenlik-gorevlisi-alimi",
+   "tarih": "2026-12-14",
+   "id": "f06df6de8e6d8138",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-25",
+    "kpssTur": "P93",
+    "kpssMin": 60.0
+   }
+  },
+  {
+   "baslik": "OGM 76 Güvenlik Görevlisi Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/ogm-76-guvenlik-gorevlisi-alimi-2026",
+   "tarih": "2026-12-14",
+   "id": "66993d898527b0cf",
+   "gorulme": "2026-12-14",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-28",
+    "bas": "2026-12-14",
+    "kpssTur": "P94",
+    "kpssMin": 70.0,
+    "ogrenim": "lise"
+   }
+  },
+  {
+   "baslik": "SGK 40 Personel Alımı : Ön Lisans ve Lisans Mezunlarına Memur Kadrosu! 2828 İle",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/sgk-40-personel-alimi-on-lisans-ve-lisans-mezunlarina-memur-kadrosu-2828-ile/",
+   "tarih": "2026-12-14",
+   "id": "cb6ba36e259b68ac",
+   "gorulme": "2026-12-14"
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığı 10 Meslekte KPSS’siz 15 İşçi Alıyor! Son Gün Yarın",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tarim-ve-orman-bakanligi-10-meslekte-kpsssiz-15-isci-aliyor-son-gun-yarin/",
+   "tarih": "2026-12-14",
+   "id": "30f816bfe1524d26",
+   "gorulme": "2026-12-14"
+  },
+  {
+   "baslik": "TCDD 67 Daimi İşçi Alımı İŞKUR Başvuruları Başladı",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tcdd-67-daimi-isci-alimi-iskur-basvurulari-basladi/",
+   "tarih": "2026-12-14",
+   "id": "8b71b5959068674b",
    "gorulme": "2026-12-14"
   },
   {
@@ -133,15 +250,6 @@
    }
   },
   {
-   "baslik": "ASHB 7 Bin Personel Alımı İçin 60 KPSS Yeterli mi? Kadrolar ve Maaş Ne Olacak?",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/ashb-7-bin-personel-alimi-icin-60-kpss-yeterli-mi-kadrolar-ve-maas-ne-olacak/",
-   "tarih": "2026-12-13",
-   "id": "f6da7909c26b412c",
-   "gorulme": "2026-12-14"
-  },
-  {
    "baslik": "Tarım ve Orman Bakanlığı 6 Güvenlik Görevlisi Alıyor!",
    "kaynak": "kamuilantakvimi.com",
    "tur": "haber",
@@ -173,33 +281,6 @@
     "sinav": "2026-12-30",
     "ehliyet": "B"
    }
-  },
-  {
-   "baslik": "TCDD 20 Personel Alacak: 2828 İle Lisans Mezunları İçin Tercih Şartları",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/tcdd-20-personel-alacak-2828-ile-lisans-mezunlari-icin-tercih-sartlari/",
-   "tarih": "2026-12-12",
-   "id": "b3f315600c15f2a8",
-   "gorulme": "2026-12-13"
-  },
-  {
-   "baslik": "Sağlık Bakanlığı 2026 KPSS Tercih Kılavuzu ile Sözleşmeli Personel Alımı Kontenjanları, KPSS",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/saglik-bakanligi-2026-kpss-tercih-kilavuzu-ile-personel-alimi/",
-   "tarih": "2026-12-12",
-   "id": "82a1d4da1be1e5cc",
-   "gorulme": "2026-12-13"
-  },
-  {
-   "baslik": "ASHB 2828 ile OGM’ye 60 Personel Yerleştirmesi: Hizmetli, Memur ve Tekniker",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/ashb-2828-ile-ogmye-60-personel-yerlestirmesi-hizmetli-memur-ve-tekniker/",
-   "tarih": "2026-12-12",
-   "id": "b728fe5e392c6ff7",
-   "gorulme": "2026-12-13"
   },
   {
    "baslik": "Kara Kuvvetleri 2026/5 Uzman Erbaş Alımı Başladı!",
@@ -469,113 +550,6 @@
     "kpssMin": 50.0,
     "ogrenim": "lise",
     "ehliyet": "B"
-   }
-  },
-  {
-   "baslik": "Eyyübiye Belediyesi 9 Zabıta Memuru Alımı Yapacak!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/eyyubiye-belediyesi-memur-alimi-2026-9-zabita",
-   "tarih": "2026-12-03",
-   "id": "94c283933aa97b0c",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "bas": "2026-12-07",
-    "son": "2026-12-10",
-    "kpssTur": "P3",
-    "kpssMin": 60.0,
-    "ogrenim": "lisans",
-    "ehliyet": "B"
-   }
-  },
-  {
-   "baslik": "İzmir Konak Belediyesi 50 İşçi Alımı Yapıyor!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/izmir-konak-belediyesi-50-isci-alimi-2026",
-   "tarih": "2026-12-03",
-   "id": "681467f77bb7d204",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2026-12-07",
-    "bas": "2026-12-02",
-    "ehliyet": "C"
-   }
-  },
-  {
-   "baslik": "Gerede Belediyesi Lise Mezunu Zabıta Memuru Alıyor!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/gerede-belediyesi-lise-mezunu-zabita-memuru-alimi",
-   "tarih": "2026-12-03",
-   "id": "d1c7374fc77d8b2d",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "bas": "2027-01-06",
-    "son": "2027-01-08",
-    "sinav": "2027-01-15",
-    "kpssTur": "P94",
-    "kpssMin": 70.0,
-    "ogrenim": "lise",
-    "ehliyet": "B"
-   }
-  },
-  {
-   "baslik": "ETİMKENT 10 İşçi Alımı Yapacak!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/etimkent-10-daimi-isci-alimi-2026",
-   "tarih": "2026-12-03",
-   "id": "721c3bd37d9dcfb4",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2
-   }
-  },
-  {
-   "baslik": "KGM(Karayolları Genel Müdürlüğü) 14 Personel Alımı Başladı!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/karayollari-genel-mudurlugu-14-personel-alimi-2026",
-   "tarih": "2026-12-03",
-   "id": "4d9208fdbb1f7998",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2026-12-17",
-    "bas": "2026-12-03",
-    "kpssTur": "P3",
-    "kpssMin": 70.0
-   }
-  },
-  {
-   "baslik": "İzmir Büyükşehir Belediyesi İZELMAN 21 Engelli Otopark Görevlisi Alıyor!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/izelman-21-engelli-otopark-gorevlisi-alimi-2026",
-   "tarih": "2026-12-03",
-   "id": "03cd6b1a43416d78",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2026-12-05",
-    "bas": "2026-12-03",
-    "ogrenim": "lise"
-   }
-  },
-  {
-   "baslik": "MEB 450 Sözleşmeli Eğitim Personeli Alımı Yapacak!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/meb-450-sozlesmeli-egitim-personeli-alimi-2026",
-   "tarih": "2026-12-03",
-   "id": "4df6f8904d13f305",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2
    }
   }
  ]
