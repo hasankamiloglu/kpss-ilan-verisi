@@ -1,11 +1,11 @@
 [tara] kpssvakti.com: HATA HTTPStatusError: Client error '403 Forbidden' for url 'https://kpssvakti.com/ilanlar?education=ortaogretim'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
-[tara] kamuilantakvimi.com: 141 kayıt (11 sn)
-[tara] kamuilan.sbb.gov.tr: HATA ConnectTimeout: timed out
-[tara] Kariyer Kapısı: 35 kayıt (2 sn)
-[tara] İŞKUR: 95 kayıt (178 sn)
-[tara] Kurum sayfaları: 20 kayıt (263 sn)
-[tara] Haber (isinolsa.com): 10 kayıt (2 sn)
-[kil] 54 kamuilantakvimi ilanı detaylandı (54 istek)
-[form] 58 İŞKUR formu okundu
-[bitti] 121 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
+[tara] kamuilantakvimi.com: 135 kayıt (11 sn)
+[tara] kamuilan.sbb.gov.tr: robots.txt izin vermiyor: robots.txt izin vermiyor: https://kamuilan.sbb.gov.tr/
+[tara] Kariyer Kapısı: 33 kayıt (2 sn)
+[tara] İŞKUR: 101 kayıt (147 sn)
+[tara] Kurum sayfaları: 26 kayıt (121 sn)
+[tara] Haber (isinolsa.com): 10 kayıt (3 sn)
+[kil] 53 kamuilantakvimi ilanı detaylandı (53 istek)
+[form] 62 İŞKUR formu okundu
+[bitti] 123 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
