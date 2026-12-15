@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-14T17:06+03:00",
- "bugun": "2026-12-14",
+ "guncelleme": "2026-12-15T15:02+03:00",
+ "bugun": "2026-12-15",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 25,
+   "sayi": 26,
    "hata": ""
   },
   {
@@ -30,13 +30,83 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURASI HAKKINDA",
+   "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
+   "tarih": "2026-12-15",
+   "id": "77ea3b5641e1e6c7",
+   "gorulme": "2026-12-15"
+  },
+  {
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kurasi-hakkinda",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi",
    "tarih": "",
-   "id": "449e9b8daa064ddc",
-   "gorulme": "2026-12-14"
+   "id": "c969862343764239",
+   "gorulme": "2026-12-15"
+  },
+  {
+   "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı Yapıyor!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/adalet-bakanligi-22-bilisim-personeli-alimi-2026",
+   "tarih": "2026-12-15",
+   "id": "a60c4bea74309235",
+   "gorulme": "2026-12-15",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-29",
+    "bas": "2026-12-15"
+   }
+  },
+  {
+   "baslik": "Adalet Bakanlığı 18 Mühendis Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/adalet-bakanligi-18-muhendis-alimi-kpss-60-puan",
+   "tarih": "2026-12-15",
+   "id": "1378f29ba4a0f443",
+   "gorulme": "2026-12-15",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-29",
+    "bas": "2026-12-15",
+    "kpssTur": "P3",
+    "kpssMin": 60.0,
+    "ogrenim": "lisans"
+   }
+  },
+  {
+   "baslik": "Yenimahalle SYDV’den 11 İşçi Alımı!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/yenimahalle-sydv-11-temizlik-gorevlisi-alimi-2026",
+   "tarih": "2026-12-15",
+   "id": "fcc9d9f42a2f203d",
+   "gorulme": "2026-12-15",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-25",
+    "bas": "2026-12-14",
+    "ehliyet": "B"
+   }
+  },
+  {
+   "baslik": "MSB Hava Kuvvetleri 120 Pilot Subay Alımı 2026!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/msb-hava-kuvvetleri-120-pilot-subay-alimi-2026",
+   "tarih": "2026-12-15",
+   "id": "986ed41664d7c5e1",
+   "gorulme": "2026-12-15",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-28",
+    "bas": "2026-12-14",
+    "ogrenim": "lisans"
+   }
   },
   {
    "baslik": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı Yapacak!",
@@ -517,39 +587,6 @@
     "kpssTur": "P3",
     "kpssMin": 70.0,
     "ogrenim": "lisans"
-   }
-  },
-  {
-   "baslik": "Tarım ve Orman Bakanlığı 86 Orman Muhafaza Memuru Alımı 2026!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-86-orman-muhafaza-memuru-alimi-2026",
-   "tarih": "2026-12-04",
-   "id": "bc17dccec1370537",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2026-12-13",
-    "bas": "2026-12-04",
-    "kpssTur": "P93",
-    "kpssMin": 70.0,
-    "ogrenim": "onlisans"
-   }
-  },
-  {
-   "baslik": "Tarım ve Orman Bakanlığı 150 Destek Personeli Alımı 2026: KPSS 50 Puan Şartı!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/tarim-orman-bakanligi-150-destek-personeli-alimi-2026",
-   "tarih": "2026-12-04",
-   "id": "8ee604faf6368a21",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "kpssTur": "P94",
-    "kpssMin": 50.0,
-    "ogrenim": "lise",
-    "ehliyet": "B"
    }
   }
  ]
