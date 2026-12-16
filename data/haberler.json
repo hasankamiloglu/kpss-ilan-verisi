@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-15T15:02+03:00",
- "bugun": "2026-12-15",
+ "guncelleme": "2026-12-16T08:59+03:00",
+ "bugun": "2026-12-16",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
@@ -30,21 +30,57 @@
  ],
  "haberler": [
   {
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
+   "kaynak": "Emniyet Genel Müdürlüğü",
+   "tur": "duyuru",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
+   "tarih": "",
+   "id": "d884f1f1b3e931cf",
+   "gorulme": "2026-12-16"
+  },
+  {
+   "baslik": "Mersin Büyükşehir Belediyesi 60 KPSS ile 40 Memur Alacak! 2027 İlanı Yayımlandı",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/mersin-buyuksehir-belediyesi-60-kpss-ile-40-memur-alacak-2027-ilani-yayimlandi/",
+   "tarih": "2026-12-16",
+   "id": "2f905dfe949234f5",
+   "gorulme": "2026-12-16"
+  },
+  {
+   "baslik": "KPSS 2026/2 Memur Alımı Yarın Başlıyor! DSİ, TİGEM, ÇAYKUR, TÜRKŞEKER, DHMİ ve TCDD",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/kpss-2026-2-memur-alimi-yarin-basliyor-dsi-tigem-caykur-turkseker-dhmi-ve-tcdd/",
+   "tarih": "2026-12-16",
+   "id": "1d767137464d05b6",
+   "gorulme": "2026-12-16"
+  },
+  {
+   "baslik": "TİGEM Mülakatsız 82 Memur Alacak! Tercihler Yarın Başlıyor, İşte Geçmiş Taban Puanlar",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tigem-mulakatsiz-82-memur-alacak-tercihler-yarin-basliyor-iste-gecmis-taban-puanlar/",
+   "tarih": "2026-12-16",
+   "id": "2410db67b871adc2",
+   "gorulme": "2026-12-16"
+  },
+  {
+   "baslik": "İçişleri Bakanlığı 60 KPSS ile Lise Mezunu 145 Personel Alacak! Temizlik, Güvenlik ve Şoför",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/icisleri-bakanligi-60-kpss-ile-lise-mezunu-145-personel-alacak-temizlik-guvenlik-ve-sofor/",
+   "tarih": "2026-12-16",
+   "id": "6f505594b95cb104",
+   "gorulme": "2026-12-16"
+  },
+  {
    "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
    "kaynak": "Adalet Bakanlığı",
    "tur": "duyuru",
    "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
    "tarih": "2026-12-15",
    "id": "77ea3b5641e1e6c7",
-   "gorulme": "2026-12-15"
-  },
-  {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI",
-   "kaynak": "Emniyet Genel Müdürlüğü",
-   "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi",
-   "tarih": "",
-   "id": "c969862343764239",
    "gorulme": "2026-12-15"
   },
   {
@@ -107,6 +143,15 @@
     "bas": "2026-12-14",
     "ogrenim": "lisans"
    }
+  },
+  {
+   "baslik": "İçişleri Bakanlığı 60 KPSS ile 699 Büro Personeli, Mühendis ve Teknisyen Alıyor!",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/icisleri-bakanligi-60-kpss-ile-699-buro-personeli-muhendis-ve-teknisyen-aliyor/",
+   "tarih": "2026-12-15",
+   "id": "ee40ca1848d5c9cf",
+   "gorulme": "2026-12-16"
   },
   {
    "baslik": "Gazi Üniversitesi 20 Sözleşmeli Personel Alımı Yapacak!",
@@ -197,33 +242,6 @@
     "kpssMin": 70.0,
     "ogrenim": "lise"
    }
-  },
-  {
-   "baslik": "SGK 40 Personel Alımı : Ön Lisans ve Lisans Mezunlarına Memur Kadrosu! 2828 İle",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/sgk-40-personel-alimi-on-lisans-ve-lisans-mezunlarina-memur-kadrosu-2828-ile/",
-   "tarih": "2026-12-14",
-   "id": "cb6ba36e259b68ac",
-   "gorulme": "2026-12-14"
-  },
-  {
-   "baslik": "Tarım ve Orman Bakanlığı 10 Meslekte KPSS’siz 15 İşçi Alıyor! Son Gün Yarın",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/tarim-ve-orman-bakanligi-10-meslekte-kpsssiz-15-isci-aliyor-son-gun-yarin/",
-   "tarih": "2026-12-14",
-   "id": "30f816bfe1524d26",
-   "gorulme": "2026-12-14"
-  },
-  {
-   "baslik": "TCDD 67 Daimi İşçi Alımı İŞKUR Başvuruları Başladı",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/tcdd-67-daimi-isci-alimi-iskur-basvurulari-basladi/",
-   "tarih": "2026-12-14",
-   "id": "8b71b5959068674b",
-   "gorulme": "2026-12-14"
   },
   {
    "baslik": "Kahta SYDV 37 Personel Alımı Yapacak!",

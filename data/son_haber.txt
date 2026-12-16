@@ -3,5 +3,5 @@
 [haber] isinolsa.com: 10
 [haber] CNN Türk eğitim: 35
 [haber] Hürriyet eğitim: 100
-[detay] 4 sayfa okundu
-[bitti] 39 haber yazıldı.
+[detay] 0 sayfa okundu
+[bitti] 41 haber yazıldı.
