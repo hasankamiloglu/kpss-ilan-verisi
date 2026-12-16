@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T01:38+03:00",
+ "guncelleme": "2026-12-16T10:31+03:00",
  "bugun": "2026-12-16",
  "kaynaklar": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 135,
+   "sayi": 133,
    "hata": ""
   },
   {
@@ -19,17 +19,17 @@
   },
   {
    "kaynak": "Kariyer Kapısı",
-   "sayi": 33,
+   "sayi": 34,
    "hata": ""
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 101,
+   "sayi": 110,
    "hata": ""
   },
   {
    "kaynak": "Kurum sayfaları",
-   "sayi": 26,
+   "sayi": 25,
    "hata": ""
   },
   {
@@ -279,6 +279,40 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "57ad96901f468ede",
+   "baslik": "Çankaya Belediyesi Personel A.Ş. (ÇANPAŞ)",
+   "kurum": "Çankaya Belediyesi Personel A.Ş.",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-16",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/m0wfdh10/scan_2026_12_15_12_43_18_860.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "FUTBOL ANTRENÖRÜ Açık İş Sayısı: 1 (Bir )",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-15",
+    "ehliyet": true
+   },
+   "formKaynak": "ocr"
+  },
+  {
    "id": "0f8ffdc8cf75fa07",
    "baslik": "Afyonkarahisar Çay Bel. Taşımacılık Petrol Ürünleri Temizlik İnşaat Turizm Otogar İşletmeciliği Beton Santrali ve Kum Ocağı İşletmesi Gıda Taah. San. ve Tic. Ltd. Şti. 16.12.2026",
    "kurum": "Afyonkarahisar Çay Bel. Taşımacılık Petrol Ürünleri Temizlik İnşaat Turizm Otogar İşletmeciliği Beton Santrali ve Kum Ocağı İşletmesi Gıda Taah. San. ve Tic. Ltd. Şti. 16.12.2026",
@@ -439,6 +473,45 @@
    "lisansUnvani": false,
    "form": {
     "meslek": "H.P TOPLAYICI çk Kayi"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "776a5cfd6d07f8a6",
+   "baslik": "Bilecik Söğüt Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+   "kurum": "Bilecik Söğüt Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+   "il": "Bilecik",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/depd0ruk/soeğuet-sydv-işkur-ilan.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "TEMİZLİK GÖREVLİSİ (Yaşlı-",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-16",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "yasAralik": [
+     19,
+     35
+    ]
    },
    "formKaynak": "ocr"
   },
@@ -952,6 +1025,37 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "4abe137613c55444",
+   "baslik": "Artova Tarım Gıda Tur. Teks. İnş Ltd. Şti.",
+   "kurum": "Artova Tarım Gıda Tur. Teks. İnş Ltd. Şti.",
+   "il": "Tokat",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/f3gdx4gl/12049643.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2026-12-18"
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "7864abc168844bb7",
    "baslik": "Dicle Kalkınma Ajansı (DİKA) 4 Uzman Personel Alımı",
    "kurum": "Dicle Kalkınma Ajansı (DİKA)",
@@ -1057,6 +1161,41 @@
     "basvuruSon": "2026-12-18",
     "basvuruBas": "2026-12-11",
     "ehliyet": true
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "5651cf368ecfc0e7",
+   "baslik": "Erzurum Şenkayam Tarım Turizm İnş. Taah. San. Tic. Ltd. Şti. (Lahmacun Ustası)",
+   "kurum": "Erzurum Şenkayam Tarım Turizm İnş. Taah. San. Tic. Ltd. Şti.",
+   "il": "Erzurum",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/xvmozkvk/şenkayam-tarım.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "9411.10-Lahmacun Ustası (|| AçıkİşSayısı:2",
+    "basvuruSon": "2026-12-15",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ortaokul",
+    "emekliOlmayan": true
    },
    "formKaynak": "ocr"
   },
@@ -1337,6 +1476,33 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "9aba1d9646d7def5",
+   "baslik": "SELÇUK SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI BAŞKANLIĞI",
+   "kurum": "SELÇUK SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI BAŞKANLIĞI",
+   "il": "İzmir",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/umrpazwr/selçuk-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurumdışı-işçi-alımı-hk.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
    "id": "96064d351836aab6",
    "baslik": "SGK (Sosyal Güvenlik Kurumu) 50 Müfettiş Yardımcısı Alımı",
    "kurum": "Sosyal Güvenlik Kurumu Başkanlığı",
@@ -1538,6 +1704,41 @@
     "acikIs": 1,
     "basvuruSon": "2026-12-15",
     "deneyim": "-"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "d20dc07014ef3c91",
+   "baslik": "İstanbul Personel Yönetim A.Ş. (İSPER)",
+   "kurum": "İstanbul Personel Yönetim A.Ş.",
+   "il": "İstanbul",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/o4jlwxlo/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_kurum-dışı-kamu-işçi-alımı-ilan-formları.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "acikIs": 1,
+    "basvuruSon": "2026-12-15",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "deneyim": "belirtilmemiş"
    },
    "formKaynak": "ocr"
   },
@@ -1956,6 +2157,45 @@
     "basvuruSon": "2026-12-14",
     "ehliyet": "B",
     "deneyim": "3 yıl"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "b19cd2e5c8573ee1",
+   "baslik": "Akkışla Sosyal Yardımlaşma ve Dayanışma Vakfı Kurum Dışı Kamu İşçi Alımı",
+   "kurum": "Akkışla Sosyal Yardımlaşma ve Dayanışma Vakfı Kurum Dışı Kamu İşçi Alımı",
+   "il": "Kayseri",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-22",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/odkbdrp3/akkışla-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Temizlik Görevlisi (Temizlik ve bakım",
+    "acikIs": 7,
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "yasAralik": [
+     18,
+     55
+    ],
+    "ehliyet": true
    },
    "formKaynak": "ocr"
   },
@@ -2915,6 +3155,46 @@
    "lisansUnvani": false,
    "bas": "2026-12-15",
    "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf"
+  },
+  {
+   "id": "85eb3ea39ebc7b6c",
+   "baslik": "Bilecik Osmaneli Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+   "kurum": "Bilecik Osmaneli Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+   "il": "Bilecik",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-29",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/zi0arfip/osmaneli-sydv.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Camikebir Mh. Yunus Söylet Cd. No: 26 Hükümet Konağı Kat: 3 SYDV Bürosu",
+    "basvuruSon": "2026-12-29",
+    "basvuruBas": "2026-12-16",
+    "ogrenimForm": "lise",
+    "yasAralik": [
+     21,
+     49
+    ],
+    "ehliyet": true,
+    "emekliOlmayan": true
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "5a1c34bd83c16290",
@@ -3969,6 +4249,10 @@
     {
      "kaynak": "İŞKUR",
      "link": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf"
+    },
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571"
     }
    ],
    "iptal": false,
