@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T01:43+03:00",
+ "guncelleme": "2026-12-17T12:17+03:00",
  "bugun": "2026-12-17",
  "kaynaklar": [
   {
@@ -9,27 +9,27 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 143,
+   "sayi": 207,
    "hata": ""
   },
   {
    "kaynak": "kamuilan.sbb.gov.tr",
    "sayi": 0,
-   "hata": "ConnectTimeout: timed out"
+   "hata": "robots.txt izin vermiyor"
   },
   {
    "kaynak": "Kariyer Kapısı",
-   "sayi": 34,
+   "sayi": 40,
    "hata": ""
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 105,
+   "sayi": 118,
    "hata": ""
   },
   {
    "kaynak": "Kurum sayfaları",
-   "sayi": 19,
+   "sayi": 25,
    "hata": ""
   },
   {
@@ -39,6 +39,64 @@
   }
  ],
  "ilanlar": [
+  {
+   "id": "477addee955bf576",
+   "baslik": "Altıntaş SYDV 2 Personel Alımı",
+   "kurum": "Altıntaş SYDV",
+   "il": "Kütahya",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/altintas-sydv-2-personel-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f05072084fcb34d8.pdf"
+  },
+  {
+   "id": "152d4c4f3fad8d67",
+   "baslik": "BESOT A.Ş. 1 Araç Filo Uzmanı Alımı",
+   "kurum": "BESOT A.Ş.",
+   "il": "Manisa",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/besot-a-s-1-arac-filo-uzmani-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/50851d6161b6f6b6.pdf"
+  },
   {
    "id": "55489294dcff9951",
    "baslik": "BESOT MANİSA BELD.MÜŞ.MÜTH.HİZ.ULAŞ.TOP.SOS.TES.İŞL.TURZM VE ENERJİ SAN. VE TİC. A.Ş. 17.12.2026",
@@ -84,7 +142,7 @@
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -101,18 +159,18 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-03",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/08bd4cc1d02168ae.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "ee32bd1ffd811de6",
-   "baslik": "Bayırköy Belediyesi Personel Ltd.Şti.-Beden İşçisi-Daimi",
-   "kurum": "Bayırköy Belediyesi Personel Ltd.Şti.-Beden İşçisi-Daimi",
+   "id": "4ebe52624db3dbbc",
+   "baslik": "Bayırköy Belediyesi Personel Ltd. Şti. 1 Beden İşçisi Alımı",
+   "kurum": "Bayırköy Belediyesi Personel Ltd. Şti.",
    "il": "Bilecik",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
+   "kadro": 1,
+   "ogrenimMetin": "Lise ve üzeri",
+   "ogrenim": [
+    "ortaogretim"
+   ],
    "kpssMetin": "Şartsız",
    "kpss": [],
    "kpssSartsiz": true,
@@ -122,21 +180,22 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/olmlmtb0/bayırkoey-belediyesi-personel-ltdşti-beden-işçisi-daimi.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/bayirkoy-belediyesi-personel-ltd-sti-1-beden-iscisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/olmlmtb0/bayırkoey-belediyesi-personel-ltdşti-beden-işçisi-daimi.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Beden İşçisi(Lise ve üzeri Wp ,",
-    "acikIs": 1,
-    "basvuruSon": "2026-12-15"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1bce6074bdb9fbce.pdf"
   },
   {
    "id": "ba1b8e68e372036e",
@@ -202,10 +261,131 @@
    "lisansUnvani": false
   },
   {
-   "id": "a853bef157e32174",
-   "baslik": "Falez Çevre Yönetim Dnş. Tur. İnş. San. ve Tic. A.Ş.",
-   "kurum": "Falez Çevre Yönetim Dnş. Tur. İnş. San. ve Tic. A.Ş.",
+   "id": "98f20ede2e78820e",
+   "baslik": "ESPARK Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 1 Eğitmen Alımı",
+   "kurum": "ESPARK Eskişehir Park Bahçe Peyzaj Temizlik A.Ş.",
+   "il": "Eskişehir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/espark-eskisehir-park-bahce-peyzaj-temizlik-a-s-1-egitmen-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/b99bbd9a97a56dc3.pdf"
+  },
+  {
+   "id": "1913c0821e743b6e",
+   "baslik": "Eceabat Belediyesi Taşımacılık Ltd. Şti. 1 Muhasebe Meslek Elemanı Alımı",
+   "kurum": "Eceabat Belediyesi Taşımacılık Ltd. Şti.",
+   "il": "Çanakkale",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/eceabat-belediyesi-tasimacilik-ltd-sti-1-muhasebe-meslek-elemani-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1c605d56f8e54772.pdf"
+  },
+  {
+   "id": "17f6ad1c602611f5",
+   "baslik": "Ejder Kayak Merkezleri A.Ş. 5 Personel Alımı",
+   "kurum": "Ejder Kayak Merkezleri A.Ş.",
+   "il": "Erzurum",
+   "kadro": 5,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/ejder-kayak-merkezleri-a-s-5-personel-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1db0519c7e044e24.pdf"
+  },
+  {
+   "id": "1854ac4a8c2739ae",
+   "baslik": "Falez Çevre Yönetim 1 Beden İşçisi Alımı",
+   "kurum": "Falez Çevre Yönetim",
    "il": "Antalya",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/falez-cevre-yonetim-1-beden-iscisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/reopltqj/img_0002.jpg"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1169d3a93379e361.pdf"
+  },
+  {
+   "id": "36055102279cacb6",
+   "baslik": "KADIKÖY SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "kurum": "KADIKÖY SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "il": "İstanbul",
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
@@ -218,7 +398,7 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/reopltqj/img_0002.jpg",
+   "link": "https://www.iskur.gov.tr/medya/l5nfxkmn/kurum-dışı-kamu-ilanı-hk-kadikoey-sosyal-yardimlaşma-ve-dayanişma-vakfi_ek_kadıkoey-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı-işçi-alım-ilan-formu-hk.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
    "iptal": false,
@@ -226,7 +406,49 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Geçici Personel",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-15",
+    "ogrenimForm": "onlisans",
+    "yasAralik": [
+     18,
+     35
+    ],
+    "ehliyet": "B",
+    "deneyim": "tecrübeli"
+   },
+   "formKaynak": "pdf"
+  },
+  {
+   "id": "cddf031a710e5fc8",
+   "baslik": "Karasu KARSAŞ 1 Beden İşçisi Alımı",
+   "kurum": "Karasu KARSAŞ",
+   "il": "Sakarya",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/karasu-karsas-1-beden-iscisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/14f16afc5a7c5a9c.pdf"
   },
   {
    "id": "0eb80a99e34bbc18",
@@ -264,16 +486,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-03",
-   "belge": "https://www.iskur.gov.tr/medya/lkepsqps/karayollar%C4%B1-genel-mueduerlue%C4%9Fue-soezle%C5%9Fmeli-personel-al%C4%B1m-ilan%C4%B1-17122026.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "d191896dd312f0e4",
-   "baslik": "Kardelen İş Gücü Temini İnş. Mim. Müh. Tur. San. ve Tic. Ltd. Şti.",
-   "kurum": "Kardelen İş Gücü Temini İnş. Mim. Müh. Tur. San. ve Tic. Ltd. Şti.",
+   "id": "32178d8ac68033e2",
+   "baslik": "Kardelen İş Gücü Temini Ltd. Şti. 1 Büro İşçisi Alımı",
+   "kurum": "Kardelen İş Gücü Temini Ltd. Şti.",
    "il": "Antalya",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -281,32 +501,33 @@
    "kpssSartsiz": true,
    "kadroTuru": "İşçi",
    "tur": "isci",
-   "masa": null,
+   "masa": true,
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/vjljdust/kardelen-işguecue-temini-san-ve-tic-ltd-şti-17122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kardelen-is-gucu-temini-ltd-sti-1-buro-iscisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/vjljdust/kardelen-işguecue-temini-san-ve-tic-ltd-şti-17122026.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "BÜRO İŞÇİSİ |AçıkİşSayısı:r. | |",
-    "basvuruSon": "2026-12-15",
-    "ehliyet": true
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/051e03dea1a29c7e.pdf"
   },
   {
-   "id": "364ff68ae6abf5a8",
-   "baslik": "Kemer Belediyesi Personel Ltd. Şti.",
+   "id": "99ea2fbc6f69f01a",
+   "baslik": "Kemer Belediyesi Personel Ltd. Şti. 1 Çocuk Gelişimcisi Alımı",
    "kurum": "Kemer Belediyesi Personel Ltd. Şti.",
    "il": "Antalya",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -318,24 +539,22 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/01gl5d4t/kemer-belediyesi-per-ltd-şti-17122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kemer-belediyesi-personel-ltd-sti-1-cocuk-gelisimcisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/01gl5d4t/kemer-belediyesi-per-ltd-şti-17122026.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": ",",
-    "acikIs": 1,
-    "basvuruSon": "2026-12-15",
-    "ogrenimKesin": true,
-    "ogrenimForm": "ilkokul",
-    "emekliOlmayan": true
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/398a82c70f34c626.pdf"
   },
   {
    "id": "a9bff542d22be5fe",
@@ -381,7 +600,7 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -398,9 +617,65 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "3984e9c68d35ae8a",
+   "baslik": "Mutlu Mezitli 2 Personel Alımı",
+   "kurum": "Mutlu Mezitli",
+   "il": "Mersin",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/mutlu-mezitli-2-personel-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-10",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f30f3f7e98e8d2e1.pdf"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/8024411a42e938bf.pdf"
+  },
+  {
+   "id": "3dc0704ec2659212",
+   "baslik": "Nazımiye SYDV 3 Temizlik Görevlisi Alımı",
+   "kurum": "Nazımiye SYDV",
+   "il": "Tunceli",
+   "kadro": 3,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/nazimiye-sydv-3-temizlik-gorevlisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/e30154e39b59154b.pdf"
   },
   {
    "id": "ba808a80b2a84bd7",
@@ -470,6 +745,35 @@
    "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/9303fbe856cdacba.pdf"
   },
   {
+   "id": "e9e7dd0861d482eb",
+   "baslik": "Pınarhisar Belediyesi Personel Ltd. Şti. 1 Beden İşçisi Alımı",
+   "kurum": "Pınarhisar Belediyesi Personel Ltd. Şti.",
+   "il": "Kırklareli",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/pinarhisar-belediyesi-personel-ltd-sti-1-beden-iscisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/7094e1db40a885ef.pdf"
+  },
+  {
    "id": "0a375b02b60d0629",
    "baslik": "Sakarya - Karasu Karsaş İnş. San. Tic. A.Ş. 17.12.2026",
    "kurum": "Sakarya",
@@ -505,11 +809,11 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "d4412da1a5fa3583",
-   "baslik": "Sinop Belediyesi Personel Limited Şirketi",
-   "kurum": "Sinop Belediyesi Personel Limited Şirketi",
+   "id": "fa5cb455d5068515",
+   "baslik": "Sinop Belediyesi Personel Ltd. Şti. 20 Personel Alımı",
+   "kurum": "Sinop Belediyesi Personel Ltd. Şti.",
    "il": "Sinop",
-   "kadro": null,
+   "kadro": 20,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -521,27 +825,29 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/c04beeij/sinop-belediye.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/sinop-belediyesi-personel-ltd-sti-20-personel-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/c04beeij/sinop-belediye.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "basvuruSon": "2026-12-14",
-    "ehliyet": "C"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/51291a276ddc604a.pdf"
   },
   {
-   "id": "a49dd1dae594864d",
-   "baslik": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
-   "kurum": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+   "id": "a74132e010e97005",
+   "baslik": "Türkiye Belediyeler Birliği Personel A.Ş. 1 Uzman Alımı",
+   "kurum": "Türkiye Belediyeler Birliği Personel A.Ş.",
    "il": "Ankara",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -553,22 +859,22 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/seznej1m/2uzman-ilan-formu.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/turkiye-belediyeler-birligi-personel-a-s-1-uzman-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/seznej1m/2uzman-ilan-formu.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Uzman Açık İş Sayısı: 1 (bir)",
-    "acikIs": 1,
-    "basvuruSon": "2026-12-15",
-    "deneyim": "5 yıl"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/ab4cd9959be9e166.pdf"
   },
   {
    "id": "599edcc48bd4de98",
@@ -578,7 +884,7 @@
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -595,16 +901,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-03",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f14ca0a757194ab6.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "febffa9850b16a60",
-   "baslik": "YENİ ADANA İMAR İNŞ. TİC. A.Ş.",
-   "kurum": "YENİ ADANA İMAR İNŞ. TİC. A.Ş.",
+   "id": "98f9c9de9453a8c2",
+   "baslik": "Yeni Adana İmar İnşaat A.Ş. 3 Parkomat Görevlisi Alımı",
+   "kurum": "Yeni Adana İmar İnşaat A.Ş.",
    "il": "Adana",
-   "kadro": null,
+   "kadro": 3,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -612,27 +916,26 @@
    "kpssSartsiz": true,
    "kadroTuru": "İşçi",
    "tur": "isci",
-   "masa": null,
+   "masa": false,
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/tvudmret/yeni-adana-imar-inş-tic-aş-5.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/yeni-adana-imar-insaat-a-s-3-parkomat-gorevlisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/tvudmret/yeni-adana-imar-inş-tic-aş-5.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Parkomat Görevlisi - 9629.07 | Açık İş Sayısı: 3",
-    "acikIs": 3,
-    "basvuruSon": "2026-12-14",
-    "ogrenimKesin": true,
-    "ogrenimForm": "ilkokul"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/21e2c835e1d8d1d8.pdf"
   },
   {
    "id": "dfe1e84d21351674",
@@ -703,11 +1006,40 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "c0a445732ebfc59c",
-   "baslik": "İstanbul İmar İnşaat A.Ş.",
+   "id": "b688a51745758ac1",
+   "baslik": "Çankaya Belediyesi Personel A.Ş. 21 Teknik Personel Alımı",
+   "kurum": "Çankaya Belediyesi Personel A.Ş.",
+   "il": "Ankara",
+   "kadro": 21,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/cankaya-belediyesi-personel-a-s-21-teknik-personel-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-08",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/4e5fdb1f3ba73b8d.pdf"
+  },
+  {
+   "id": "da1fbded014f27e3",
+   "baslik": "İstanbul İmar İnşaat A.Ş. 1 Makine Mühendisi Alımı",
    "kurum": "İstanbul İmar İnşaat A.Ş.",
    "il": "İstanbul",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -719,8 +1051,42 @@
    "destek": false,
    "son": "2026-12-17",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/2s1dinfx/ilan.pdf",
-   "kaynak": "İŞKUR",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/istanbul-imar-insaat-a-s-1-makine-muhendisi-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/2s1dinfx/ilan.pdf"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/4d6af88b871b5096.pdf"
+  },
+  {
+   "id": "ced1bb50ace2a5b4",
+   "baslik": "Şefaatli Belediyesi Temizlik İnşaat Ltd. Şti. 1 Beden İşçisi (Temizlik) Alımı",
+   "kurum": "Şefaatli Belediyesi Temizlik İnşaat Ltd. Şti.",
+   "il": "Yozgat",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-17",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/sefaatli-belediyesi-temizlik-insaat-ltd-sti-1-beden-iscisi-temizlik-alimi-2026-12-17",
+   "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
@@ -728,19 +1094,44 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Makine Mühendisi A ık İş Sayısı: 1",
-    "basvuruSon": "2026-12-14",
-    "deneyim": "5-7 yıl"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/70fb86bda8b2c5b5.pdf"
   },
   {
-   "id": "4abe137613c55444",
-   "baslik": "Artova Tarım Gıda Tur. Teks. İnş Ltd. Şti.",
-   "kurum": "Artova Tarım Gıda Tur. Teks. İnş Ltd. Şti.",
+   "id": "dece50df4ddfe043",
+   "baslik": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi 1 Kantin Görevlisi Alımı",
+   "kurum": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi",
+   "il": "Afyonkarahisar",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/afyonkarahisar-saglik-bilimleri-universitesi-iktisadi-isletmesi-1-kantin-gorevlisi-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/bc46bce40e655098.pdf"
+  },
+  {
+   "id": "2ce90fb5693fd420",
+   "baslik": "Artova Tarım Gıda Turizm Tekstil Ltd. Şti. 1 Veteriner Hekim Alımı",
+   "kurum": "Artova Tarım Gıda Turizm Tekstil Ltd. Şti.",
    "il": "Tokat",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -752,19 +1143,22 @@
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/f3gdx4gl/12049643.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/artova-tarim-gida-turizm-tekstil-ltd-sti-1-veteriner-hekim-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/f3gdx4gl/12049643.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "basvuruSon": "2026-12-18"
-   },
-   "formKaynak": "pdf"
+   "meslekUnvani": true,
+   "lisansUnvani": true,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/26b581c17b4aa513.pdf"
   },
   {
    "id": "ea055031763c4605",
@@ -798,6 +1192,64 @@
    "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/d328706c231b65c5.pdf"
   },
   {
+   "id": "c4109c2d098ace96",
+   "baslik": "Boluyu Seviyorum Personel A.Ş. 1 Düz İşçi Alımı",
+   "kurum": "Boluyu Seviyorum Personel A.Ş.",
+   "il": "Bolu",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/boluyu-seviyorum-personel-a-s-1-duz-isci-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/a4f632e4d1337505.pdf"
+  },
+  {
+   "id": "4e163b0d1b614e6b",
+   "baslik": "Bozcaada Mahalli İdare Personel Ltd. Şti. 2 Temizlik Personeli Alımı",
+   "kurum": "Bozcaada Mahalli İdare Personel Ltd. Şti.",
+   "il": "Çanakkale",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/bozcaada-mahalli-idare-personel-ltd-sti-2-temizlik-personeli-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/ff00a17a27a17265.pdf"
+  },
+  {
    "id": "7864abc168844bb7",
    "baslik": "Dicle Kalkınma Ajansı (DİKA) 4 Uzman Personel Alımı",
    "kurum": "Dicle Kalkınma Ajansı (DİKA)",
@@ -807,10 +1259,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P1,2,3,4,14,15,16,19,20,21,24,25,26 vs.",
-   "kpss": [
-    "P1"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -835,9 +1285,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-04",
-   "belge": "https://www.iskur.gov.tr/medya/pigp3g3p/dicle-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-18122026.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "996f50ec93336a60",
@@ -847,7 +1295,7 @@
    "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
@@ -869,9 +1317,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f8d3f54b8436ac4d.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "a531798cf38c1aba",
@@ -949,7 +1395,7 @@
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -966,16 +1412,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-08",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/a4ce14ee12609b5b.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "84f0e960dbf296a9",
-   "baslik": "Hamidiye Kaynak Suları San.Turz.Ve Tic.A.Ş.",
-   "kurum": "Hamidiye Kaynak Suları San.Turz.Ve Tic.A.Ş.",
+   "id": "dfd88090bb8909f3",
+   "baslik": "Hamidiye Kaynak Suları A.Ş. 1 İnsan Kaynakları Personeli Alımı",
+   "kurum": "Hamidiye Kaynak Suları A.Ş.",
    "il": "İstanbul",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -987,19 +1431,22 @@
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/02un2djt/hamidiye-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_insan-kaynakları-personeli-talebi-işkur.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/hamidiye-kaynak-sulari-a-s-1-insan-kaynaklari-personeli-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/02un2djt/hamidiye-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_insan-kaynakları-personeli-talebi-işkur.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "ogrenimForm": "onlisans"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-11",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/c5a6cb9bf25fae4d.pdf"
   },
   {
    "id": "2dc45a3b1b84c5bf",
@@ -1039,9 +1486,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.hsk.gov.tr/Eklentiler/271120261016duyuru-metnipdf.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "0b3d5f9644d74bb1",
@@ -1073,9 +1518,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "21bd7752018b2b2b",
+   "baslik": "Kar-En Enerji 2 Personel Alımı",
+   "kurum": "Kar-En Enerji",
+   "il": "Bingöl",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kar-en-enerji-2-personel-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-11",
-   "belge": "https://www.iskur.gov.tr/medya/gkmlaxyj/kahta-sydv.pdf"
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/591625086e013ab9.pdf"
   },
   {
    "id": "de6ea4db0942194f",
@@ -1109,6 +1581,35 @@
     "ehliyet": true
    },
    "formKaynak": "pdf"
+  },
+  {
+   "id": "f21b30bf17ea5b3e",
+   "baslik": "Kaş SYDV 5 Temizlik Elemanı Alımı",
+   "kurum": "Kaş SYDV",
+   "il": "Antalya",
+   "kadro": 5,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kas-sydv-5-temizlik-elemani-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-11",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/625cf6666dad782d.pdf"
   },
   {
    "id": "975b02451c23e75a",
@@ -1184,11 +1685,98 @@
    "formKaynak": "pdf"
   },
   {
-   "id": "9628009d1a8dfecf",
-   "baslik": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi A.Ş.",
-   "kurum": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi A.Ş.",
+   "id": "95cb22b6919ed783",
+   "baslik": "Marmara Belediyesi Personel Hizmetleri Ltd. Şti. 1 Fizyoterapist Alımı",
+   "kurum": "Marmara Belediyesi Personel Hizmetleri Ltd. Şti.",
+   "il": "Balıkesir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/marmara-belediyesi-personel-hizmetleri-ltd-sti-1-fizyoterapist-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true,
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/4c669faec715ff62.pdf"
+  },
+  {
+   "id": "0d0ea40e748c4cdc",
+   "baslik": "Marmaris Belediyesi Personel A.Ş. 2 Personel Alımı",
+   "kurum": "Marmaris Belediyesi Personel A.Ş.",
+   "il": "Muğla",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/marmaris-belediyesi-personel-a-s-2-personel-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/288ddc0defe104f9.pdf"
+  },
+  {
+   "id": "1804b4c64d7f240c",
+   "baslik": "Menteşe Kent Hizmetleri 1 Kreş ve Gündüz Bakımevi Grup Sorumlusu Alımı",
+   "kurum": "Menteşe Kent Hizmetleri",
+   "il": "Muğla",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/mentese-kent-hizmetleri-1-kres-ve-gunduz-bakimevi-grup-sorumlusu-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/011c9645d8f795c1.pdf"
+  },
+  {
+   "id": "bf779c3b6619e4bd",
+   "baslik": "Mersin Büyükşehir Kültür Sanat Bilim A.Ş. 15 Bakım ve Onarım Personeli Alımı",
+   "kurum": "Mersin Büyükşehir Kültür Sanat Bilim A.Ş.",
    "il": "Mersin",
-   "kadro": null,
+   "kadro": 15,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -1200,22 +1788,22 @@
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/flql4ia2/buey-mek-bak-5.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/mersin-buyuksehir-kultur-sanat-bilim-a-s-15-bakim-ve-onarim-personeli-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/flql4ia2/buey-mek-bak-5.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Mekanik Bakım Onarımcısı | Açık İş Sayısı:5",
-    "acikIs": 5,
-    "basvuruSon": "2026-12-15",
-    "ogrenimForm": "ilkokul"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/77a7d9f5de76b0fd.pdf"
   },
   {
    "id": "9aba1d9646d7def5",
@@ -1279,9 +1867,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-07",
-   "belge": "https://www.sgk.gov.tr/Download/DownloadFile?f=2de936f0-4793-4cb9-a5ab-68a75eb11373.pdf&d=8239a229-a87e-4cb7-833f-3e114f5682f7"
+   "lisansUnvani": true
+  },
+  {
+   "id": "0ec30ca432d34f27",
+   "baslik": "Selçuk SYDV 1 Yardımcı Hizmetli Alımı",
+   "kurum": "Selçuk SYDV",
+   "il": "İzmir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": "kismen",
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/selcuk-sydv-1-yardimci-hizmetli-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/6233a6a6a74faf7a.pdf"
   },
   {
    "id": "8858166b305b986a",
@@ -1293,7 +1908,7 @@
    "ogrenim": [
     "ortaogretim"
    ],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": true,
    "kadroTuru": "",
@@ -1310,32 +1925,28 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/d7d1b553e27b5531.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "7610b30b578639f6",
-   "baslik": "Tanoba Belediye Başkanlığı 1 Memur Alımı",
-   "kurum": "TANOBA BELEDİYE BAŞKANLIĞI",
-   "il": "Tokat",
+   "id": "1bc1422f6affb605",
+   "baslik": "Tekman SYDV 1 Sosyal Yardım ve İnceleme Görevlisi Alımı",
+   "kurum": "Tekman SYDV",
+   "il": "Erzurum",
    "kadro": 1,
-   "ogrenimMetin": "Ön Lisans",
-   "ogrenim": [
-    "onlisans"
-   ],
-   "kpssMetin": "P93",
+   "ogrenimMetin": "P3",
+   "ogrenim": [],
+   "kpssMetin": "P3",
    "kpss": [
-    "P93"
+    "P3"
    ],
    "kpssSartsiz": false,
    "kadroTuru": "",
-   "tur": "memur",
-   "masa": true,
+   "tur": null,
+   "masa": null,
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/tanoba-belediye-baskanligi-1-memur-alimi-2026",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/tekman-sydv-1-sosyal-yardim-ve-inceleme-gorevlisi-alimi-2026-12-18",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
@@ -1344,9 +1955,8 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-16",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/cf6bc4a368e5e4a6.pdf",
-   "minPuan": 60.0
+   "bas": "2026-12-11",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/317c587f79e653a2.pdf"
   },
   {
    "id": "35f567edc004ce68",
@@ -1383,6 +1993,35 @@
    "formKaynak": "pdf"
   },
   {
+   "id": "4a1fff337c65022d",
+   "baslik": "Yeditepe Yapı 3 Personel Alımı",
+   "kurum": "Yeditepe Yapı",
+   "il": "İstanbul",
+   "kadro": 3,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/yeditepe-yapi-3-personel-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/959574ebfe745acb.pdf"
+  },
+  {
    "id": "56c16ef50af88ede",
    "baslik": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
    "kurum": "Yeditepe Yapı Danışmanlık İnş. San. Ve Tic. A.Ş.",
@@ -1417,11 +2056,11 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "937a4a03742eb9f6",
-   "baslik": "Çayırlı Belediyesi Personel Limited Şirketi-İş Makinesi Operatörü",
-   "kurum": "Çayırlı Belediyesi Personel Limited Şirketi-İş Makinesi Operatörü",
+   "id": "e42241a7c9c1296f",
+   "baslik": "Çayırlı Belediyesi Personel Ltd. Şti. 1 İş Makinesi Operatörü Alımı",
+   "kurum": "Çayırlı Belediyesi Personel Ltd. Şti.",
    "il": "Erzincan",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -1433,28 +2072,29 @@
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/n2haohut/12057074.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/cayirli-belediyesi-personel-ltd-sti-1-is-makinesi-operatoru-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/n2haohut/12057074.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": true,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "acikIs": 1,
-    "basvuruSon": "2026-12-15",
-    "deneyim": "-"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/c4f4d2bd0ba5d039.pdf"
   },
   {
-   "id": "d20dc07014ef3c91",
-   "baslik": "İstanbul Personel Yönetim A.Ş. (İSPER)",
-   "kurum": "İstanbul Personel Yönetim A.Ş.",
+   "id": "fb74c8d105428a78",
+   "baslik": "İstanbul Personel Yönetim A.Ş. (İSPER) 1 Proje Yöneticisi Alımı",
+   "kurum": "İstanbul Personel Yönetim A.Ş. (İSPER)",
    "il": "İstanbul",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -1466,23 +2106,51 @@
    "destek": false,
    "son": "2026-12-18",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/o4jlwxlo/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_kurum-dışı-kamu-işçi-alımı-ilan-formları.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/istanbul-personel-yonetim-a-s-isper-1-proje-yoneticisi-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/o4jlwxlo/istanbul-personel-yoenetim-aş-isper-kurum-dışı-kamu-işçi-alımı-ilan-formları_ek_kurum-dışı-kamu-işçi-alımı-ilan-formları.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "acikIs": 1,
-    "basvuruSon": "2026-12-15",
-    "ogrenimKesin": true,
-    "ogrenimForm": "lise",
-    "deneyim": "belirtilmemiş"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/8eed3e6613f2d00a.pdf"
+  },
+  {
+   "id": "1b7a3b0436efe66a",
+   "baslik": "Şenkayam Tarım Turizm Ltd. Şti. 2 Lahmacun Ustası Alımı",
+   "kurum": "Şenkayam Tarım Turizm Ltd. Şti.",
+   "il": "Erzurum",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-18",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/senkayam-tarim-turizm-ltd-sti-2-lahmacun-ustasi-alimi-2026-12-18",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/cd2407780a0b95ab.pdf"
   },
   {
    "id": "112f7201d31613b9",
@@ -1510,6 +2178,35 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "8384e14328970028",
+   "baslik": "Bağ-Kent Ltd. Şti. 1 Beton Parke ve Bordür Taşı Döşeme İşçisi Alımı",
+   "kurum": "Bağ-Kent Ltd. Şti.",
+   "il": "İzmir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-19",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/bag-kent-ltd-sti-1-beton-parke-ve-bordur-tasi-doseme-iscisi-alimi-2026-12-19",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/9915048b8f3f11d0.pdf"
   },
   {
    "id": "a7ae046c6b75c427",
@@ -1549,6 +2246,35 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "c0d485ad417b731a",
+   "baslik": "Burdur Akaryakıt Hizmetleri ve Pazarlama A.Ş. 3 Personel Alımı",
+   "kurum": "Burdur Akaryakıt Hizmetleri ve Pazarlama A.Ş.",
+   "il": "Burdur",
+   "kadro": 3,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-19",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/burdur-akaryakit-hizmetleri-ve-pazarlama-a-s-3-personel-alimi-2026-12-19",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/8a6e070456b529a8.pdf"
+  },
+  {
    "id": "7992a6af56730696",
    "baslik": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
    "kurum": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
@@ -1578,6 +2304,106 @@
     "meslek": "Fizyoterapist AçıkİşSayısı:2.. Ni",
     "basvuruSon": "2026-12-14",
     "deneyim": "-..,.,,,,,,,"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "68d3dec28b7e9252",
+   "baslik": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş. 50 Şehir İçi Otobüs Şoförü Alımı",
+   "kurum": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş.",
+   "il": "Denizli",
+   "kadro": 50,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-19",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/denizli-buyuksehir-belediyesi-ulasim-a-s-50-sehir-ici-otobus-soforu-alimi-2026-12-19",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": true,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2012-09-21",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f54b469a482d7afd.pdf"
+  },
+  {
+   "id": "1fbffc0187d05bfa",
+   "baslik": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ ANONİM ŞİRKETİ (KASİYER, ŞARKÜTERİ ELEMANI, MANAV, MARKET ELEMANI, BEDEN İŞÇİSİ)",
+   "kurum": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ ANONİM ŞİRKETİ",
+   "il": "Erzurum",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-19",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/rzrlsgo4/ertansa.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "; Şarküteri Elemanı Açık İş Sayısı; 5 Kişi Lİ",
+    "acikIs": 5,
+    "basvuruSon": "2026-12-17",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "deneyim": "en az 1 yıl —j"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "57bffa44efba5bc7",
+   "baslik": "İsper İstanbul Personel Yönetim A.Ş.",
+   "kurum": "İsper İstanbul Personel Yönetim A.Ş.",
+   "il": "İstanbul",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-19",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "UZMAN (İş Sağlığı ve Güvenliği) |Açık İş Sayısı: 1 (BİR)",
+    "acikIs": 1,
+    "ogrenimKesin": true,
+    "ogrenimForm": "lisans",
+    "deneyim": "deneyimli"
    },
    "formKaynak": "ocr"
   },
@@ -1618,6 +2444,64 @@
     ]
    },
    "formKaynak": "ocr"
+  },
+  {
+   "id": "1d9c25df130ea328",
+   "baslik": "Ahmetli Belediyesi AHBEL A.Ş. 1 Beden İşçisi Alımı",
+   "kurum": "Ahmetli Belediyesi AHBEL A.Ş.",
+   "il": "Manisa",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-20",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/ahmetli-belediyesi-ahbel-a-s-1-beden-iscisi-alimi-2026-12-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/e5890dc3bec09e78.pdf"
+  },
+  {
+   "id": "8b2de48ff4a57628",
+   "baslik": "Burdur Akaryakıt Hizmetleri ve Pazarlama A.Ş. 2 Otopark Görevlisi Alımı",
+   "kurum": "Burdur Akaryakıt Hizmetleri ve Pazarlama A.Ş.",
+   "il": "Burdur",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-20",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/burdur-akaryakit-hizmetleri-ve-pazarlama-a-s-2-otopark-gorevlisi-alimi-2026-12-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/964d8336505d3717.pdf"
   },
   {
    "id": "5a69ac82103a4379",
@@ -1725,6 +2609,69 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "7509283106d8fe74",
+   "baslik": "Kadıköy KASDAŞ A.Ş. 3 Personel Alımı",
+   "kurum": "Kadıköy KASDAŞ A.Ş.",
+   "il": "İstanbul",
+   "kadro": 3,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-20",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kadikoy-kasdas-a-s-3-personel-alimi-2026-12-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/2def1b6958a56602.pdf"
+  },
+  {
+   "id": "45c29ce3d54f5600",
+   "baslik": "Kınyaybel İnşaat San.VeTemizlik Hizmetleri Tic.Şti.",
+   "kurum": "Kınyaybel İnşaat San.VeTemizlik Hizmetleri Tic.Şti.",
+   "il": "İzmir",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-20",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "BEDEN İŞÇİSİ",
+    "acikIs": 5,
+    "basvuruSon": "2026-12-17",
+    "deneyim": "başvuru tarihleri: 17.12.2026"
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "9d4b6d3e45030e07",
    "baslik": "Tarım ve Orman Bakanlığı 11 Destek Personeli Alımı",
    "kurum": "T.C. Tarım ve Orman Bakanlığı",
@@ -1755,9 +2702,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "aefbaaaa39a2c1ec",
@@ -1788,16 +2733,47 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-14",
-   "belge": "https://kariyerkapisi.gov.tr/Ups/Evraklar/tob111226-nitelik.pdf",
-   "minPuan": 50.0
+   "lisansUnvani": true
   },
   {
-   "id": "2573bcf6d3524c59",
-   "baslik": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
-   "kurum": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+   "id": "13830d4e466ee80f",
+   "baslik": "Türkiye Belediyeler Birliği 1 Proje Finans Uzmanı Alımı",
+   "kurum": "Türkiye Belediyeler Birliği",
    "il": "Ankara",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-20",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/turkiye-belediyeler-birligi-1-proje-finans-uzmani-alimi-2026-12-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/f591f2b4ba99d57c.pdf"
+  },
+  {
+   "id": "f56a6f5d5aad7293",
+   "baslik": "Yalova Subel Personel Limited Şirketi 20.12.2026",
+   "kurum": "Yalova Subel Personel Limited Şirketi 20.12.2026",
+   "il": "Yalova",
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
@@ -1810,7 +2786,34 @@
    "destek": false,
    "son": "2026-12-20",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+   "link": "https://www.iskur.gov.tr/medya/dgxfi3pj/yalova-subel-personel-limited-şirketi-20122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "c2e9fb7f49df1a17",
+   "baslik": "ADANA YÜREĞİR SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "kurum": "ADANA YÜREĞİR SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
+   "il": "Adana",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/ifahd3ut/yuereğir-sosyal-yardimlaşma-ve-dayanişma-vakfi-başkanliği.pdf",
    "kaynak": "İŞKUR",
    "digerKaynaklar": [],
    "iptal": false,
@@ -1820,9 +2823,14 @@
    "meslekUnvani": false,
    "lisansUnvani": false,
    "form": {
-    "meslek": "Proje Finans Uzmanı (İşçi) Açık İş Sayısı: | (bir)",
-    "basvuruSon": "2026-12-11",
-    "deneyim": "en az 5 yıl"
+    "meslek": "Temizlik Görevlisi / 9112.06 | Açık İş Sayısı: 3 (2 Erkek, 1 Kadın",
+    "acikIs": 3,
+    "basvuruSon": "2026-12-21",
+    "yasAralik": [
+     25,
+     50
+    ],
+    "deneyim": "başvuru tarihleri:17/12/2026-2"
    },
    "formKaynak": "ocr"
   },
@@ -1862,6 +2870,132 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "a82e7c7aa4d29887",
+   "baslik": "Denizli PERAŞ 3 Personel Alımı",
+   "kurum": "Denizli PERAŞ",
+   "il": "Denizli",
+   "kadro": 3,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/denizli-peras-3-personel-alimi-2026-12-21",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/5d7f9599d7915c59.pdf"
+  },
+  {
+   "id": "b9557efe0a862635",
+   "baslik": "Göynücek SYDV 6 Temizlik ve Bakım Personeli Alımı",
+   "kurum": "Göynücek SYDV",
+   "il": "Amasya",
+   "kadro": 6,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/goynucek-sydv-6-temizlik-ve-bakim-personeli-alimi-2026-12-21",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/20ac1d832b3655a5.pdf"
+  },
+  {
+   "id": "ef8b85996856a137",
+   "baslik": "Konya Seydişehir Sosyal Yardımlaşma ve Dayanışma Vakfı",
+   "kurum": "Konya Seydişehir Sosyal Yardımlaşma ve Dayanışma Vakfı",
+   "il": "Konya",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/4t0ljktn/tarama20261217_080242.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "form": {
+    "meslek": "Vefa( Yaşlı Evde Bakım) Projesi Temizlik Görevlisi | AçıkİŞSayısı?.,,,,,,,|,*(£(£(«c«c«c«c",
+    "basvuruSon": "2026-12-16",
+    "ogrenimKesin": true,
+    "ogrenimForm": "lise",
+    "yasAralik": [
+     21,
+     49
+    ],
+    "deneyim": "2 a;"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "63452e28414f754b",
+   "baslik": "Mihalıççık SYDV 1 Yolcu Taşıma Şoförü Alımı",
+   "kurum": "Mihalıççık SYDV",
+   "il": "Eskişehir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/mihaliccik-sydv-1-yolcu-tasima-soforu-alimi-2026-12-21",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-17",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/4a9e515cf9d9e6ff.pdf"
+  },
+  {
    "id": "7f891e4bf62715aa",
    "baslik": "Rekabet Kurumu 55 Rekabet Uzman Yardımcısı Alımı",
    "kurum": "Rekabet Kurumu Başkanlığı",
@@ -1871,13 +3005,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P19, P24, P26, P27 ve diğer puan türleri",
-   "kpss": [
-    "P19",
-    "P24",
-    "P26",
-    "P27"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -1898,8 +3027,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-07"
+   "lisansUnvani": true
+  },
+  {
+   "id": "dad4a0b30f577bb1",
+   "baslik": "Sarıcakaya SYDV 1 Yolcu Taşıma Şoförü Alımı",
+   "kurum": "Sarıcakaya SYDV",
+   "il": "Eskişehir",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-21",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/saricakaya-sydv-1-yolcu-tasima-soforu-alimi-2026-12-21",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/882d34c878cb9594.pdf"
   },
   {
    "id": "17ad31f018cef21e",
@@ -1933,9 +3090,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-11-20",
-   "belge": "https://www.ssb.gov.tr/storage/img/proje-bazli-sozlesmeli-personel-alimi-giris-sinavi-ilan-metni.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "e185f5cc8e4eb80c",
@@ -1949,10 +3104,8 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -1973,10 +3126,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-04",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/043cafb71430e6c6.pdf",
-   "minPuan": 60.0
+   "lisansUnvani": false
   },
   {
    "id": "54df81831ba48fc4",
@@ -1989,10 +3139,8 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "P93",
-   "kpss": [
-    "P93"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": null,
@@ -2008,16 +3156,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-15",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1230e1c353a06b2a.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "e581ec6fbd82875d",
-   "baslik": "İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş.",
-   "kurum": "İstanbul Halk Ekmek Un ve Unlu Maddeler Gıda San. Tic. A.Ş.",
+   "id": "5a9019eead8f68e3",
+   "baslik": "İstanbul Halk Ekmek A.Ş. 5 Personel Alımı",
+   "kurum": "İstanbul Halk Ekmek A.Ş.",
    "il": "İstanbul",
-   "kadro": null,
+   "kadro": 5,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -2029,8 +3175,42 @@
    "destek": false,
    "son": "2026-12-21",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/tagnwznk/istanbul-halk-ekmek-kurum-dışı-kamu-işçi-alım-ilan-formu-hk_ek_98349756.pdf",
-   "kaynak": "İŞKUR",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/istanbul-halk-ekmek-a-s-5-personel-alimi-2026-12-21",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/tagnwznk/istanbul-halk-ekmek-kurum-dışı-kamu-işçi-alım-ilan-formu-hk_ek_98349756.pdf"
+    }
+   ],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/3eb2d65bdb51d91f.pdf"
+  },
+  {
+   "id": "7c187f5b15d81fab",
+   "baslik": "Akkışla SYDV 7 Temizlik Görevlisi Alımı",
+   "kurum": "Akkışla SYDV",
+   "il": "Kayseri",
+   "kadro": 7,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-22",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/akkisla-sydv-7-temizlik-gorevlisi-alimi-2026-12-22",
+   "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
@@ -2038,13 +3218,8 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Ücret ve Yan Haklar Uzmanı",
-    "basvuruSon": "2026-12-14",
-    "ehliyet": "B",
-    "deneyim": "3 yıl"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1bd91d6078fb97c8.pdf"
   },
   {
    "id": "b19cd2e5c8573ee1",
@@ -2097,10 +3272,8 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -2121,9 +3294,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "84f7685ecb2c3c6c",
+   "baslik": "Boztepe SYDV 7 Temizlik Görevlisi Alımı",
+   "kurum": "Boztepe SYDV",
+   "il": "Kırşehir",
+   "kadro": 7,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-22",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/boztepe-sydv-7-temizlik-gorevlisi-alimi-2026-12-22",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-08",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/5852409eb51e3683.pdf"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/7c853caee2f161ef.pdf"
   },
   {
    "id": "abeddcd99d388539",
@@ -2172,10 +3372,8 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -2196,17 +3394,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-08",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/96d87bf1386ba343.pdf",
-   "minPuan": 60.0
+   "lisansUnvani": false
   },
   {
-   "id": "02c5a58665c7075a",
-   "baslik": "Uzundere Belediyesi Personel Limited Şirketi (Berber)",
-   "kurum": "Uzundere Belediyesi Personel Limited Şirketi",
+   "id": "7b334b5d316dc742",
+   "baslik": "Uzundere Belediyesi Personel Ltd. Şti. 1 Berber (Kuaför) Alımı",
+   "kurum": "Uzundere Belediyesi Personel Ltd. Şti.",
    "il": "Erzurum",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -2218,22 +3413,22 @@
    "destek": false,
    "son": "2026-12-22",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/auddxq1z/uzundere-bel.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/uzundere-belediyesi-personel-ltd-sti-1-berber-kuafor-alimi-2026-12-22",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/auddxq1z/uzundere-bel.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": true,
    "lisansUnvani": false,
-   "form": {
-    "meslek": "Berber (Kuaför Açık İŞSaYıs:1,*(«(«(«(««eeen0000",
-    "basvuruSon": "2026-12-15",
-    "ehliyet": true,
-    "deneyim": "yok"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-15",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/d6d3aac104dc30b2.pdf"
   },
   {
    "id": "746a181d2ee02133",
@@ -2271,9 +3466,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "4442d00b384c6a57",
+   "baslik": "Dulkadiroğlu SYDV 1 VEFA Temizlik Personeli Alımı",
+   "kurum": "Dulkadiroğlu SYDV",
+   "il": "Kahramanmaraş",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-23",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/dulkadiroglu-sydv-1-vefa-temizlik-personeli-alimi-2026-12-23",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-05",
-   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/86163696a2d04875.pdf"
   },
   {
    "id": "02c532020b333c12",
@@ -2312,9 +3534,38 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-09",
-   "belge": "https://www.iskur.gov.tr/medya/u4mgbezk/kueltuer-ve-turizm-bakanl%C4%B1%C4%9F%C4%B1-kueltuer-ve-turizm-uzman-yard%C4%B1mc%C4%B1l%C4%B1%C4%9F%C4%B1-s%C4%B1nav-ilan%C4%B1-23122026.pdf"
+   "lisansUnvani": true
+  },
+  {
+   "id": "564c80e114482f71",
+   "baslik": "TİKA 20 Sözleşmeli Alan Uzmanı Alımı",
+   "kurum": "TİKA",
+   "il": "Ankara",
+   "kadro": 20,
+   "ogrenimMetin": "Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": "sozlesmeli",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-23",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/tika-20-sozlesmeli-alan-uzmani-alimi-2026-12-23",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/3a4de7c56bac2cd3.pdf"
   },
   {
    "id": "c0b3f9b17c9eeb7f",
@@ -2348,28 +3599,24 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "e2e6fa034b7dd654",
-   "baslik": "Ula Belediye Başkanlığı 4 Zabıta Memuru Alımı",
-   "kurum": "ULA BELEDİYE BAŞKANLIĞI",
-   "il": "Muğla",
-   "kadro": 4,
-   "ogrenimMetin": "Ön Lisans",
-   "ogrenim": [
-    "onlisans"
-   ],
-   "kpssMetin": "P93",
-   "kpss": [
-    "P93"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "",
-   "tur": "memur",
-   "masa": true,
+   "id": "1e992e74cd350ae0",
+   "baslik": "Afyonkarahisar Kırka Birlik Turz. Taş. Nak. Gıda Tarım Ltd.Şti. 23.12.2026",
+   "kurum": "Afyonkarahisar Kırka Birlik Turz. Taş. Nak. Gıda Tarım Ltd.Şti. 23.12.2026",
+   "il": "Afyonkarahisar",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": false,
    "destek": false,
-   "son": "2026-12-23",
+   "son": "2026-12-24",
    "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/ula-belediye-baskanligi-4-zabita-memuru-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
+   "link": "https://www.iskur.gov.tr/medya/v5unpjq5/afyonkarahisar-kırka-birlik-turz-taş-nak-gıda-tarım-ltdşti-23122026.pdf",
+   "kaynak": "İŞKUR",
    "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
@@ -2377,9 +3624,16 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-21",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/32a73b660774ff6b.pdf",
-   "minPuan": 70.0
+   "form": {
+    "meslek": "BEDEN İŞÇİSİ GENEL, | Açık İş Sayısı:1",
+    "acikIs": 1,
+    "basvuruSon": "2026-12-14",
+    "ogrenimKesin": true,
+    "ogrenimForm": "ilkokul",
+    "ehliyet": true,
+    "deneyim": "yok"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "36d67787af31a4d2",
@@ -2389,7 +3643,7 @@
    "kadro": null,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
@@ -2406,9 +3660,67 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "9f8442c1b53f7470",
+   "baslik": "Bolu Yeniçağa SYDV 24.12.2026",
+   "kurum": "Bolu Yeniçağa SYDV 24.12.2026",
+   "il": "Bolu",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "Şartsız",
+   "kpss": [],
+   "kpssSartsiz": true,
+   "kadroTuru": "İşçi",
+   "tur": "isci",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-24",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/ngvbse3t/bolu-yeniçağa-sydv-24122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-10",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/146cdf5b4efe0701.pdf"
+   "form": {
+    "basvuruSon": "2026-12-15"
+   },
+   "formKaynak": "ocr"
+  },
+  {
+   "id": "16f0abcf1026b899",
+   "baslik": "Orta SYDV 2 Temizlik Personeli Alımı",
+   "kurum": "Orta SYDV",
+   "il": "Çankırı",
+   "kadro": 2,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-24",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/orta-sydv-2-temizlik-personeli-alimi-2026-12-24",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/9dca0988f969b396.pdf"
   },
   {
    "id": "24b83b7bb58ed01f",
@@ -2439,31 +3751,26 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-17"
+   "lisansUnvani": false
   },
   {
-   "id": "910eaea993e1ff1b",
-   "baslik": "Akseki Belediye Başkanlığı 1 Memur Alımı",
-   "kurum": "AKSEKİ BELEDİYE BAŞKANLIĞI",
-   "il": "Türkiye Geneli",
+   "id": "14e167dffd62cfc0",
+   "baslik": "Aksu SYDV 1 Temizlik Görevlisi Alımı",
+   "kurum": "Aksu SYDV",
+   "il": "Isparta",
    "kadro": 1,
-   "ogrenimMetin": "Lisans",
-   "ogrenim": [
-    "lisans"
-   ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
-   "tur": "memur",
-   "masa": true,
+   "tur": null,
+   "masa": false,
    "destek": false,
    "son": "2026-12-25",
    "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/akseki-belediye-baskanligi-1-memur-alimi-2026",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/aksu-sydv-1-temizlik-gorevlisi-alimi-2026-12-25",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
@@ -2472,47 +3779,41 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-21",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/5ef6123017099e1b.pdf",
-   "minPuan": 75.0
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/540bbcdbff1775ee.pdf"
   },
   {
-   "id": "28f9ee5b499c6c95",
-   "baslik": "Antalya Akseki Belediyesi Mühendis Alımı",
-   "kurum": "Antalya Akseki Belediye Başkanlığı",
+   "id": "ab585ff77dc9c319",
+   "baslik": "Antalya Akseki Belediyesi Memur Alım İlanı 25.12.2026",
+   "kurum": "Antalya Akseki Belediyesi Memur Alım İlanı 25.12.2026",
    "il": "Antalya",
-   "kadro": 1,
-   "ogrenimMetin": "Lisans",
-   "ogrenim": [
-    "lisans"
-   ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
-   "masa": null,
+   "masa": true,
    "destek": false,
    "son": "2026-12-25",
    "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/antalya-akseki-belediyesi-1-muhendis-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [
-    {
-     "kaynak": "İŞKUR",
-     "link": "https://www.iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-alım-ilanı-25122026.pdf"
-    }
-   ],
+   "link": "https://www.iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-alım-ilanı-25122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-21",
-   "belge": "https://kurumilan.com/ilan-pdf/akseki-belediye-baskanligi-1-memur-alacak-43560.pdf"
+   "lisansUnvani": false,
+   "form": {
+    "basvuruSon": "2027-01-25",
+    "basvuruBas": "2027-01-11",
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
   },
   {
    "id": "84ac5af377d34211",
@@ -2546,6 +3847,39 @@
     "ehliyet": true
    },
    "formKaynak": "pdf"
+  },
+  {
+   "id": "a634861b853b5480",
+   "baslik": "Esenyurt SYDV 1 Büro Görevlisi Alımı",
+   "kurum": "Esenyurt SYDV",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-25",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/esenyurt-sydv-1-buro-gorevlisi-alimi-2026-12-25",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1a5d4e2f2a04c067.pdf"
   },
   {
    "id": "a95a1ed364aff771",
@@ -2608,43 +3942,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-11",
-   "belge": "https://pdb.marmara.edu.tr/dosya/pdb/4%20B/20261211-4-15.pdf"
-  },
-  {
-   "id": "503f9eead0482e73",
-   "baslik": "Mudurnu Belediye Başkanlığı 1 Sözleşmeli Personel Alımı",
-   "kurum": "MUDURNU BELEDİYE BAŞKANLIĞI",
-   "il": "Türkiye Geneli",
-   "kadro": 1,
-   "ogrenimMetin": "Lisans",
-   "ogrenim": [
-    "lisans"
-   ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "",
-   "tur": "sozlesmeli",
-   "masa": true,
-   "destek": false,
-   "son": "2026-12-25",
-   "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/mudurnu-belediye-baskanligi-1-sozlesmeli-personel-alimi-2026",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/7c62e2ccae3e03d2.pdf",
-   "minPuan": 75.0
+   "lisansUnvani": false
   },
   {
    "id": "4433ac793a36a660",
@@ -2680,20 +3978,22 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-14",
-   "belge": "https://www.iskur.gov.tr/medya/400d0taa/cumhurba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-siber-guevenlik-ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1-soezle%C5%9Fmeli-personel-al%C4%B1m-ilan%C4%B1-25122026.pdf"
+   "lisansUnvani": true
   },
   {
-   "id": "db7fa82f10d21fc7",
-   "baslik": "Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "kurum": "Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "il": "Ankara",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "",
-   "kpss": [],
+   "id": "981b89956bffbc22",
+   "baslik": "Türkiye Su Enstitüsü Başkanlığı 1 Sözleşmeli Bilgisayar Mühendisi Alımı",
+   "kurum": "Türkiye Su Enstitüsü Başkanlığı",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "sozlesmeli",
@@ -2701,9 +4001,13 @@
    "destek": false,
    "son": "2026-12-25",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
-   "kaynak": "İŞKUR",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/turkiye-su-enstitusu-baskanligi-1-sozlesmeli-bilgisayar-muhendisi-alimi-2026-12-25",
+   "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf"
+    },
     {
      "kaynak": "Kariyer Kapısı",
      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e"
@@ -2714,7 +4018,9 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": true,
+   "bas": "2012-11-26",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/42f021b62d276898.pdf"
   },
   {
    "id": "ec5fa1a3312940e6",
@@ -2748,9 +4054,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.iskur.gov.tr/medya/1iqlfebp/sydv.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "b0affac2dc67712f",
@@ -2786,6 +4090,33 @@
    "formKaynak": "pdf"
   },
   {
+   "id": "46da8e7b8c4c551f",
+   "baslik": "Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı 27.12.2026",
+   "kurum": "Doğa ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı 27.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "sozlesmeli",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-27",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
    "id": "f240fd2f7d07fea2",
    "baslik": "Atatürk Üniversitesi 5 Sözleşmeli Personel Alımı",
    "kurum": "ATATÜRK ÜNİVERSİTESİ",
@@ -2796,10 +4127,8 @@
     "ortaogretim",
     "lisans"
    ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -2820,10 +4149,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/2479fa7336758c29.pdf",
-   "minPuan": 60.0
+   "lisansUnvani": false
   },
   {
    "id": "df65a261c1870ec6",
@@ -2835,10 +4161,8 @@
    "ogrenim": [
     "ortaogretim"
    ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -2859,10 +4183,39 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "2e070f44dc9cc26f",
+   "baslik": "Diyanet İşleri Başkanlığı Muhasebeci Alım İlanı 28.12.2026",
+   "kurum": "Diyanet İşleri Başkanlığı Muhasebeci Alım İlanı 28.12.2026",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-28",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/t52hslta/diyanet-işleri-başkanlığı-muhasebeci-alım-ilanı-28122026.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
    "lisansUnvani": false,
-   "bas": "2026-12-10",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/279ffe0bf0f5f273.pdf",
-   "minPuan": 70.0
+   "form": {
+    "basvuruSon": "2026-12-28",
+    "basvuruBas": "2026-12-18"
+   },
+   "formKaynak": "ocr"
   },
   {
    "id": "c3b48594efa81b62",
@@ -2896,8 +4249,7 @@
    "askeri": true,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14"
+   "lisansUnvani": false
   },
   {
    "id": "8996ab2b5f6bc24d",
@@ -2937,16 +4289,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.iskur.gov.tr/medya/wfbjq1z0/orman-genel-mueduerlue%C4%9Fue-soezle%C5%9Fmeli-koruma-ve-guevenlik-goerevlisi-al%C4%B1m-ilan%C4%B1-28122026.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "e1aa3a4dd499fc70",
-   "baslik": "Türkiye Ulusal Gözlemevleri (İnşaat Mühendisi)",
+   "id": "204d112ad0524ba6",
+   "baslik": "Türkiye Ulusal Gözlemevleri 1 İnşaat Mühendisi Alımı",
    "kurum": "Türkiye Ulusal Gözlemevleri",
    "il": "Erzurum",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -2958,21 +4308,22 @@
    "destek": false,
    "son": "2026-12-28",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/turkiye-ulusal-gozlemevleri-1-insaat-muhendisi-alimi-2026-12-28",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/pompvn2p/goezlemevi.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": true,
-   "form": {
-    "meslek": "İnşaat Mühendisi || | o o | Açık Pozisyon Sayısı: | Kişi",
-    "ogrenimForm": "lisans",
-    "ehliyet": "B"
-   },
-   "formKaynak": "ocr"
+   "bas": "2026-12-11",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/bc849df0579673be.pdf"
   },
   {
    "id": "5f398777f9b7ac2d",
@@ -3003,10 +4354,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-21",
-   "belge": "https://www.iskur.gov.tr/medya/gviluesy/istanbul-bueyuek%C5%9Fehir-belediyesi-iski-genel-mueduerlue%C4%9Fue-muefetti%C5%9F-yard%C4%B1mc%C4%B1s%C4%B1-s%C4%B1nav-ilan%C4%B1-28122026.pdf",
-   "minPuan": 70.0
+   "lisansUnvani": true
   },
   {
    "id": "a952bdbade82e677",
@@ -3073,9 +4421,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-15",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1535a2f6dc8e7153.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "85eb3ea39ebc7b6c",
@@ -3155,9 +4501,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-14",
-   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "d5dc391157546500",
@@ -3169,10 +4513,8 @@
    "ogrenim": [
     "ortaogretim"
    ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -3193,9 +4535,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "96f4eb3336275766",
+   "baslik": "Osmaneli SYDV 1 Temizlik Görevlisi Alımı",
+   "kurum": "Osmaneli SYDV",
+   "il": "Bilecik",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2026-12-29",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/osmaneli-sydv-1-temizlik-gorevlisi-alimi-2026-12-29",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-12-15",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/91bf7414c29ca789.pdf"
+   "bas": "2026-12-16",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/94dc9e04d2dc1cc5.pdf"
   },
   {
    "id": "39f0b6d0b2d1d9f0",
@@ -3226,10 +4595,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-01",
-   "belge": "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/personel-genel-mud/2027_kaymakam/kaymakam_2027.pdf",
-   "minPuan": 70.0
+   "lisansUnvani": false
   },
   {
    "id": "da8bd0b131d6288f",
@@ -3241,10 +4607,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
@@ -3265,9 +4629,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-15",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/39f1d50a0ebfaf34.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "778316fd4fa3b825",
@@ -3280,7 +4642,7 @@
     "onlisans",
     "lisans"
    ],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
@@ -3302,9 +4664,36 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
+   "lisansUnvani": false
+  },
+  {
+   "id": "02deb021afd022ec",
+   "baslik": "İSBAK 1 Tekniker / Teknisyen Alımı",
+   "kurum": "İSBAK",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": true,
+   "destek": false,
+   "son": "2026-12-30",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/isbak-1-tekniker-teknisyen-alimi-2026-12-30",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
    "lisansUnvani": false,
-   "bas": "2026-12-16",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/1fee981f0a11b154.pdf"
+   "bas": "2012-10-20",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/841d9583356dadf8.pdf"
   },
   {
    "id": "c48421ccde6a2866",
@@ -3372,16 +4761,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-01",
-   "belge": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "81be4d9b09afd74c",
-   "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026",
-   "kurum": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ ULAŞIM A.Ş. 31.12.2026",
+   "id": "dfeec3e1a7cd0456",
+   "baslik": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş. 4 Personel Alımı",
+   "kurum": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş.",
    "il": "Denizli",
-   "kadro": null,
+   "kadro": 4,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -3393,15 +4780,22 @@
    "destek": false,
    "son": "2026-12-31",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuekşehir-belediyesi-ulaşim-aş-31122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/denizli-buyuksehir-belediyesi-ulasim-a-s-4-personel-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuekşehir-belediyesi-ulaşim-aş-31122026.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": false,
+   "bas": "2012-11-26",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/2b4105f6b72d994f.pdf"
   },
   {
    "id": "9bea7311a90e9a89",
@@ -3471,6 +4865,37 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "3d226ca832cd737c",
+   "baslik": "Esenyurt SYDV 1 ADEM 2 Projesi Eğiticisi Alımı",
+   "kurum": "Esenyurt SYDV",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "P3",
+   "ogrenim": [],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/esenyurt-sydv-1-adem-2-projesi-egiticisi-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/398cade8720335dc.pdf"
+  },
+  {
    "id": "f6414bd3ffb9a541",
    "baslik": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
    "kurum": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı",
@@ -3496,6 +4921,64 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "0a4b0bb8ec8eafe7",
+   "baslik": "Esker A.Ş. 5 Tecrübeli Dikiş Personeli Alımı",
+   "kurum": "Esker A.Ş.",
+   "il": "Erzurum",
+   "kadro": 5,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/esker-a-s-5-tecrubeli-dikis-personeli-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-10",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/0b8210c9392f1c94.pdf"
+  },
+  {
+   "id": "25380bab7043b9f5",
+   "baslik": "KAY-TUR Kayseri Turizm Eğitim Kültür A.Ş. 10 Komi Alımı",
+   "kurum": "KAY-TUR Kayseri Turizm Eğitim Kültür A.Ş.",
+   "il": "Kayseri",
+   "kadro": 10,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2026-12-31",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kay-tur-kayseri-turizm-egitim-kultur-a-s-10-komi-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-08",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/59e178b5ea17f397.pdf"
   },
   {
    "id": "5d348fa944d70bb4",
@@ -3530,25 +5013,33 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "e08cccb16e59e4e3",
-   "baslik": "Nükleer Düzenleme Kurumu Personel Alımı Sınav İlanı 31.12.2026",
-   "kurum": "Nükleer Düzenleme Kurumu Personel Alımı Sınav İlanı 31.12.2026",
+   "id": "a5bc0bca36bd987f",
+   "baslik": "Nükleer Düzenleme Kurumu 7 Veri Hazırlama ve Kontrol İşletmeni Alımı",
+   "kurum": "Nükleer Düzenleme Kurumu",
    "il": "Ankara",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "",
-   "kpss": [],
+   "kadro": 7,
+   "ogrenimMetin": "Lisans",
+   "ogrenim": [
+    "lisans"
+   ],
+   "kpssMetin": "P3",
+   "kpss": [
+    "P3"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
-   "masa": null,
+   "masa": true,
    "destek": false,
    "son": "2026-12-31",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/munnkkim/nuekleer-duezenleme-kurumu-personel-alımı-sınav-ilanı-31122026.pdf",
-   "kaynak": "İŞKUR",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/nukleer-duzenleme-kurumu-7-veri-hazirlama-ve-kontrol-isletmeni-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/munnkkim/nuekleer-duezenleme-kurumu-personel-alımı-sınav-ilanı-31122026.pdf"
+    },
     {
      "kaynak": "Kariyer Kapısı",
      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164"
@@ -3560,10 +5051,8 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "ehliyet": true
-   },
-   "formKaynak": "pdf"
+   "bas": "2026-12-21",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/e7faf619b0f7165d.pdf"
   },
   {
    "id": "dafd0797c5eb6b7d",
@@ -3602,15 +5091,13 @@
    "formKaynak": "ocr"
   },
   {
-   "id": "a5e545957af13592",
-   "baslik": "ROKETSAN İtfaiye Eri Alımı",
-   "kurum": "ROKETSAN",
-   "il": "Ankara, Kırıkkale",
-   "kadro": null,
-   "ogrenimMetin": "Ön Lisans",
-   "ogrenim": [
-    "onlisans"
-   ],
+   "id": "ace94dec04aeb9d9",
+   "baslik": "Palandöken Yatırım A.Ş. 1 Parke Taşı Makine Operatörü Alımı",
+   "kurum": "Palandöken Yatırım A.Ş.",
+   "il": "Erzurum",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
    "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
@@ -3620,16 +5107,17 @@
    "destek": false,
    "son": "2026-12-31",
    "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/roketsan-itfaiye-eri-alimi-basvuru-sartlari",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/palandoken-yatirim-a-s-1-parke-tasi-makine-operatoru-alimi-2026-12-31",
    "kaynak": "kamuilantakvimi.com",
    "digerKaynaklar": [],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
-   "meslekUnvani": true,
+   "meslekUnvani": false,
    "lisansUnvani": false,
-   "bas": "2026-10-21"
+   "bas": "2026-12-04",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/524bf09a9081aea5.pdf"
   },
   {
    "id": "0d28085ba4d2de64",
@@ -3641,11 +5129,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P48 / P4",
-   "kpss": [
-    "P4",
-    "P48"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": null,
@@ -3661,9 +5146,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-21",
-   "belge": "https://dosyamerkez.saglik.gov.tr/Eklenti/56948/0/mufettisyardimcisialimilanipdf.pdf"
+   "lisansUnvani": true
   },
   {
    "id": "cc8e5fd4f4b47b8c",
@@ -3675,7 +5158,7 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpssMetin": "",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
@@ -3697,9 +5180,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": true,
-   "bas": "2026-12-21",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/b3b6ccc07978fa03.pdf"
+   "lisansUnvani": true
   },
   {
    "id": "5562b0b5419c6100",
@@ -3728,18 +5209,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-11-23"
+   "lisansUnvani": false
   },
   {
-   "id": "0a4c812f4c1ca052",
-   "baslik": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcılığı Sınav İlanı 31.12.2026",
-   "kurum": "Tarım ve Orman Bakanlığı Tarım ve Orman Uzman Yardımcılığı Sınav İlanı 31.12.2026",
+   "id": "168db1f11122a823",
+   "baslik": "Tarım ve Orman Bakanlığı 24 Tarım ve Orman Uzman Yardımcısı Alımı",
+   "kurum": "Tarım ve Orman Bakanlığı",
    "il": "Ankara",
-   "kadro": null,
+   "kadro": 24,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "",
+   "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
@@ -3748,15 +5228,22 @@
    "destek": false,
    "son": "2026-12-31",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/tarim-ve-orman-bakanligi-24-tarim-ve-orman-uzman-yardimcisi-alimi-2026-12-31",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": true,
+   "bas": "2026-12-14",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/e94f2e5ca23417cf.pdf"
   },
   {
    "id": "245bcccfb1022ad7",
@@ -3773,7 +5260,7 @@
     "P3"
    ],
    "kpssSartsiz": false,
-   "kadroTuru": "",
+   "kadroTuru": "Memur",
    "tur": "sozlesmeli",
    "masa": null,
    "destek": false,
@@ -3781,7 +5268,12 @@
    "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/saglik-bakanligi-9-sozlesmeli-bilisim-personeli-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/2kseottt/sağlık-bakanlığı-soezleşmeli-bilişim-personeli-alım-ilanı-04012027.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
@@ -3823,39 +5315,6 @@
     "ehliyet": true
    },
    "formKaynak": "pdf"
-  },
-  {
-   "id": "74eeb6e07e132abc",
-   "baslik": "Gündoğmuş Belediye Başkanlığı 4 Memur Alımı",
-   "kurum": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
-   "il": "Antalya",
-   "kadro": 4,
-   "ogrenimMetin": "Lisans",
-   "ogrenim": [
-    "lisans"
-   ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
-   "kpssSartsiz": false,
-   "kadroTuru": "",
-   "tur": "memur",
-   "masa": true,
-   "destek": false,
-   "son": "2027-01-05",
-   "yayin": "",
-   "link": "https://www.kamuilantakvimi.com/ilanlar/gundogmus-belediye-baskanligi-4-memur-alimi-2027",
-   "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-21",
-   "belge": "https://www.iskur.gov.tr/medya/mldd3swk/antalya-guendo%C4%9Fmu%C5%9F-belediyesi-memur-al%C4%B1m-ilan%C4%B1-05012027.pdf"
   },
   {
    "id": "7c60593a68ad0117",
@@ -3927,9 +5386,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2027-01-04",
-   "belge": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "fbe3f837eab257be",
@@ -3941,10 +5398,8 @@
    "ogrenim": [
     "ortaogretim"
    ],
-   "kpssMetin": "P94",
-   "kpss": [
-    "P94"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "",
    "tur": "memur",
@@ -3960,8 +5415,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2027-01-06"
+   "lisansUnvani": false
   },
   {
    "id": "4d4616e73043c18d",
@@ -4030,15 +5484,17 @@
    "formKaynak": "pdf"
   },
   {
-   "id": "cb92b0d9e5f6b3f3",
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcılığı Sınav İlanı 08.01.2027",
-   "kurum": "TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcılığı Sınav İlanı 08.01.2027",
+   "id": "12feee15326fc020",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü 3 Müfettiş Yardımcısı Alımı",
+   "kurum": "TCDD İşletmesi Genel Müdürlüğü",
    "il": "Ankara",
-   "kadro": null,
-   "ogrenimMetin": "",
+   "kadro": 3,
+   "ogrenimMetin": "P48",
    "ogrenim": [],
-   "kpssMetin": "",
-   "kpss": [],
+   "kpssMetin": "P48",
+   "kpss": [
+    "P48"
+   ],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -4046,20 +5502,22 @@
    "destek": false,
    "son": "2027-01-08",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/5bnj0oqi/tcdd-işletmesi-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-08012027.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alimi-2027-01-08",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/5bnj0oqi/tcdd-işletmesi-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-08012027.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": true,
-   "form": {
-    "basvuruSon": "2027-01-24",
-    "basvuruBas": "2027-01-18"
-   },
-   "formKaynak": "pdf"
+   "bas": "2026-12-09",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/e9f0e5f4aa544e80.pdf"
   },
   {
    "id": "b6718c8eaa62dece",
@@ -4071,10 +5529,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P3",
-   "kpss": [
-    "P3"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": true,
    "kadroTuru": "Memur",
    "tur": "isci",
@@ -4099,16 +5555,14 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-25",
-   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/0375da30faf0f27b.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "f9977246dcea60e5",
-   "baslik": "Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş.",
-   "kurum": "Küçükçekmece İnşaat Taah. San. ve Tic. A.Ş.",
+   "id": "e8605a2bf723b6a0",
+   "baslik": "Küçükçekmece İnşaat Taahhüt A.Ş. 1 Kısmi Süreli İşyeri Hekimi Alımı",
+   "kurum": "Küçükçekmece İnşaat Taahhüt A.Ş.",
    "il": "İstanbul",
-   "kadro": null,
+   "kadro": 1,
    "ogrenimMetin": "",
    "ogrenim": [],
    "kpssMetin": "Şartsız",
@@ -4120,23 +5574,22 @@
    "destek": false,
    "son": "2027-01-11",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/0elp2aqe/kurumdışı-işçi-alımı-kueçuekçekmece-inşaat-taah-san-ve-tic-aş-_ek_3879_261209235333_001.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/kucukcekmece-insaat-taahhut-a-s-1-kismi-sureli-isyeri-hekimi-alimi-2027-01-11",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/0elp2aqe/kurumdışı-işçi-alımı-kueçuekçekmece-inşaat-taah-san-ve-tic-aş-_ek_3879_261209235333_001.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "acikIs": 1,
-    "basvuruSon": "2027-01-11",
-    "basvuruBas": "2026-12-11",
-    "ehliyet": true,
-    "emekliOlmayan": true
-   },
-   "formKaynak": "ocr"
+   "lisansUnvani": true,
+   "bas": "2026-12-11",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/da240c5ec1533c38.pdf"
   },
   {
    "id": "4e5c457dee0c456a",
@@ -4167,9 +5620,7 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2027-01-11",
-   "belge": "https://zeytinburnu.istanbul/wp-content/uploads/2026/12/5-Yayimlanan-I%CC%87lan.pdf"
+   "lisansUnvani": false
   },
   {
    "id": "6a319635dd16040f",
@@ -4215,19 +5666,8 @@
    "ogrenim": [
     "lisans"
    ],
-   "kpssMetin": "P12,P14,P19,P24,P29,P34,P39 / P1,P2,P3",
-   "kpss": [
-    "P1",
-    "P12",
-    "P14",
-    "P19",
-    "P2",
-    "P24",
-    "P29",
-    "P3",
-    "P34",
-    "P39"
-   ],
+   "kpssMetin": "",
+   "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
    "tur": "memur",
@@ -4252,19 +5692,46 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2026-12-24",
-   "belge": "https://www.iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalk%C4%B1nma-ajans%C4%B1-personel-al%C4%B1m-ilan%C4%B1-14012027-kastamonu.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "8ae0acd5183e925b",
-   "baslik": "Gelir İdaresi Başkanlığı Devlet Gelir Uzman Yardımcılığı Sınav İlanı 20.01.2027",
-   "kurum": "Gelir İdaresi Başkanlığı Devlet Gelir Uzman Yardımcılığı Sınav İlanı 20.01.2027",
-   "il": "Ankara",
-   "kadro": null,
+   "id": "515063d5b92ef3a7",
+   "baslik": "Boğazkale SYDV 3 Temizlik Görevlisi Alımı",
+   "kurum": "Boğazkale SYDV",
+   "il": "Çorum",
+   "kadro": 3,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "",
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2027-01-15",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/bogazkale-sydv-3-temizlik-gorevlisi-alimi-2027-01-15",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2027-01-01",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/40a3518c59ae4bba.pdf"
+  },
+  {
+   "id": "c288cc5ea3cf85d8",
+   "baslik": "Gelir İdaresi Başkanlığı 40 Devlet Gelir Uzman Yardımcısı Alımı",
+   "kurum": "Gelir İdaresi Başkanlığı",
+   "il": "Ankara",
+   "kadro": 40,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
@@ -4273,15 +5740,22 @@
    "destek": false,
    "son": "2027-01-20",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/23znc1qa/gelir-idaresi-başkanlığı-devlet-gelir-uzman-yadımcılığı-sınav-ilanı-20012027.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alimi-2027-01-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/23znc1qa/gelir-idaresi-başkanlığı-devlet-gelir-uzman-yadımcılığı-sınav-ilanı-20012027.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false
+   "lisansUnvani": true,
+   "bas": "2027-01-13",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/af8488f5bb5aff3b.pdf"
   },
   {
    "id": "5f71eff4dc543bff",
@@ -4312,19 +5786,17 @@
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
-   "lisansUnvani": false,
-   "bas": "2027-01-18",
-   "belge": "https://www.iskur.gov.tr/medya/sysiss4e/k%C4%B1r%C5%9Fehir-mucur-belediyesi-memur-al%C4%B1m-ilan%C4%B1-20012027.pdf"
+   "lisansUnvani": false
   },
   {
-   "id": "c4bbf58a3db90850",
-   "baslik": "İpekyolu Kalkınma Ajansı Personel Alım İlanı 20.01.2027",
-   "kurum": "İpekyolu Kalkınma Ajansı Personel Alım İlanı 20.01.2027",
+   "id": "755200256254e9dc",
+   "baslik": "İpekyolu Kalkınma Ajansı 2 Personel Alımı",
+   "kurum": "İpekyolu Kalkınma Ajansı",
    "il": "Gaziantep",
-   "kadro": null,
+   "kadro": 2,
    "ogrenimMetin": "",
    "ogrenim": [],
-   "kpssMetin": "",
+   "kpssMetin": "KPSS şartı kılavuzda",
    "kpss": [],
    "kpssSartsiz": false,
    "kadroTuru": "Memur",
@@ -4333,20 +5805,51 @@
    "destek": false,
    "son": "2027-01-20",
    "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
+   "link": "https://www.kamuilantakvimi.com/ilanlar/ipekyolu-kalkinma-ajansi-2-personel-alimi-2027-01-20",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [
+    {
+     "kaynak": "İŞKUR",
+     "link": "https://www.iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false,
-   "form": {
-    "basvuruSon": "2027-01-25",
-    "basvuruBas": "2027-01-20"
-   },
-   "formKaynak": "ocr"
+   "bas": "2027-01-06",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/10d4788e4aaca0f8.pdf"
+  },
+  {
+   "id": "687895228405f706",
+   "baslik": "İSBAK 1 Ar-Ge Uzman Yardımcısı Alımı",
+   "kurum": "İSBAK",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2027-01-25",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/isbak-1-ar-ge-uzman-yardimcisi-alimi-2027-01-25",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true,
+   "bas": "2012-11-26",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/dd293fe24766db16.pdf"
   },
   {
    "id": "b7d12a9428fdc63a",
@@ -4379,6 +5882,35 @@
     "deneyim": "yeni mezun / 1 yıl"
    },
    "formKaynak": "ocr"
+  },
+  {
+   "id": "e94b676a27e83e92",
+   "baslik": "İSBAK 1 IT Personeli Alımı",
+   "kurum": "İSBAK",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2027-02-28",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/isbak-1-it-personeli-alimi-2027-02-28",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-03",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/6520a97a03263b27.pdf"
   },
   {
    "id": "a28e55849cef4bb2",
@@ -4415,6 +5947,38 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "c9d959c6e1eea196",
+   "baslik": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınav İlanı 12.03.2027",
+   "kurum": "Hazine ve Maliye Bakanlığı Vergi Müfettiş Yardımcılığı Sınav İlanı 12.03.2027",
+   "il": "Ankara",
+   "kadro": null,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "Memur",
+   "tur": "memur",
+   "masa": null,
+   "destek": false,
+   "son": "2027-03-12",
+   "yayin": "",
+   "link": "https://www.iskur.gov.tr/medya/xhlkn3hr/hazine-ve-maliye-bakanlığı-vergi-muefettiş-yardımcılığı-sınav-ilanı-12032027.pdf",
+   "kaynak": "İŞKUR",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": true,
+   "form": {
+    "ogrenimForm": "lisans",
+    "ehliyet": true
+   },
+   "formKaynak": "pdf"
+  },
+  {
    "id": "610f19e643c660fa",
    "baslik": "Boluyu Seviyorum Personel A.Ş. 18.12.2026",
    "kurum": "Boluyu Seviyorum Personel A.Ş. 18.12.2026",
@@ -4440,6 +6004,35 @@
    "ehliyetGerekli": false,
    "meslekUnvani": false,
    "lisansUnvani": false
+  },
+  {
+   "id": "4e3b99dccd18054d",
+   "baslik": "İSBAK 1 Satın Alma Şefi Alımı",
+   "kurum": "İSBAK",
+   "il": "İstanbul",
+   "kadro": 1,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": null,
+   "destek": false,
+   "son": "2027-05-30",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/isbak-1-satin-alma-sefi-alimi-2027-05-30",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": false,
+   "lisansUnvani": false,
+   "bas": "2026-12-03",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/7460726442829f48.pdf"
   },
   {
    "id": "735516a74ff67b3b",
@@ -4517,6 +6110,35 @@
    "formKaynak": "ocr"
   },
   {
+   "id": "398a4e7eb3c29d89",
+   "baslik": "BELKA A.Ş. 15 Usta Alımı",
+   "kurum": "BELKA A.Ş.",
+   "il": "Ankara",
+   "kadro": 15,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2027-07-23",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/belka-a-s-15-usta-alimi-2027-07-23",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "bas": "2012-07-23",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/2df7dbbcad1ddd4d.pdf"
+  },
+  {
    "id": "2a85b8898433c411",
    "baslik": "ANKARA BELKA A.Ş.",
    "kurum": "ANKARA BELKA A.Ş.",
@@ -4556,6 +6178,35 @@
     "emekliOlmayan": true
    },
    "formKaynak": "ocr"
+  },
+  {
+   "id": "9bd7fb7e08fbd9c3",
+   "baslik": "BELKA A.Ş. 90 Usta Alımı",
+   "kurum": "BELKA A.Ş.",
+   "il": "Ankara",
+   "kadro": 90,
+   "ogrenimMetin": "",
+   "ogrenim": [],
+   "kpssMetin": "KPSS şartı kılavuzda",
+   "kpss": [],
+   "kpssSartsiz": false,
+   "kadroTuru": "",
+   "tur": null,
+   "masa": false,
+   "destek": false,
+   "son": "2027-08-05",
+   "yayin": "",
+   "link": "https://www.kamuilantakvimi.com/ilanlar/belka-a-s-90-usta-alimi-2027-08-05",
+   "kaynak": "kamuilantakvimi.com",
+   "digerKaynaklar": [],
+   "iptal": false,
+   "ozelKota": false,
+   "askeri": false,
+   "ehliyetGerekli": false,
+   "meslekUnvani": true,
+   "lisansUnvani": false,
+   "bas": "2012-08-05",
+   "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/044c1946d5deb231.pdf"
   }
  ]
 }
