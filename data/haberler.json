@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-20T15:18+03:00",
+ "guncelleme": "2026-12-20T22:24+03:00",
  "bugun": "2026-12-20",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 29,
+   "sayi": 23,
    "hata": ""
   },
   {
@@ -39,12 +39,21 @@
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42",
    "tarih": "",
-   "id": "99d9e0ae90470209",
+   "id": "0833cc9402870fe8",
+   "gorulme": "2026-12-20"
+  },
+  {
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
+   "tarih": "",
+   "id": "52cdce74d804ea0a",
    "gorulme": "2026-12-20"
   },
   {
@@ -181,15 +190,6 @@
     "kpssMin": 60.0,
     "ogrenim": "lisans"
    }
-  },
-  {
-   "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
-   "tarih": "2026-12-15",
-   "id": "77ea3b5641e1e6c7",
-   "gorulme": "2026-12-20"
   },
   {
    "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı Yapıyor!",
