@@ -1,7 +1,7 @@
-[haber] Kurum duyuruları: 23
+[haber] Kurum duyuruları: 29
 [haber] kamuilantakvimi.com haberleri: 36
 [haber] isinolsa.com: 10
 [haber] CNN Türk eğitim: 35
 [haber] Hürriyet eğitim: 100
-[detay] 0 sayfa okundu
-[bitti] 41 haber yazıldı.
+[detay] 1 sayfa okundu
+[bitti] 40 haber yazıldı.

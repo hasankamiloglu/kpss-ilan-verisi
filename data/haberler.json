@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-20T00:22+03:00",
+ "guncelleme": "2026-12-20T08:01+03:00",
  "bugun": "2026-12-20",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 23,
+   "sayi": 29,
    "hata": ""
   },
   {
@@ -30,75 +30,72 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
    "tarih": "",
-   "id": "d884f1f1b3e931cf",
+   "id": "802b96b1d4a82409",
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
    "tarih": "",
-   "id": "52cdce74d804ea0a",
+   "id": "99d9e0ae90470209",
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-   "kaynak": "SGK",
-   "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-50-22",
-   "tarih": "",
-   "id": "3f1177bb272ae533",
-   "gorulme": "2026-12-20"
+   "baslik": "8. Dönem PAEM 75 Öğrenci Alımı!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/8-donem-paem-75-ogrenci-alimi-kpss-65-puan-sartlari",
+   "tarih": "2026-12-20",
+   "id": "3284ad942c3e7aab",
+   "gorulme": "2026-12-20",
+   "detay": {
+    "v": 2,
+    "kpssTur": "P3",
+    "kpssMin": 65.0,
+    "ogrenim": "lisans"
+   }
   },
   {
-   "baslik": "Taşeron, Belediye ve KİT İşçilerine Yeni Kadro Teklifi Mecliste",
+   "baslik": "İnönü Üniversitesi 48 Personel Alımı Yapıyor",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/taseron-belediye-ve-kit-iscilerine-yeni-kadro-teklifi-mecliste/",
+   "link": "https://www.isinolsa.com/inonu-universitesi-48-personel-alimi-yapiyor/",
    "tarih": "2026-12-19",
-   "id": "82a60abcb381f7c0",
+   "id": "09fd1d6d883a81d5",
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "Çevre Bakanlığı 28 Personel Alımı Yapacak! KPSS Şartı Olmadan Atama",
+   "baslik": "SGK 55 Memur Alımı Yapacak! KPSS 2026/2 İle",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/cevre-bakanligi-28-personel-alimi-yapacak-kpss-sarti-olmadan-atama/",
+   "link": "https://www.isinolsa.com/sgk-55-memur-alimi-yapacak-kpss-2026-2-ile/",
    "tarih": "2026-12-19",
-   "id": "7100ab9bd5fdef2e",
+   "id": "a61aa590100fceb2",
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "Erciyes Üniversitesi KPSS 2026/2 İle 121 Memur Alımı Yapacak",
+   "baslik": "DSİ 36 Memur ve Hizmetli Alımı Yapacak! KPSS Şartı Yok",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/erciyes-universitesi-kpss-2026-2-ile-121-memur-alimi-yapacak/",
+   "link": "https://www.isinolsa.com/dsi-36-memur-ve-hizmetli-alimi-yapacak-kpss-sarti-yok/",
    "tarih": "2026-12-19",
-   "id": "f59fe96940fc9789",
+   "id": "0ea6f6ae4df13f1e",
    "gorulme": "2026-12-20"
   },
   {
-   "baslik": "Ticaret Bakanlığı KPSS 2026/2 İle 120 Memur Alımı Yapacak!",
+   "baslik": "Eti Maden İşletmeleri KPSS 2026/2 İle 76 Personeli Alacak",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/ticaret-bakanligi-kpss-2026-2-ile-120-memur-alimi-yapacak/",
+   "link": "https://www.isinolsa.com/eti-maden-isletmeleri-kpss-2026-2-ile-76-personeli-alacak/",
    "tarih": "2026-12-19",
-   "id": "b89c68030d83bbf9",
-   "gorulme": "2026-12-20"
-  },
-  {
-   "baslik": "Aile Bakanlığı KPSS siz 55 Memur Alımı Yapacak! 2828 Sayılı Kanun İle",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/aile-bakanligi-kpss-siz-55-memur-alimi-yapacak-2828-sayili-kanun-ile/",
-   "tarih": "2026-12-19",
-   "id": "27082960f55f2e15",
+   "id": "cbeb08e46e641095",
    "gorulme": "2026-12-20"
   },
   {
@@ -184,6 +181,15 @@
     "kpssMin": 60.0,
     "ogrenim": "lisans"
    }
+  },
+  {
+   "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
+   "tarih": "2026-12-15",
+   "id": "77ea3b5641e1e6c7",
+   "gorulme": "2026-12-20"
   },
   {
    "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı Yapıyor!",
@@ -594,19 +600,6 @@
     "kpssTur": "P93",
     "kpssMin": 70.0,
     "ehliyet": "B"
-   }
-  },
-  {
-   "baslik": "Manisa Polisevi 14 Personel Alımı : KPSS Şartsız 7 Kadro!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/manisa-polisevi-14-personel-alimi-2026",
-   "tarih": "2026-12-07",
-   "id": "4430d6cd78b70dc9",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "ogrenim": "lisans"
    }
   }
  ]
