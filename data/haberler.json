@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T03:26+03:00",
+ "guncelleme": "2026-12-21T13:35+03:00",
  "bugun": "2026-12-21",
  "kaynaklar": [
   {
@@ -30,21 +30,48 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
    "tarih": "",
-   "id": "d884f1f1b3e931cf",
+   "id": "802b96b1d4a82409",
    "gorulme": "2026-12-21"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42",
    "tarih": "",
-   "id": "99d9e0ae90470209",
+   "id": "0833cc9402870fe8",
+   "gorulme": "2026-12-21"
+  },
+  {
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
+   "tarih": "",
+   "id": "52cdce74d804ea0a",
+   "gorulme": "2026-12-21"
+  },
+  {
+   "baslik": "DSİ 2. ve KGM 6. Bölge Müdürlüğü İşçi Personel Alımı Yapacak!",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/dsi-2-ve-kgm-6-bolge-mudurlugu-isci-personel-alimi-yapacak/",
+   "tarih": "2026-12-21",
+   "id": "1acad3ecd655e852",
+   "gorulme": "2026-12-21"
+  },
+  {
+   "baslik": "TCDD KPSS’siz 77 İşçi Alımı Başladı! 35 İŞKUR İlanı Açıldı",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tcdd-kpsssiz-77-isci-alimi-basladi-35-iskur-ilani-acildi/",
+   "tarih": "2026-12-21",
+   "id": "4f4426231c2b93bb",
    "gorulme": "2026-12-21"
   },
   {
@@ -102,15 +129,6 @@
    "gorulme": "2026-12-21"
   },
   {
-   "baslik": "TCDD 21 İlde KPSS’siz 77 Daimi İşçi Alacak! İŞKUR Başvuruları Başlıyor",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/tcdd-21-ilde-kpsssiz-77-daimi-isci-alacak-iskur-basvurulari-basliyor/",
-   "tarih": "2026-12-21",
-   "id": "53a5569ce8be1eb3",
-   "gorulme": "2026-12-21"
-  },
-  {
    "baslik": "8. Dönem PAEM 75 Öğrenci Alımı!",
    "kaynak": "kamuilantakvimi.com",
    "tur": "haber",
@@ -124,24 +142,6 @@
     "kpssMin": 65.0,
     "ogrenim": "lisans"
    }
-  },
-  {
-   "baslik": "Kültür Bakanlığı KPSS siz 26 Memur Alımı Yapacak! 2828 Sayılı Kanun İle",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/kultur-bakanligi-kpss-siz-26-memur-alimi-yapacak-2828-sayili-kanun-ile/",
-   "tarih": "2026-12-20",
-   "id": "9e082490ab33a22a",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "KGM 30 Personel Alımı Yapacak! KPSS Yok",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/kgm-30-personel-alimi-yapacak-kpss-yok/",
-   "tarih": "2026-12-20",
-   "id": "852e93af9da0a48a",
-   "gorulme": "2026-12-21"
   },
   {
    "baslik": "Mersin Büyükşehir Belediyesi 40 İtfaiye Eri Alımı Yapacak!",
