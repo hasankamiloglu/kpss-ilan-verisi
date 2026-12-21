@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-21T13:35+03:00",
- "bugun": "2026-12-21",
+ "guncelleme": "2026-12-22T00:05+03:00",
+ "bugun": "2026-12-22",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
@@ -30,103 +30,40 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
    "tarih": "",
-   "id": "802b96b1d4a82409",
-   "gorulme": "2026-12-21"
+   "id": "d884f1f1b3e931cf",
+   "gorulme": "2026-12-22"
   },
   {
-   "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
    "tarih": "",
-   "id": "0833cc9402870fe8",
-   "gorulme": "2026-12-21"
+   "id": "99d9e0ae90470209",
+   "gorulme": "2026-12-22"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-   "kaynak": "SGK",
-   "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
-   "tarih": "",
-   "id": "52cdce74d804ea0a",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "DSİ 2. ve KGM 6. Bölge Müdürlüğü İşçi Personel Alımı Yapacak!",
+   "baslik": "42 Şehir Belediye 1560 Personel Alımı Yapacak! KPSS Şartı Yok",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/dsi-2-ve-kgm-6-bolge-mudurlugu-isci-personel-alimi-yapacak/",
+   "link": "https://www.isinolsa.com/iskur-kamu-isci-alimi-ilanlari/",
    "tarih": "2026-12-21",
-   "id": "1acad3ecd655e852",
-   "gorulme": "2026-12-21"
+   "id": "69dadbab59c71ba6",
+   "gorulme": "2026-12-22"
   },
   {
-   "baslik": "TCDD KPSS’siz 77 İşçi Alımı Başladı! 35 İŞKUR İlanı Açıldı",
+   "baslik": "EÜAŞ KPSS 2026/2 İle 10 İlde 33 KİT Personeli Alacak",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/tcdd-kpsssiz-77-isci-alimi-basladi-35-iskur-ilani-acildi/",
+   "link": "https://www.isinolsa.com/euas-kpss-2026-2-ile-10-ilde-33-kit-personeli-alacak/",
    "tarih": "2026-12-21",
-   "id": "4f4426231c2b93bb",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "Devlet Tiyatroları 60 KPSS ile Mülakatsız Personel Alacak! Lise ve Ön Lisans Mezunu",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/devlet-tiyatrolari-60-kpss-ile-mulakatsiz-personel-alacak-lise-ve-on-lisans-mezunu/",
-   "tarih": "2026-12-21",
-   "id": "43c555e29ddc9e9b",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "Trabzon Üniversitesi 70 KPSS ile Mülakatsız Güvenlik Görevlisi Alacak!",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/trabzon-universitesi-70-kpss-ile-mulakatsiz-guvenlik-gorevlisi-alacak/",
-   "tarih": "2026-12-21",
-   "id": "ed26ff32cd01893f",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "Kıyı Emniyeti İŞKUR ile 12 Daimi İşçi Alacak! 10 Kontenjanda Bölüm Şartı Yok",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/kiyi-emniyeti-iskur-ile-12-daimi-isci-alacak-10-kontenjanda-bolum-sarti-yok/",
-   "tarih": "2026-12-21",
-   "id": "04948ac25d604b11",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "Kültür Bakanlığı KPSS’li ve KPSS’siz 15 Personel Alacak! Lise Mezunu da Başvurabilecek",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/kultur-bakanligi-kpssli-ve-kpsssiz-15-personel-alacak-lise-mezunu-da-basvurabilecek/",
-   "tarih": "2026-12-21",
-   "id": "93ef94ad8b41e69b",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "EGM Polis Akademisi 65 KPSS ile 75 Komiser Yardımcısı Adayı Alacak! 8. Dönem PAEM İlanı Geldi",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/egm-polis-akademisi-65-kpss-ile-75-komiser-yardimcisi-adayi-alacak-8-donem-paem-ilani-geldi/",
-   "tarih": "2026-12-21",
-   "id": "45e8c21ffbf47df8",
-   "gorulme": "2026-12-21"
-  },
-  {
-   "baslik": "Cumhurbaşkanlığı Devlet Arşivleri 30 Personel Alımı Yapacak",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/cumhurbaskanligi-devlet-arsivleri-30-personel-alimi-yapacak/",
-   "tarih": "2026-12-21",
-   "id": "c9a50e2d75c42349",
-   "gorulme": "2026-12-21"
+   "id": "2877f277c581f050",
+   "gorulme": "2026-12-22"
   },
   {
    "baslik": "8. Dönem PAEM 75 Öğrenci Alımı!",
