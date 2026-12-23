@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-23T04:26+03:00",
+ "guncelleme": "2026-12-23T13:00+03:00",
  "bugun": "2026-12-23",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 29,
+   "sayi": 31,
    "hata": ""
   },
   {
@@ -30,39 +30,66 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
    "tarih": "",
-   "id": "d884f1f1b3e931cf",
+   "id": "802b96b1d4a82409",
    "gorulme": "2026-12-23"
   },
   {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "baslik": "23 Aralık 2026 Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı SİGORTA PRİMLERİ GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/Young-Up-Projesi-Sozlesmeli-Personel-Secme-Sinavi-Ilani-2026-12-23-11-00-55",
    "tarih": "",
-   "id": "99d9e0ae90470209",
+   "id": "67cd783fcff51a64",
    "gorulme": "2026-12-23"
   },
   {
-   "baslik": "Ankara Üniversitesi 17 Memur Alımı Yapıyor! KPSS Şartı Olmadan",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/ankara-universitesi-17-memur-alimi-yapiyor-kpss-sarti-olmadan/",
-   "tarih": "2026-12-22",
-   "id": "6e31fc9686578ab1",
-   "gorulme": "2026-12-22"
+   "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42",
+   "tarih": "",
+   "id": "0833cc9402870fe8",
+   "gorulme": "2026-12-23"
   },
   {
-   "baslik": "VGM KPSS Puanı ile Müfettiş Yardımcısı Alımı Yapacak!",
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
+   "tarih": "",
+   "id": "52cdce74d804ea0a",
+   "gorulme": "2026-12-23"
+  },
+  {
+   "baslik": "KPSS 2026/2 Tercihlerinde Yarın Son Gün! 3 Bin 778 Kadro İçin Süre Uzatılmayacak",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/vgm-kpss-puani-ile-mufettis-yardimcisi-alimi-yapacak/",
-   "tarih": "2026-12-22",
-   "id": "8cbb4d177c0fd6f0",
+   "link": "https://www.isinolsa.com/kpss-2026-2-tercihlerinde-yarin-son-gun-3-bin-778-kadro-icin-sure-uzatilmayacak/",
+   "tarih": "2026-12-23",
+   "id": "6c83aef393f1644a",
+   "gorulme": "2026-12-23"
+  },
+  {
+   "baslik": "5 Kurumda 55 Memur ve Personel Alımı İçin Bugün Son Gün",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/5-kurumda-55-memur-ve-personel-alimi-icin-bugun-son-gun/",
+   "tarih": "2026-12-23",
+   "id": "c1b15170745dbe1a",
+   "gorulme": "2026-12-23"
+  },
+  {
+   "baslik": "PTT’de 8 Bin 662 Personele Nakil Ayı: Müdürler Hangi Kadroya Atanacak?",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/pttde-8-bin-662-personele-nakil-ayi-mudurler-hangi-kadroya-atanacak/",
+   "tarih": "2026-12-23",
+   "id": "28a56639a903ab0d",
    "gorulme": "2026-12-23"
   },
   {
