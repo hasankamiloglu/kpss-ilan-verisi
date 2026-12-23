@@ -2,11 +2,13 @@
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
 [tara] kamuilantakvimi.com: 221 kayıt (11 sn)
 [tara] kamuilan.sbb.gov.tr: robots.txt izin vermiyor: robots.txt izin vermiyor: https://kamuilan.sbb.gov.tr/
-[tara] Kariyer Kapısı: 48 kayıt (2 sn)
-[tara] İŞKUR: 152 kayıt (256 sn)
-[tara] Kurum sayfaları: 31 kayıt (123 sn)
-[tara] Haber (isinolsa.com): 10 kayıt (2 sn)
+[tara] Kariyer Kapısı: 47 kayıt (2 sn)
+[tara] İŞKUR: 154 kayıt (208 sn)
+[tara] Kurum sayfaları: 31 kayıt (121 sn)
+[tara] Haber (isinolsa.com): 10 kayıt (3 sn)
 [kil] 80 kamuilantakvimi ilanı detaylandı (80 istek)
 incorrect startxref pointer(3)
-[form] 99 İŞKUR formu okundu
-[bitti] 194 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
+Multiple definitions in dictionary at byte 0x7690c for key /Info
+Multiple definitions in dictionary at byte 0x76918 for key /Info
+[form] 103 İŞKUR formu okundu
+[bitti] 198 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
