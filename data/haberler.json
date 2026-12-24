@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-24T13:24+03:00",
+ "guncelleme": "2026-12-24T21:46+03:00",
  "bugun": "2026-12-24",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 31,
+   "sayi": 32,
    "hata": ""
   },
   {
@@ -39,6 +39,15 @@
    "gorulme": "2026-12-24"
   },
   {
+   "baslik": "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-ile-Saglik-Hizmeti--Sunuculari-Arasinda-Yapilan-Saglik-Hizmeti-Satin-Alim-Sozlesmeleri-Hakkinda-2026-12-24-04-50-18",
+   "tarih": "",
+   "id": "29b247505570e9de",
+   "gorulme": "2026-12-24"
+  },
+  {
    "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
    "kaynak": "SGK",
    "tur": "duyuru",
@@ -57,21 +66,95 @@
    "gorulme": "2026-12-24"
   },
   {
-   "baslik": "Ankara Hacı Bayram Veli Üniversitesi 60 KPSS ile Mülakatsız 13 Personel Alımı Yapacak",
+   "baslik": "Pazar Belediyesi 4 Zabıta Memuru Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/pazar-belediyesi-4-zabita-memuru-alimi-2027",
+   "tarih": "2026-12-24",
+   "id": "e71ae25c0d2b92cc",
+   "gorulme": "2026-12-24",
+   "detay": {
+    "v": 2,
+    "bas": "2027-01-27",
+    "son": "2027-01-29",
+    "sinav": "2027-02-09",
+    "kpssTur": "P3",
+    "kpssMin": 70.0,
+    "ehliyet": "B"
+   }
+  },
+  {
+   "baslik": "Dikili Belediyesi 3 Memur Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/dikili-belediyesi-3-memur-alimi-2027",
+   "tarih": "2026-12-24",
+   "id": "25db10bf7346b0d6",
+   "gorulme": "2026-12-24",
+   "detay": {
+    "v": 2,
+    "bas": "2027-02-08",
+    "son": "2027-02-10",
+    "kpssTur": "P3",
+    "kpssMin": 70.0,
+    "ogrenim": "lisans",
+    "ehliyet": "B"
+   }
+  },
+  {
+   "baslik": "Ankara Hacı Bayram Veli Üniversitesi 13 Personel Alımı Yapacak!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/ankara-haci-bayram-veli-universitesi-13-personel-alimi",
+   "tarih": "2026-12-24",
+   "id": "e543757ce2170680",
+   "gorulme": "2026-12-24",
+   "detay": {
+    "v": 2,
+    "son": "2027-01-07",
+    "kpssTur": "P93",
+    "kpssMin": 60.0
+   }
+  },
+  {
+   "baslik": "Çevre ve Şehircilik Bakanlığı 30 Uzman Yardımcısı Alımı!",
+   "kaynak": "kamuilantakvimi.com",
+   "tur": "haber",
+   "link": "https://www.kamuilantakvimi.com/haber/cevre-sehircilik-bakanligi-30-uzman-yardimcisi-alimi-2026",
+   "tarih": "2026-12-24",
+   "id": "2bbeb4d2fbe53ba9",
+   "gorulme": "2026-12-24",
+   "detay": {
+    "v": 2,
+    "son": "2026-12-31",
+    "ogrenim": "lisans"
+   }
+  },
+  {
+   "baslik": "KPSS 2026/2 ile 26 Üniversiteye 1178 Memur Alımında Son Gün!",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/ankara-haci-bayram-veli-universitesi-60-kpss-ile-mulakatsiz-13-personel-alimi-yapacak/",
+   "link": "https://www.isinolsa.com/kpss-2026-2-ile-26-universiteye-1178-memur-aliminda-son-gun/",
    "tarih": "2026-12-24",
-   "id": "77e3d852754c8dad",
+   "id": "a612fcdf19c1da04",
    "gorulme": "2026-12-24"
   },
   {
-   "baslik": "İŞKUR’da 9 Bin 100 Kamu İşçisi Alımı Başvuruları Devam Ediyor! 6 Kurumun Listesi",
+   "baslik": "TEİAŞ ve TCDD 512 Memur Alımında Son Gün!",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/iskurda-9-bin-100-kamu-iscisi-alimi-basvurulari-devam-ediyor-6-kurumun-listesi/",
+   "link": "https://www.isinolsa.com/teias-ve-tcdd-512-memur-aliminda-son-gun/",
    "tarih": "2026-12-24",
-   "id": "03d321bb9db0512e",
+   "id": "a1d2ecb51a2b55bd",
+   "gorulme": "2026-12-24"
+  },
+  {
+   "baslik": "Çevre Bakanlığı ve TKGM 873 Memur Alımı Taban KPSS Puanı Kaç Olacak?",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/cevre-bakanligi-ve-tkgm-873-memur-alimi-taban-kpss-puani-kac-olacak/",
+   "tarih": "2026-12-24",
+   "id": "ba4eb49ccd325c90",
    "gorulme": "2026-12-24"
   },
   {
@@ -535,21 +618,6 @@
    }
   },
   {
-   "baslik": "KUZKA’dan 4 Uzman Personel Alımı!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/kuzka-4-uzman-personel-alimi-2027",
-   "tarih": "2026-12-09",
-   "id": "1929a75034835792",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2027-01-14",
-    "bas": "2026-12-24",
-    "ogrenim": "lisans"
-   }
-  },
-  {
    "baslik": "MEB AKADEMİ BAŞVURU EKRANI 2026| 15 bin öğretmen alımı başvuruları başladı mı, nereden ve nasıl yapılır?",
    "kaynak": "CNN Türk",
    "tur": "haber",
@@ -557,50 +625,6 @@
    "tarih": "2026-12-09",
    "id": "c785f576ba047b0f",
    "gorulme": "2026-12-09"
-  },
-  {
-   "baslik": "Kemer Belediyesi Personel Alımında Son Gün!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/kemer-belediyesi-personel-alimi-son-gun-2026",
-   "tarih": "2026-12-07",
-   "id": "469dced938c09ef4",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "son": "2026-12-07",
-    "bas": "2026-12-03"
-   }
-  },
-  {
-   "baslik": "İSPER 51 Personel Alımı Yapıyor!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/isper-51-personel-alimi-2026",
-   "tarih": "2026-12-07",
-   "id": "88b7e1bcc0a852cd",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "ogrenim": "lisans"
-   }
-  },
-  {
-   "baslik": "Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı 2027: KPSS 70 Puan Şartı!",
-   "kaynak": "kamuilantakvimi.com",
-   "tur": "haber",
-   "link": "https://www.kamuilantakvimi.com/haber/zeytinburnu-belediyesi-30-zabita-memuru-alimi-2027",
-   "tarih": "2026-12-07",
-   "id": "28bd66e231730265",
-   "gorulme": "2026-12-14",
-   "detay": {
-    "v": 2,
-    "bas": "2027-01-11",
-    "son": "2027-01-13",
-    "kpssTur": "P93",
-    "kpssMin": 70.0,
-    "ehliyet": "B"
-   }
   }
  ]
 }
