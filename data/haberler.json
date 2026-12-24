@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-23T22:01+03:00",
- "bugun": "2026-12-23",
+ "guncelleme": "2026-12-24T04:30+03:00",
+ "bugun": "2026-12-24",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
@@ -30,13 +30,22 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
    "tarih": "",
-   "id": "802b96b1d4a82409",
-   "gorulme": "2026-12-23"
+   "id": "d884f1f1b3e931cf",
+   "gorulme": "2026-12-24"
+  },
+  {
+   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
+   "kaynak": "SGK",
+   "tur": "duyuru",
+   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Vakif-Universitelerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-18-04-54-18",
+   "tarih": "",
+   "id": "99d9e0ae90470209",
+   "gorulme": "2026-12-24"
   },
   {
    "baslik": "23 Aralık 2026 Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı SİGORTA PRİMLERİ GENEL MÜDÜRLÜĞÜ",
@@ -45,24 +54,6 @@
    "link": "https://www.sgk.gov.tr/duyuru/detay/Young-Up-Projesi-Sozlesmeli-Personel-Secme-Sinavi-Ilani-2026-12-23-11-00-55",
    "tarih": "",
    "id": "67cd783fcff51a64",
-   "gorulme": "2026-12-23"
-  },
-  {
-   "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-   "kaynak": "SGK",
-   "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Ozel-Diyaliz-Merkezlerinden-Saglik-Hizmeti-Satin-Alim-Sozlesmesi-2026-12-20-04-38-42",
-   "tarih": "",
-   "id": "0833cc9402870fe8",
-   "gorulme": "2026-12-23"
-  },
-  {
-   "baslik": "18 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Tıp Fakülteleri Bulunan Vakıf Üniversiteleri İle İş Birliği Protokolü Bulunan Özel Hastanelerden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
-   "kaynak": "SGK",
-   "tur": "duyuru",
-   "link": "https://www.sgk.gov.tr/duyuru/detay/2027-Yili-Sosyal-Guvenlik-Kurumu-Tip-Fakulteleri-Bulunan-Vakif-Universiteleri-Ile-Is-Birligi-Protokolu-Bulunan-Ozel-Hastanelerden-Saglik-Hizmeti-2026-12-18-04-51-22",
-   "tarih": "",
-   "id": "52cdce74d804ea0a",
    "gorulme": "2026-12-23"
   },
   {
