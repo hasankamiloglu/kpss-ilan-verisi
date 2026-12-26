@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-26T20:42+03:00",
- "bugun": "2026-12-26",
+ "guncelleme": "2026-12-27T00:52+03:00",
+ "bugun": "2026-12-27",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 29,
+   "sayi": 23,
    "hata": ""
   },
   {
@@ -30,22 +30,31 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
    "tarih": "",
-   "id": "802b96b1d4a82409",
-   "gorulme": "2026-12-26"
+   "id": "d884f1f1b3e931cf",
+   "gorulme": "2026-12-27"
   },
   {
-   "baslik": "2027 Bekçi Alımı Yapılacak mı? KPSS, Yaş ve Mezuniyet Şartları Neler?",
+   "baslik": "Sağlık Bakanlığında KPSS’siz İşçi Olanların Tayin Hakkı Var mı? 2 Yıl ve Eş Durumu Şartı",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/2027-bekci-alimi-yapilacak-mi-kpss-yas-ve-mezuniyet-sartlari-neler/",
+   "link": "https://www.isinolsa.com/saglik-bakanliginda-kpsssiz-isci-olanlarin-tayin-hakki-var-mi-2-yil-ve-es-durumu-sarti/",
    "tarih": "2026-12-26",
-   "id": "1826efc45d532a28",
-   "gorulme": "2026-12-26"
+   "id": "028edffc17b020e7",
+   "gorulme": "2026-12-27"
+  },
+  {
+   "baslik": "Kamu İşçisinin Bordrosunda Net 65 Bin 279 TL: Yeni Girenler Aynı Maaşı Alacak mı?",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/kamu-iscisinin-bordrosunda-net-65-bin-279-tl-yeni-girenler-ayni-maasi-alacak-mi/",
+   "tarih": "2026-12-26",
+   "id": "d1433f4d20958f94",
+   "gorulme": "2026-12-27"
   },
   {
    "baslik": "20 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
@@ -70,24 +79,6 @@
     "kpssMin": 70.0,
     "ogrenim": "lisans"
    }
-  },
-  {
-   "baslik": "Hastanelere ve Özele 10 Bin 829 Güvenlik ve Temizlik Görevlisi Alımı Yapılıyor! İlanlar Geldi",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/iskur-guvenlik-ve-temizlik-personeli-alimi/",
-   "tarih": "2026-12-25",
-   "id": "59e6e868b17907f9",
-   "gorulme": "2026-12-26"
-  },
-  {
-   "baslik": "İçişleri Bakanlığı 45 Memur Alımı Yapacak! 3 Yeni İlan Yayımlandı",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/icisleri-bakanligi-45-memur-alimi-yapacak-3-yeni-ilan-yayimlandi/",
-   "tarih": "2026-12-25",
-   "id": "69ce3786ba252794",
-   "gorulme": "2026-12-26"
   },
   {
    "baslik": "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
@@ -300,15 +291,6 @@
     "kpssMin": 60.0,
     "ogrenim": "lisans"
    }
-  },
-  {
-   "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
-   "kaynak": "Adalet Bakanlığı",
-   "tur": "duyuru",
-   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
-   "tarih": "2026-12-15",
-   "id": "77ea3b5641e1e6c7",
-   "gorulme": "2026-12-21"
   },
   {
    "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı Yapıyor!",
