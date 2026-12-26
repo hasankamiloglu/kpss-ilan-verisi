@@ -3,14 +3,12 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 [tara] kamuilantakvimi.com: 224 kayıt (11 sn)
 [tara] kamuilan.sbb.gov.tr: robots.txt izin vermiyor: robots.txt izin vermiyor: https://kamuilan.sbb.gov.tr/
 [tara] Kariyer Kapısı: 33 kayıt (2 sn)
-[tara] İŞKUR: 125 kayıt (237 sn)
+[tara] İŞKUR: 118 kayıt (219 sn)
 [tara] Kurum sayfaları: 29 kayıt (122 sn)
-[tara] Haber (isinolsa.com): 10 kayıt (3 sn)
+[tara] Haber (isinolsa.com): 10 kayıt (2 sn)
 [kil] 74 kamuilantakvimi ilanı detaylandı (74 istek)
 incorrect startxref pointer(3)
 incorrect startxref pointer(3)
 Ignoring wrong pointing object 7 0 (offset 0)
-Multiple definitions in dictionary at byte 0x7690c for key /Info
-Multiple definitions in dictionary at byte 0x76918 for key /Info
-[form] 80 İŞKUR formu okundu
-[bitti] 161 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
+[form] 74 İŞKUR formu okundu
+[bitti] 155 ilan yazıldı (0 eski kayıt korundu). Hatalı kaynaklar: ['kamuilan.sbb.gov.tr', 'kpssvakti.com']
