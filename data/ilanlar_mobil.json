@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T12:53+03:00",
+ "guncelleme": "2026-12-27T22:35+03:00",
  "bugun": "2026-12-27",
  "kaynaklar": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 113,
+   "sayi": 110,
    "hata": ""
   },
   {
@@ -39,40 +39,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "e934051d37e3dac7",
-   "baslik": "ARTVİN BORÇKA BELEDİYE PERSONEL LİMİTED ŞİRKETİ(27.12.2026)",
-   "kurum": "ARTVİN BORÇKA BELEDİYE PERSONEL LİMİTED ŞİRKETİ",
-   "il": "Artvin",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-27",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/edpn1utp/artvin-borçka-belediye-personel-limited-şirketi-27122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "Beden İşçisi(Genel) 5 Erkek-Büro İşçisi 1 | Açık iş Sayısı:6",
-    "acikIs": 6,
-    "basvuruSon": "2026-12-22",
-    "deneyim": "0"
-   },
-   "formKaynak": "ocr"
-  },
   {
    "id": "bb9c2683bac52508",
    "baslik": "Ankara Haymana Sosyal Yardımlaşma Ve Dayanışma Vakfı 27/12/2026 7 Temizlik İşçisi Alımı",
@@ -106,41 +72,6 @@
    "lisansUnvani": false,
    "bas": "2026-12-19",
    "belge": "https://www.kamuilantakvimi.com/uploads/official-documents/collector/2395b0f4e0e93ad2.pdf"
-  },
-  {
-   "id": "aa0d675024f1ef7a",
-   "baslik": "Bitlis Mutki Belediyesi Personel Limited Şirketi",
-   "kurum": "Bitlis Mutki Belediyesi Personel Limited Şirketi",
-   "il": "Bitlis",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-27",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/4m4bx5y5/mutki-belediyesi-personel-limited-şirketi.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "Büro Personel DAçıkİş Sayısı",
-    "basvuruSon": "2026-12-28",
-    "basvuruBas": "2026-12-27",
-    "ogrenimKesin": true,
-    "ogrenimForm": "lise"
-   },
-   "formKaynak": "ocr"
   },
   {
    "id": "6029a08f1b074c20",
@@ -234,37 +165,6 @@
      21,
      49
     ]
-   },
-   "formKaynak": "ocr"
-  },
-  {
-   "id": "b582a6f132187548",
-   "baslik": "Malatya Su ve Kanalizasyon İdaresi Personel A.Ş.",
-   "kurum": "Malatya Su ve Kanalizasyon İdaresi Personel A.Ş.",
-   "il": "Malatya",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2026-12-27",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/yvcccolh/malatya-su-ve-kanalizasyon-idaresi-personel-aş.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "basvuruSon": "2018-04-28"
    },
    "formKaynak": "ocr"
   },
