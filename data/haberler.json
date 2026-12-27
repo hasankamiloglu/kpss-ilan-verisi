@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-27T00:52+03:00",
+ "guncelleme": "2026-12-27T08:47+03:00",
  "bugun": "2026-12-27",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 23,
+   "sayi": 29,
    "hata": ""
   },
   {
@@ -30,12 +30,12 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI SONUCU",
+   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
    "kaynak": "Emniyet Genel Müdürlüğü",
    "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-sonucu",
+   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
    "tarih": "",
-   "id": "d884f1f1b3e931cf",
+   "id": "802b96b1d4a82409",
    "gorulme": "2026-12-27"
   },
   {
@@ -291,6 +291,15 @@
     "kpssMin": 60.0,
     "ogrenim": "lisans"
    }
+  },
+  {
+   "baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı -15/12/2026 Personel Genel Müdürlüğü",
+   "kaynak": "Adalet Bakanlığı",
+   "tur": "duyuru",
+   "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
+   "tarih": "2026-12-15",
+   "id": "77ea3b5641e1e6c7",
+   "gorulme": "2026-12-27"
   },
   {
    "baslik": "Adalet Bakanlığı 22 Bilişim Personeli Alımı Yapıyor!",
