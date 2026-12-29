@@ -5,4 +5,4 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 [haber] CNN Türk eğitim: 35
 [haber] Hürriyet eğitim: 100
 [detay] 0 sayfa okundu
-[bitti] 13 haber yazıldı.
+[bitti] 12 haber yazıldı.
