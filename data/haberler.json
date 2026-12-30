@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-30T20:02+03:00",
- "bugun": "2026-12-30",
+ "guncelleme": "2026-12-31T02:40+03:00",
+ "bugun": "2026-12-31",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
-   "sayi": 29,
+   "sayi": 28,
    "hata": ""
   },
   {
@@ -30,13 +30,40 @@
  ],
  "haberler": [
   {
-   "baslik": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
-   "kaynak": "Emniyet Genel Müdürlüğü",
-   "tur": "duyuru",
-   "link": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-iskur-araciligiyla-16-surekli-isci-alimi-noter-kura-sonucu",
-   "tarih": "",
-   "id": "802b96b1d4a82409",
-   "gorulme": "2026-12-30"
+   "baslik": "EGM 38 Kadrolu Sivil Memur Alımı 2027: Hangi Mezunlar Başvurabilecek?",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/egm-38-kadrolu-sivil-memur-alimi-2027-hangi-mezunlar-basvurabilecek/",
+   "tarih": "2026-12-31",
+   "id": "68f6b4b4d4367d97",
+   "gorulme": "2026-12-31"
+  },
+  {
+   "baslik": "İzmir Demokrasi Üniversitesi Mülakatsız 8 Personel Alacak: Lise Mezunlarına da Kadro Var",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/izmir-demokrasi-universitesi-mulakatsiz-8-personel-alacak-lise-mezunlarina-da-kadro-var/",
+   "tarih": "2026-12-31",
+   "id": "aba2f57ed0ea987a",
+   "gorulme": "2026-12-31"
+  },
+  {
+   "baslik": "TCDD Taşımacılık 222 İşçi Alımı Yapacak!",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tcdd-tasimacilik-222-isci-alimi-yapacak/",
+   "tarih": "2026-12-31",
+   "id": "eb165f2a9aee5e63",
+   "gorulme": "2026-12-31"
+  },
+  {
+   "baslik": "Tıbbi Sekreter Maaşları 2027: Kadrolu, Sözleşmeli ve Özel Hastane Maaşları",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/tibbi-sekreter-maaslari/",
+   "tarih": "2026-12-30",
+   "id": "03decce136304837",
+   "gorulme": "2026-12-31"
   },
   {
    "baslik": "24 Aralık 2026 2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ",
