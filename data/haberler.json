@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-31T20:15+03:00",
- "bugun": "2026-12-31",
+ "guncelleme": "2027-01-01T02:38+03:00",
+ "bugun": "2027-01-01",
  "kaynaklar": [
   {
    "kaynak": "Kurum duyuruları",
@@ -30,13 +30,40 @@
  ],
  "haberler": [
   {
-   "baslik": "Ermenek Belediyesi 65 KPSS ile Memur Alacak!: Mimar ve Mühendis",
+   "baslik": "TÜRKŞEKER 50 Engelli ve Eski Hükümlü Daimi İşçi Alıyor! İŞKUR İlanları",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/ermenek-belediyesi-65-kpss-ile-memur-alacak-mimar-ve-muhendis/",
+   "link": "https://www.isinolsa.com/turkseker-50-engelli-ve-eski-hukumlu-daimi-isci-aliyor-iskur-ilanlari/",
    "tarih": "2026-12-31",
-   "id": "d97ca64fb0729aef",
-   "gorulme": "2026-12-31"
+   "id": "7e67f9f956f68cb5",
+   "gorulme": "2027-01-01"
+  },
+  {
+   "baslik": "Diyanet 2027’de 15 Bin Personel Alacak mı? Yeni Bütçe ve KPSS Şartları",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/diyanet-2027de-15-bin-personel-alacak-mi-yeni-butce-ve-kpss-sartlari/",
+   "tarih": "2026-12-31",
+   "id": "ab50f681dd0dd282",
+   "gorulme": "2027-01-01"
+  },
+  {
+   "baslik": "İnönü Üniversitesi Personel Alacak: Mülakat Şartı Yok",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/inonu-universitesi-personel-alacak-mulakat-sarti-yok/",
+   "tarih": "2026-12-31",
+   "id": "79b77e6582cc282b",
+   "gorulme": "2027-01-01"
+  },
+  {
+   "baslik": "EGM 38 Kadrolu Sivil Memur Alımı 2027: Hangi Mezunlar Başvurabilecek?",
+   "kaynak": "isinolsa.com",
+   "tur": "haber",
+   "link": "https://www.isinolsa.com/egm-38-kadrolu-sivil-memur-alimi-2027-hangi-mezunlar-basvurabilecek/",
+   "tarih": "2026-12-31",
+   "id": "68f6b4b4d4367d97",
+   "gorulme": "2027-01-01"
   },
   {
    "baslik": "DHMİ 82 Personel Alımı Yapacak!",
