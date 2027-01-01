@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T00:22+03:00",
+ "guncelleme": "2027-01-01T13:40+03:00",
  "bugun": "2027-01-01",
  "kaynaklar": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "kaynak": "kamuilantakvimi.com",
-   "sayi": 215,
+   "sayi": 189,
    "hata": ""
   },
   {
@@ -2132,7 +2132,7 @@
     "P3"
    ],
    "kpssSartsiz": false,
-   "kadroTuru": "",
+   "kadroTuru": "Sözleşmeli Personel İlanları",
    "tur": "sozlesmeli",
    "masa": true,
    "destek": false,
@@ -2140,7 +2140,12 @@
    "yayin": "",
    "link": "https://www.kamuilantakvimi.com/ilanlar/usak-universitesi-15-sozlesmeli-personel-alimi-2027",
    "kaynak": "kamuilantakvimi.com",
-   "digerKaynaklar": [],
+   "digerKaynaklar": [
+    {
+     "kaynak": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2"
+    }
+   ],
    "iptal": false,
    "ozelKota": false,
    "askeri": false,
