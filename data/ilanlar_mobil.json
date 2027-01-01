@@ -1,6 +1,6 @@
 {
- "guncelleme": "2027-01-01T13:40+03:00",
- "bugun": "2027-01-01",
+ "guncelleme": "2027-01-02T00:43+03:00",
+ "bugun": "2027-01-02",
  "kaynaklar": [
   {
    "kaynak": "kpssvakti.com",
@@ -24,7 +24,7 @@
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 98,
+   "sayi": 96,
    "hata": ""
   },
   {
@@ -39,74 +39,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "49f3ca6e9c86b40a",
-   "baslik": "BEL-PA ANKARA EĞT. SAĞ. HİZ. İNŞ. ENERJİ GIDA TEM. İTH. İHR. TİC. A.Ş.",
-   "kurum": "BEL-PA ANKARA EĞT. SAĞ. HİZ. İNŞ. ENERJİ GIDA TEM. İTH. İHR. TİC. A.Ş.",
-   "il": "Ankara",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2027-01-01",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/e5slpopo/belpa-31122026.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "PSlKOLOG Açık Iş Sayısı: 1",
-    "ogrenimForm": "lisans",
-    "deneyim": "3 yll",
-    "emekliOlmayan": true
-   },
-   "formKaynak": "pdf"
-  },
-  {
-   "id": "7f8c8a48cd3eb29d",
-   "baslik": "Samsun Kavak İmar Turizm San. ve Tic. Ltd. Şti.",
-   "kurum": "Samsun Kavak İmar Turizm San. ve Tic. Ltd. Şti.",
-   "il": "Samsun",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2027-01-01",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/chmhpqao/kavak-imar8.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "acikIs": 1,
-    "basvuruSon": "2027-01-01",
-    "ehliyet": "B",
-    "deneyim": "1 m."
-   },
-   "formKaynak": "ocr"
-  },
   {
    "id": "4defc6e5ff6c7498",
    "baslik": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
