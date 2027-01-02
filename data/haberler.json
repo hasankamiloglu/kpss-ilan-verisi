@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T16:51+03:00",
+ "guncelleme": "2027-01-02T23:01+03:00",
  "bugun": "2027-01-02",
  "kaynaklar": [
   {
@@ -30,40 +30,31 @@
  ],
  "haberler": [
   {
-   "baslik": "2027 Ocak Ayı Kamu İlanları Geldi! Kamuya 35 Bin 406 Personel Alınacak",
+   "baslik": "Belediyelerde 401 Zabıta ve İtfaiyeci Kadrosu: Sizin İlinizde Var mı?",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/2027-ocak-ayi-kamu-ilanlari-geldi-kamuya-35-bin-406-personel-alinacak/",
-   "tarih": "2027-01-01",
-   "id": "21209cb5031df448",
-   "gorulme": "2027-01-01"
+   "link": "https://www.isinolsa.com/belediyelerde-401-zabita-ve-itfaiyeci-kadrosu-sizin-ilinizde-var-mi/",
+   "tarih": "2027-01-02",
+   "id": "a9b1d4e269874d6f",
+   "gorulme": "2027-01-02"
   },
   {
-   "baslik": "98 Üniversiteden 2 Bin 600’ü Aşkın Personel Alımı İçin İlan Yayımlandı!",
+   "baslik": "Sağlık Bakanlığı İzmir’e 775 Personel Alacak! KPSS Şartları",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/98-universiteden-2-bin-600u-askin-personel-alimi-icin-ilan-yayimlandi/",
-   "tarih": "2026-12-31",
-   "id": "ac3397ea7366a28e",
-   "gorulme": "2027-01-01"
+   "link": "https://www.isinolsa.com/saglik-bakanligi-izmire-775-personel-alacak-kpss-sartlari/",
+   "tarih": "2027-01-02",
+   "id": "9ea3fcb6d2aff747",
+   "gorulme": "2027-01-02"
   },
   {
-   "baslik": "Turgutlu Belediyesi 70 KPSS ile Mühendis Memur Alacak",
+   "baslik": "Kamuya 29 Bin 457 Sözleşmeli Personel Alınacak: Kurum Listesi Belli Oldu",
    "kaynak": "isinolsa.com",
    "tur": "haber",
-   "link": "https://www.isinolsa.com/turgutlu-belediyesi-70-kpss-ile-muhendis-memur-alacak/",
-   "tarih": "2026-12-31",
-   "id": "305cc55d4d375fcd",
-   "gorulme": "2027-01-01"
-  },
-  {
-   "baslik": "Ermenek Belediyesi 65 KPSS ile Memur Alacak!: Mimar ve Mühendis",
-   "kaynak": "isinolsa.com",
-   "tur": "haber",
-   "link": "https://www.isinolsa.com/ermenek-belediyesi-65-kpss-ile-memur-alacak-mimar-ve-muhendis/",
-   "tarih": "2026-12-31",
-   "id": "d97ca64fb0729aef",
-   "gorulme": "2027-01-01"
+   "link": "https://www.isinolsa.com/kamuya-29-bin-457-sozlesmeli-personel-alinacak-kurum-listesi-belli-oldu/",
+   "tarih": "2027-01-02",
+   "id": "3ba3ec39b7ef9620",
+   "gorulme": "2027-01-02"
   },
   {
    "baslik": "DHMİ 82 Personel Alımı Yapacak!",
