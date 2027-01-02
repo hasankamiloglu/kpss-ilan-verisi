@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T12:57+03:00",
+ "guncelleme": "2027-01-02T22:58+03:00",
  "bugun": "2027-01-02",
  "kaynaklar": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "kaynak": "İŞKUR",
-   "sayi": 96,
+   "sayi": 95,
    "hata": ""
   },
   {
@@ -39,38 +39,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "4defc6e5ff6c7498",
-   "baslik": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
-   "kurum": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
-   "il": "Adana",
-   "kadro": null,
-   "ogrenimMetin": "",
-   "ogrenim": [],
-   "kpssMetin": "Şartsız",
-   "kpss": [],
-   "kpssSartsiz": true,
-   "kadroTuru": "İşçi",
-   "tur": "isci",
-   "masa": null,
-   "destek": false,
-   "son": "2027-01-02",
-   "yayin": "",
-   "link": "https://www.iskur.gov.tr/medya/1fdc1hjs/pozanti-yaşam-restoran-limited-şirketi.pdf",
-   "kaynak": "İŞKUR",
-   "digerKaynaklar": [],
-   "iptal": false,
-   "ozelKota": false,
-   "askeri": false,
-   "ehliyetGerekli": false,
-   "meslekUnvani": false,
-   "lisansUnvani": false,
-   "form": {
-    "meslek": "TemizlikGorevlisi Acik i$ Sayisi.Z",
-    "basvuruSon": "2026-12-30"
-   },
-   "formKaynak": "pdf"
-  },
   {
    "id": "588842a920226854",
    "baslik": "HELVADERE BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ",
